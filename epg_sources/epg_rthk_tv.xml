@@ -1181,7 +1181,28 @@
     <desc lang="zh-Hans">民安队少年团「新团员启导课程」</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/governmentandyou</url>
   </programme>
-  <programme start="20261129074000 +0800" stop="20261129110000 +0800" channel="tv32">
+  <programme start="20261129074000 +0800" stop="20261129080000 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+  </programme>
+  <programme start="20261129080000 +0800" stop="20261129082200 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261129082200 +0800" stop="20261129082300 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+  </programme>
+  <programme start="20261129082300 +0800" stop="20261129085500 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261129085500 +0800" stop="20261129085700 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+  </programme>
+  <programme start="20261129085700 +0800" stop="20261129094200 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261129094200 +0800" stop="20261129110000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
   <programme start="20261129110000 +0800" stop="20261129111000 +0800" channel="tv32">
@@ -1931,6 +1952,7 @@
   </programme>
   <programme start="20261130202500 +0800" stop="20261130203000 +0800" channel="tv31">
     <title lang="zh-Hans">政正关你事</title>
+    <desc lang="zh-Hans">世界级高空观测站  |  天文台</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
   </programme>
   <programme start="20261130203000 +0800" stop="20261130212500 +0800" channel="tv31">
@@ -1940,6 +1962,7 @@
   </programme>
   <programme start="20261130212500 +0800" stop="20261130213000 +0800" channel="tv31">
     <title lang="zh-Hans">政正关你事</title>
+    <desc lang="zh-Hans">世界级高空观测站  |  天文台</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
   </programme>
   <programme start="20261130213000 +0800" stop="20261130220000 +0800" channel="tv31">
@@ -2140,6 +2163,7 @@
   </programme>
   <programme start="20261130220000 +0800" stop="20261130220500 +0800" channel="tv32">
     <title lang="zh-Hans">政正关你事</title>
+    <desc lang="zh-Hans">世界级高空观测站  |  天文台</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/governmentandyou</url>
   </programme>
   <programme start="20261130220500 +0800" stop="20261130223000 +0800" channel="tv32">
@@ -2691,6 +2715,7 @@
   </programme>
   <programme start="20261201105500 +0800" stop="20261201110000 +0800" channel="tv31">
     <title lang="zh-Hans">政正关你事</title>
+    <desc lang="zh-Hans">世界级高空观测站  |  天文台</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
   </programme>
   <programme start="20261201110000 +0800" stop="20261201120000 +0800" channel="tv31">
@@ -2716,6 +2741,7 @@
   </programme>
   <programme start="20261201140000 +0800" stop="20261201140500 +0800" channel="tv31">
     <title lang="zh-Hans">政正关你事</title>
+    <desc lang="zh-Hans">世界级高空观测站  |  天文台</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
   </programme>
   <programme start="20261201140500 +0800" stop="20261201145000 +0800" channel="tv31">
@@ -2848,6 +2874,7 @@
   </programme>
   <programme start="20261201073500 +0800" stop="20261201074000 +0800" channel="tv32">
     <title lang="zh-Hans">政正关你事</title>
+    <desc lang="zh-Hans">世界级高空观测站  |  天文台</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/governmentandyou</url>
   </programme>
   <programme start="20261201074000 +0800" stop="20261201080500 +0800" channel="tv32">
