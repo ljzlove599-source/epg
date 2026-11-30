@@ -4,19 +4,16 @@
 正在抓取节目单并生成 XML 文件...
 已处理 10 / 185 个频道
 已处理 20 / 185 个频道
-频道 Medici-arts HD (152) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=152&w=1]:  (HTTP 500)
 已处理 30 / 185 个频道
 已处理 40 / 185 个频道
 已处理 50 / 185 个频道
 已处理 60 / 185 个频道
 频道 KLT-靖天国际台HD (265) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=265&w=1]:  (HTTP 500)
 已处理 70 / 185 个频道
-频道 爱尔达综合台HD (300) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=300&w=1]:  (HTTP 500)
 已处理 80 / 185 个频道
 频道 靖天资讯HD (302) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=302&w=1]:  (HTTP 500)
 频道 靖天综合台HD (303) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=303&w=1]:  (HTTP 500)
 频道 靖天育乐HD (304) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=304&w=1]:  (HTTP 500)
-频道 寰宇HD综合 (309) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=309&w=1]:  (HTTP 500)
 已处理 90 / 185 个频道
 频道 高点育乐台 (314) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=314&w=1]:  (HTTP 500)
 频道 民视第一台HD (316) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=316&w=1]:  (HTTP 500)
@@ -40,4 +37,4 @@
 生成完成
 文件路径：/home/runner/work/epg/epg/php/epg_sources/mod_epg.xml
 频道数量：185 个
-文件大小：12165.45 KB
+文件大小：12374.95 KB
