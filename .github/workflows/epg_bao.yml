@@ -1,0 +1,37 @@
+name: Baoer EPG Grabber
+on:
+  # 定时：UTC时间，下面是 北京时间 06:00、18:00 执行（间隔12小时）
+  schedule:
+    - cron: '0 2,10 * * *'
+  # 支持手动触发
+  workflow_dispatch:
+
+jobs:
+  grab_epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install PHP & curl
+        run: |
+          sudo apt update
+          sudo apt install -y php-cli php-curl
+
+      - name: Run baoer epg grab
+        run: php bao.php
+
+      - name: Commit & Push EPG file (only if changed)
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add epg_sources/baoer.xml epg_sources/epg_log.txt
+          # 只有文件有变化才提交
+          if git diff --cached --quiet; then
+            echo "✅ EPG文件无更新，跳过提交"
+          else
+            git commit -m "🤖 Auto update baoer epg $(date +'%Y-%m-%d %H:%M')"
+            git push
+          fi
