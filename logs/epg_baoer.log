@@ -1,0 +1,4 @@
+PHP Fatal error:  Uncaught Error: Call to undefined function str_contains() in /home/runner/work/epg/epg/php/epg_baoer.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/runner/work/epg/epg/php/epg_baoer.php on line 81
