@@ -1,12 +1,12 @@
 <?php
 /**
- * Baoer EPG采集 PHP 【群晖超时/444防护增强版】
+ * Baoer EPG采集 PHP 【群晖超时/444防护增强版｜兼容PHP7.4】
  * 支持代理、重试、分离连接/读取超时，失败不覆盖旧文件
  */
 $sourceUrl = 'https://baoer.org.cn/x.xml.gz';
 $saveDir = __DIR__ . DIRECTORY_SEPARATOR . 'epg_sources';
 $saveFile = $saveDir . DIRECTORY_SEPARATOR . 'baoer.xml';
-$logFile = $saveDir . DIRECTORY_SEPARATOR . 'epg_log.txt';
+$logFile = __DIR__ . DIRECTORY_SEPARATOR . 'epg_baoer.log'; // 独立日志，避免并行争抢
 
 // ========== 配置区 ==========
 $connectTimeout = 15;  // 建立连接超时（15s，不要太长）
@@ -39,7 +39,7 @@ while ($try <= $maxRetry) {
         CURLOPT_TIMEOUT        => $readTimeout,
         CURLOPT_FOLLOWLOCATION => true,
         CURLOPT_RETURNTRANSFER => true,
-        CURLOPT_ENCODING       => '',
+        CURLOPT_ENCODING       => 'gzip', // 强制gzip解压
         CURLOPT_USERAGENT      => $userAgent,
         CURLOPT_SSL_VERIFYPEER => false,
         CURLOPT_SSL_VERIFYHOST => false,
@@ -78,7 +78,8 @@ if (!$ok) {
     exit(1);
 }
 
-if (str_contains($xmlContent, '今日免费次数已用完')) {
+// 兼容PHP7.4，替换str_contains
+if (strpos($xmlContent, '今日免费次数已用完') !== false) {
     $msg = "⚠️ 源站免费次数耗尽！不覆盖旧EPG文件";
     echo $msg . PHP_EOL;
     writeLog($msg, $logFile);
@@ -114,3 +115,4 @@ $msg = "✅ 采集成功 | 大小：" . number_format(strlen($xmlContent)) . " b
 echo $msg . PHP_EOL;
 writeLog($msg, $logFile);
 exit(0);
+
