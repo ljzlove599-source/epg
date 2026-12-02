@@ -35,7 +35,7 @@
 已处理 130 / 185 个频道
 频道 华视新闻资讯HD (505) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=505&w=1]:  (HTTP 500)
 已处理 140 / 185 个频道
-已处理 150 / 185 个频道
+频道 视纳华仁纪实台HD (600) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=600&w=1]:  (HTTP 500)
 频道 靖天映画HD (613) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=613&w=1]:  (HTTP 500)
 频道 靖天电影HD (614) 抓取失败: 请求失败 [https://modp.cht.com.tw/modinfo/epginfob.php?id=614&w=1]:  (HTTP 500)
 已处理 160 / 185 个频道
@@ -46,4 +46,4 @@
 生成完成
 文件路径：/home/runner/work/epg/epg/php/epg_sources/mod_epg.xml
 频道数量：185 个
-文件大小：12586.03 KB
+文件大小：12370.34 KB
