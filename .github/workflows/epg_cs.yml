@@ -45,6 +45,7 @@ jobs:
         with:
           php-version: ${{ env.PHP_VERSION }}
           tools: composer
+          extensions: curl, dom, mbstring, zlib, json
 
       - name: Set up Python environment
         uses: actions/setup-python@v5
@@ -236,6 +237,9 @@ jobs:
           total_duration=$((end_time - start_time))
           echo "PHP 脚本执行完成: 成功 $((${#scripts[@]} - failed_count)) 个，失败 ${failed_count} 个，总耗时: ${total_duration}秒"
           echo "php_failed_count=${failed_count}" >> $GITHUB_OUTPUT
+
+          # 关键修复：强制本步骤返回0，不再由最后一个wait的返回码污染，消除255告警
+          exit 0
 
       # 迁移PHP生成的文件到统一输出目录
       - name: Move PHP output to EPG directory
