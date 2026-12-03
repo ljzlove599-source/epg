@@ -25,6 +25,19 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # ---------- 0. 输出 UTC + 本地时间校验的 job ----------
+      - name: 输出时间信息
+        run: |
+          echo "===== GitHub 上下文时间 ====="
+          echo "触发事件时间: ${{ github.event.schedule }}"
+          echo "GITHUB_SERVER_URL: ${{ github.server_url }}"
+          echo "===== 系统时间 ====="
+          echo "UTC 时间:"
+          date -u
+          echo "Runner 本地时间（TZ=Asia/Shanghai）:"
+          date
+          echo "时区详情:"
+          cat /etc/timezone || timedatectl show --property=Timezone --value
       # ---------- 1. 拉取代码与 Git 配置 ----------
       - name: Checkout code
         uses: actions/checkout@v4
