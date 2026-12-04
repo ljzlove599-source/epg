@@ -2,11 +2,16 @@ name: EPG 自动更新程序
 
 on:
   schedule:
-    - cron: '40 0 * * *'
+    # 定时触发：使用 Cron 表达式（这里代表每天北京时间 00:30 和 08:00 运行）
+    # 注：GitHub Actions 的时间是 UTC 时间，北京时间需要减去 8 小时
+    - cron: '30 16 * * *'  # 16:30 UTC = 00:30 北京时间
+    - cron: '0 0 * * *'   # 00:00 UTC = 08:00 北京时间
+    
+    # 新增任务：北京时间下午 14:00和19:00
+    # 使用 timezone 字段直接指定亚洲/上海时区
+    - cron: '0 14 * * *'
       timezone: "Asia/Shanghai"
-    - cron: '0 8 * * *'
-      timezone: "Asia/Shanghai"
-    - cron: '0 16 * * *'
+    - cron: '0 19 * * *'
       timezone: "Asia/Shanghai"  
   workflow_dispatch:
 
