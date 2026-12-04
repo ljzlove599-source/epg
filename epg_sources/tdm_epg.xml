@@ -1172,11 +1172,17 @@
   <programme start="20261204133000 +0800" stop="20261204143000 +0800" channel="2">
     <title lang="zh-CN">Telejornal RTPi (Diferido)</title>
   </programme>
-  <programme start="20261204143000 +0800" stop="20261204153000 +0800" channel="2">
-    <title lang="zh-CN">RTPi Directo</title>
-  </programme>
-  <programme start="20261204153000 +0800" stop="20261204161500 +0800" channel="2">
+  <programme start="20261204143000 +0800" stop="20261204151500 +0800" channel="2">
     <title lang="zh-CN">Queridos Papás</title>
+  </programme>
+  <programme start="20261204151500 +0800" stop="20261204153000 +0800" channel="2">
+    <title lang="zh-CN">Aqui Há História - Macau na Era dos Nacionalismos</title>
+  </programme>
+  <programme start="20261204153000 +0800" stop="20261204155000 +0800" channel="2">
+    <title lang="zh-CN">Conferência de Imprensa do Conselho Executivo (Directo)</title>
+  </programme>
+  <programme start="20261204155000 +0800" stop="20261204161500 +0800" channel="2">
+    <title lang="zh-CN">Aqui Há História - Macau na Era dos Nacionalismos II</title>
   </programme>
   <programme start="20261204161500 +0800" stop="20261204163000 +0800" channel="2">
     <title lang="zh-CN">O Carrinho Poli T4</title>
@@ -1682,17 +1688,20 @@
   <programme start="20261207095900 +0800" stop="20261207100000 +0800" channel="6">
     <title lang="zh-CN">开台</title>
   </programme>
-  <programme start="20261207100000 +0800" stop="20261207130000 +0800" channel="6">
-    <title lang="zh-CN">2026美国网球公开赛：男单决赛</title>
+  <programme start="20261207100000 +0800" stop="20261207102000 +0800" channel="6">
+    <title lang="zh-CN">爱知．名古屋第20届亚运会：反曲弓女子个人铜牌赛</title>
   </programme>
-  <programme start="20261207130000 +0800" stop="20261207131500 +0800" channel="6">
+  <programme start="20261207102000 +0800" stop="20261207143000 +0800" channel="6">
+    <title lang="zh-CN">直播第十六届中国航展</title>
+  </programme>
+  <programme start="20261207143000 +0800" stop="20261207144500 +0800" channel="6">
     <title lang="zh-CN">体育新闻</title>
   </programme>
-  <programme start="20261207131500 +0800" stop="20261207143000 +0800" channel="6">
-    <title lang="zh-CN">2026美国网球公开赛：男单决赛</title>
+  <programme start="20261207144500 +0800" stop="20261207154000 +0800" channel="6">
+    <title lang="zh-CN">2026印尼羽毛球公开赛：混双决赛</title>
   </programme>
-  <programme start="20261207143000 +0800" stop="20261207163000 +0800" channel="6">
-    <title lang="zh-CN">亚洲冠军二级联赛：町田泽维亚 对 淡滨尼流浪</title>
+  <programme start="20261207154000 +0800" stop="20261207163000 +0800" channel="6">
+    <title lang="zh-CN">2026印尼羽毛球公开赛：男单决赛</title>
   </programme>
   <programme start="20261207163000 +0800" stop="20261207170000 +0800" channel="6">
     <title lang="zh-CN">爱知．名古屋第20届亚运会：7人制橄榄球女子4强</title>
@@ -1737,28 +1746,22 @@
     <title lang="zh-CN">开台</title>
   </programme>
   <programme start="20261208100000 +0800" stop="20261208110000 +0800" channel="6">
-    <title lang="zh-CN">2026印尼羽毛球公开赛：混双决赛</title>
+    <title lang="zh-CN">2026欧洲勒芒系列赛精华：第三集 伊莫拉站</title>
   </programme>
-  <programme start="20261208110000 +0800" stop="20261208115500 +0800" channel="6">
-    <title lang="zh-CN">2026印尼羽毛球公开赛：男单决赛</title>
+  <programme start="20261208110000 +0800" stop="20261208150000 +0800" channel="6">
+    <title lang="zh-CN">直播第十六届中国航展</title>
   </programme>
-  <programme start="20261208115500 +0800" stop="20261208130000 +0800" channel="6">
-    <title lang="zh-CN">爱知．名古屋第20届亚运会：乒乓球女单16强</title>
-  </programme>
-  <programme start="20261208130000 +0800" stop="20261208131500 +0800" channel="6">
+  <programme start="20261208150000 +0800" stop="20261208151500 +0800" channel="6">
     <title lang="zh-CN">体育新闻</title>
   </programme>
-  <programme start="20261208131500 +0800" stop="20261208150000 +0800" channel="6">
-    <title lang="zh-CN">爱知．名古屋第20届亚运会：女足铜牌赛</title>
-  </programme>
-  <programme start="20261208150000 +0800" stop="20261208160000 +0800" channel="6">
-    <title lang="zh-CN">2026年超级跑车锦标赛精华：第一集 - 悉尼站</title>
+  <programme start="20261208151500 +0800" stop="20261208160000 +0800" channel="6">
+    <title lang="zh-CN">环球体育</title>
   </programme>
   <programme start="20261208160000 +0800" stop="20261208172000 +0800" channel="6">
     <title lang="zh-CN">2026印尼羽毛球公开赛：女双决赛</title>
   </programme>
   <programme start="20261208172000 +0800" stop="20261208182000 +0800" channel="6">
-    <title lang="zh-CN">2026印尼羽毛球公开赛：男双决赛</title>
+    <title lang="zh-CN">2026年超级跑车锦标赛精华：第一集 - 悉尼站</title>
   </programme>
   <programme start="20261208182000 +0800" stop="20261208192000 +0800" channel="6">
     <title lang="zh-CN">2026年超级跑车锦标赛精华：第二集 - 悉尼站</title>
