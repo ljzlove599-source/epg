@@ -1051,6 +1051,7 @@
   </programme>
   <programme start="20261205080500 +0800" stop="20261205090000 +0800" channel="tv31">
     <title lang="zh-Hans">星期六问责</title>
+    <desc lang="zh-Hans">星期六问责 12月5日</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/accountabilitytv</url>
   </programme>
   <programme start="20261205090000 +0800" stop="20261205093000 +0800" channel="tv31">
@@ -1062,10 +1063,13 @@
     <title lang="zh-Hans">Power Up Your English 2.0</title>
     <desc lang="zh-Hans">活力英语 2.0 - EP12</desc>
   </programme>
-  <programme start="20261205100000 +0800" stop="20261205110000 +0800" channel="tv31">
+  <programme start="20261205100000 +0800" stop="20261205104500 +0800" channel="tv31">
     <title lang="zh-Hans">中九龙绕道(九龙湾段) 通车仪式</title>
     <desc lang="zh-Hans">中九龙绕道(九龙湾段) 通车仪式</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/centralkowloonbypasskbscc</url>
+  </programme>
+  <programme start="20261205104500 +0800" stop="20261205110000 +0800" channel="tv31">
+    <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
   <programme start="20261205110000 +0800" stop="20261205112500 +0800" channel="tv31">
     <title lang="zh-Hans">香港故事 ---近水留情</title>
@@ -1075,20 +1079,18 @@
   <programme start="20261205112500 +0800" stop="20261205113000 +0800" channel="tv31">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
-  <programme start="20261205113000 +0800" stop="20261205140000 +0800" channel="tv31">
+  <programme start="20261205113000 +0800" stop="20261205142200 +0800" channel="tv31">
     <title lang="zh-Hans">2026年成都国际乒联混合团体世界杯</title>
     <desc lang="zh-Hans">准决赛(一)</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/ittfmtwc2026chengdu</url>
   </programme>
-  <programme start="20261205140000 +0800" stop="20261205140500 +0800" channel="tv31">
+  <programme start="20261205142200 +0800" stop="20261205142500 +0800" channel="tv31">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+  </programme>
+  <programme start="20261205142500 +0800" stop="20261205143000 +0800" channel="tv31">
     <title lang="zh-Hans">政正关你事 - 官员讲话摘要</title>
     <desc lang="zh-Hans">政正关你事 - 官员讲话摘要 #74 ( 李家超、林定国、蔡若莲 )</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
-  </programme>
-  <programme start="20261205140500 +0800" stop="20261205143000 +0800" channel="tv31">
-    <title lang="zh-Hans">时事摘录</title>
-    <desc lang="zh-Hans">时事摘录</desc>
-    <url>https://www.rthk.hk/tv/dtt31/programme/newsreview2026</url>
   </programme>
   <programme start="20261205143000 +0800" stop="20261205153000 +0800" channel="tv31">
     <title lang="zh-Hans">31看世界 - 周游列车- 再出发</title>
@@ -1207,6 +1209,7 @@
   </programme>
   <programme start="20261205080500 +0800" stop="20261205090000 +0800" channel="tv32">
     <title lang="zh-Hans">星期六问责</title>
+    <desc lang="zh-Hans">星期六问责 12月5日</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/accountabilitytv</url>
   </programme>
   <programme start="20261205090000 +0800" stop="20261205093000 +0800" channel="tv32">
@@ -1219,6 +1222,7 @@
   </programme>
   <programme start="20261205093500 +0800" stop="20261205103000 +0800" channel="tv32">
     <title lang="zh-Hans">理财新世代</title>
+    <desc lang="zh-Hans">理财新世代 12月5日</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/investmentera_tv</url>
   </programme>
   <programme start="20261205103000 +0800" stop="20261205103500 +0800" channel="tv32">
@@ -1405,6 +1409,7 @@
   </programme>
   <programme start="20261205210000 +0800" stop="20261205220000 +0800" channel="tv32">
     <title lang="zh-Hans">星期六问责</title>
+    <desc lang="zh-Hans">星期六问责 12月5日</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/accountabilitytv</url>
   </programme>
   <programme start="20261205220000 +0800" stop="20261205220500 +0800" channel="tv32">
@@ -1414,6 +1419,7 @@
   </programme>
   <programme start="20261205220500 +0800" stop="20261205230000 +0800" channel="tv32">
     <title lang="zh-Hans">理财新世代</title>
+    <desc lang="zh-Hans">理财新世代 12月5日</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/investmentera_tv</url>
   </programme>
   <programme start="20261205230000 +0800" stop="20261205233000 +0800" channel="tv32">
