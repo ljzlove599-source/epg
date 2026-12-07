@@ -6,7 +6,7 @@ $config = [
     // 多个 EPG 源地址，支持明文 xml 或者 .gz 压缩包
     'remote_urls'   => [
         'https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml',
-        'shturl.cc/o7YTaXoh8DhJ8uR0DDz5UMPl75szK1p5qDclzlkMZR4zqKQm0a3uQfYn2SzzNuZkxhkDjBaH',
+        'https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz',
     ],
     // 频道通配规则，fnmatch，不区分大小写
     'patterns'     => ['重庆*', 'CQTV*'],
