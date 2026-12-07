@@ -192,7 +192,7 @@ jobs:
         run: |
           echo "检查 PHP 脚本文件（目录：${PHP_SCRIPT_DIR}）..."
           declare -a scripts=(
-            "51zmt_epg.php" "cntvepg.php" "epg_4k.php" "epg_elta.php" "epg_baoer.php"
+            "51zmt_epg.php" "cntvepg.php" "epg_4k.php" "epg_elta.php" "epg_baoer.php" "epg_fujian.php"
             "kbro_epg.php" "mod.php" "nowtv_epg.php" "epg_4gtv.php" "epg_chongqing.php"  "epg_fenghuang.php"
             "rthk.php" "tdm_epg.php" "zhongtianam.php"
           )
@@ -287,7 +287,7 @@ jobs:
           declare -a expected_xml=(
             "4g.xml" "epg_51zmt.xml.gz"
             "cntv.xml.gz" "epg_4gtv.xml.gz"  "epg_fenghuang.xml.gz"
-            "epg_4k.xml" "epg_elta.xml"
+            "epg_4k.xml" "epg_elta.xml" "epg_fujian_tv.xml"
             "epg_nowtv.xml" "hami.xml" 
             "epg_zhongtianam.xml" "baoer.xml"
             "litv_epg.xml" "epg_chongqing.xml.gz"
