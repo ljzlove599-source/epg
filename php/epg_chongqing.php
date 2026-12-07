@@ -3,8 +3,11 @@ date_default_timezone_set('Asia/Shanghai');
 
 // ===================== 配置区（统一修改这里） =====================
 $config = [
-    // 源地址（明文 xml，非 gz）
-    'remote_url'   => 'https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml',
+    // 多个 EPG 源地址，支持明文 xml 或者 .gz 压缩包
+    'remote_urls'   => [
+        'https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml',
+        'shturl.cc/o7YTaXoh8DhJ8uR0DDz5UMPl75szK1p5qDclzlkMZR4zqKQm0a3uQfYn2SzzNuZkxhkDjBaH',
+    ],
     // 频道通配规则，fnmatch，不区分大小写
     'patterns'     => ['重庆*', 'CQTV*'],
 
@@ -27,13 +30,11 @@ $logDir      = $basePath . 'logs' . DIRECTORY_SEPARATOR;
 $cacheDir    = $basePath . 'cache' . DIRECTORY_SEPARATOR;
 
 $outGzFile   = $outputDir . 'epg_chongqing.xml.gz';
-$cacheRawFile = $cacheDir . 'epg_chongqing.raw';
 $logFile     = $logDir . 'epg_chongqing.log';
 $lockFile    = $logDir . 'epg_chongqing.lock';
 
 // ===================== 工具函数 =====================
-function writeLog($msg, $level = 'INFO')
-{
+function writeLog($msg, $level = 'INFO') {
     global $logFile, $max_log_size;
     if (file_exists($logFile) && filesize($logFile) > $max_log_size) {
         $bak = $logFile . '_bak_' . date('YmdHis');
@@ -45,8 +46,7 @@ function writeLog($msg, $level = 'INFO')
     file_put_contents($logFile, $line, FILE_APPEND | LOCK_EX);
 }
 
-function ensureDir($dir)
-{
+function ensureDir($dir) {
     if (!is_dir($dir)) {
         mkdir($dir, 0775, true);
         writeLog("自动创建目录：{$dir}");
@@ -57,8 +57,7 @@ function ensureDir($dir)
     }
 }
 
-function checkExtensions()
-{
+function checkExtensions() {
     $need = ['curl', 'SimpleXML', 'zlib'];
     foreach ($need as $ext) {
         if (!extension_loaded(strtolower($ext))) {
@@ -68,8 +67,7 @@ function checkExtensions()
     }
 }
 
-function getLock($lockPath)
-{
+function getLock($lockPath) {
     $fp = fopen($lockPath, 'c+');
     if (!$fp) {
         writeLog("锁文件创建失败：{$lockPath}", 'FATAL');
@@ -88,13 +86,11 @@ function getLock($lockPath)
     return $fp;
 }
 
-function xmlSafeStr($str): string
-{
+function xmlSafeStr($str): string {
     return htmlspecialchars((string)$str, ENT_XML1 | ENT_QUOTES, 'UTF-8');
 }
 
-function copyXmlTree(SimpleXMLElement $src, SimpleXMLElement $dst)
-{
+function copyXmlTree(SimpleXMLElement $src, SimpleXMLElement $dst) {
     foreach ($src->attributes() as $k => $v) {
         $dst->addAttribute((string)$k, xmlSafeStr((string)$v));
     }
@@ -104,14 +100,13 @@ function copyXmlTree(SimpleXMLElement $src, SimpleXMLElement $dst)
     }
 }
 
-function downloadRaw(array $cfg, $savePath): bool
-{
+function downloadRaw(array $cfg, string $url): string|false {
     $ua = 'PHP-EPG-Filter MultiEnv';
     for ($i = 1; $i <= $cfg['retry']; $i++) {
-        writeLog("第 {$i} 次下载源：{$cfg['remote_url']}");
+        writeLog("第 {$i} 次下载源：{$url}");
         $ch = curl_init();
         curl_setopt_array($ch, [
-            CURLOPT_URL            => $cfg['remote_url'],
+            CURLOPT_URL            => $url,
             CURLOPT_USERAGENT      => $ua,
             CURLOPT_TIMEOUT        => $cfg['timeout'],
             CURLOPT_CONNECTTIMEOUT => $cfg['timeout'],
@@ -149,30 +144,43 @@ function downloadRaw(array $cfg, $savePath): bool
             sleep(2);
             continue;
         }
-        file_put_contents($savePath, $raw, LOCK_EX);
-        writeLog("源文件已缓存到：{$savePath}，大小：" . strlen($raw));
-        return true;
+        return $raw;
     }
-    writeLog("全部重试失败，下载源失败", 'FATAL');
+    writeLog("全部重试失败，下载源失败：{$url}", 'ERROR');
     return false;
 }
 
-function readRawXml($filePath): string
-{
-    if (!file_exists($filePath)) return '';
-    $xml = file_get_contents($filePath);
+function decompressGz(string $bin): string|false {
+    $out = gzdecode($bin);
+    if ($out === false) {
+        writeLog("gzdecode 解压失败", 'ERROR');
+        return false;
+    }
+    return $out;
+}
+
+function readXmlText(string $rawBin, bool $isGz): string {
+    if ($isGz) {
+        $rawBin = decompressGz($rawBin);
+        if ($rawBin === false) return '';
+    }
+    $xml = $rawBin;
     $xml = preg_replace('/^\xEF\xBB\xBF/', '', $xml);
     $xml = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F]/', '', $xml);
     return $xml;
 }
 
-function saveToGz($content, $path, $level): int|false
-{
+function saveToGz($content, $path, $level): int|false {
     $fp = gzopen($path, 'wb' . $level);
     if (!$fp) return false;
     $w = gzwrite($fp, $content);
     gzclose($fp);
     return $w;
+}
+
+function isUrlGz(string $url): bool {
+    $ext = strtolower(pathinfo(parse_url($url, PHP_URL_PATH), PATHINFO_EXTENSION));
+    return $ext === 'gz';
 }
 
 // ===================== 主流程 =====================
@@ -182,89 +190,79 @@ ensureDir($logDir);
 ensureDir($cacheDir);
 $lock = getLock($lockFile);
 
-writeLog('====== EPG Filter Start (Multi-Env) ======');
+writeLog('====== EPG Filter Start (Multi-Source + Gz Support) ======');
 ini_set('memory_limit', '512M');
 libxml_use_internal_errors(true);
 libxml_disable_entity_loader(true);
 
-// 缓存逻辑
-$refresh = true;
-if (file_exists($cacheRawFile)) {
-    $age = time() - filemtime($cacheRawFile);
-    if ($age < $config['cache_ttl']) {
-        $refresh = false;
-        writeLog("缓存未过期，复用本地缓存");
-    } else {
-        writeLog("缓存过期，重新拉取远程源");
-    }
-}
-if ($refresh) {
-    if (!downloadRaw($config, $cacheRawFile)) {
-        exit(1);
-    }
-}
-
-$xmlText = readRawXml($cacheRawFile);
-if (empty($xmlText)) {
-    writeLog("读取 XML 为空", 'FATAL');
-    exit(1);
-}
-
-$src = simplexml_load_string($xmlText);
-if ($src === false) {
-    foreach (libxml_get_errors() as $e) {
-        writeLog("XML 解析错误：{$e->message} 行 {$e->line}", 'ERROR');
-    }
-    exit(1);
-}
-
 $target = new SimpleXMLElement('<?xml version="1.0" encoding="UTF-8"?><tv></tv>');
-$target->addAttribute('generator-info-name', 'PHP EPG Filter MultiEnv');
+$target->addAttribute('generator-info-name', 'PHP EPG Filter MultiEnv MultiSource');
 
 $matchedCid = [];
-$listName = [];
-$channelCount = 0;
+$allChannelList = [];
+$totalChannel = 0;
+$totalProg = 0;
 
-foreach ($src->channel as $ch) {
-    $cid = trim((string)$ch['id']);
-    $dn  = trim((string)($ch->{'display-name'}[0] ?? ''));
-    if (empty($cid) || empty($dn)) continue;
-
-    $ok = false;
-    foreach ($config['patterns'] as $p) {
-        if (fnmatch($p, $dn, FNM_CASEFOLD)) {
-            $ok = true;
-            break;
-        }
+foreach ($config['remote_urls'] as $srcUrl) {
+    writeLog("-------- 开始处理源：{$srcUrl} --------");
+    $bin = downloadRaw($config, $srcUrl);
+    if ($bin === false) {
+        continue;
     }
-    if (!$ok) continue;
-    if (isset($matchedCid[$cid])) continue;
+    $isGz = isUrlGz($srcUrl);
+    $xmlText = readXmlText($bin, $isGz);
+    if (empty($xmlText)) {
+        writeLog("该源解析后 XML 为空，跳过：{$srcUrl}", 'WARN');
+        continue;
+    }
+    $src = simplexml_load_string($xmlText);
+    if ($src === false) {
+        foreach (libxml_get_errors() as $e) {
+            writeLog("XML 解析错误：{$e->message} 行 {$e->line}", 'ERROR');
+        }
+        continue;
+    }
 
-    $matchedCid[$cid] = true;
-    $channelCount++;
-    $listName[] = "{$dn} (ID:{$cid})";
-    writeLog("匹配频道：{$dn} | {$cid}");
+    // 合并频道，cid 去重
+    foreach ($src->channel as $ch) {
+        $cid = trim((string)$ch['id']);
+        $dn  = trim((string)($ch->{'display-name'}[0] ?? ''));
+        if (empty($cid) || empty($dn)) continue;
+        $ok = false;
+        foreach ($config['patterns'] as $p) {
+            if (fnmatch($p, $dn, FNM_CASEFOLD)) {
+                $ok = true;
+                break;
+            }
+        }
+        if (!$ok) continue;
+        if (isset($matchedCid[$cid])) continue;
 
-    $newCh = $target->addChild('channel');
-    copyXmlTree($ch, $newCh);
+        $matchedCid[$cid] = true;
+        $totalChannel++;
+        $allChannelList[] = "{$dn} (ID:{$cid})";
+        writeLog("匹配频道：{$dn} | {$cid}");
+
+        $newCh = $target->addChild('channel');
+        copyXmlTree($ch, $newCh);
+    }
+
+    // 合并节目，只保留已经匹配到的 cid
+    foreach ($src->programme as $prog) {
+        $pcid = trim((string)$prog['channel']);
+        if (!isset($matchedCid[$pcid])) continue;
+        $newP = $target->addChild('programme');
+        copyXmlTree($prog, $newP);
+        $totalProg++;
+    }
 }
 
-writeLog("频道匹配完成，共 {$channelCount} 个唯一频道");
-if ($listName) {
-    writeLog("列表：" . implode(' | ', $listName));
+writeLog("全部源处理完毕，共 {$totalChannel} 个唯一频道，{$totalProg} 条节目");
+if ($allChannelList) {
+    writeLog("匹配频道列表：" . implode(' | ', $allChannelList));
 } else {
-    writeLog("警告：没有匹配任何频道，请检查 pattern", 'WARNING');
+    writeLog("警告：没有匹配任何频道，请检查 pattern 或源地址", 'WARNING');
 }
-
-$progCount = 0;
-foreach ($src->programme as $prog) {
-    $pcid = trim((string)$prog['channel']);
-    if (!isset($matchedCid[$pcid])) continue;
-    $newP = $target->addChild('programme');
-    copyXmlTree($prog, $newP);
-    $progCount++;
-}
-writeLog("节目筛选完成，共 {$progCount} 条节目");
 
 $finalXml = $target->asXML();
 if (empty($finalXml)) {
@@ -284,7 +282,8 @@ if ($gzSize === false) {
 }
 writeLog("输出压缩文件：{$outGzFile}，压缩后大小：{$gzSize}");
 
-writeLog("任务结束。频道：{$channelCount}，节目：{$progCount}");
+writeLog("任务结束。频道：{$totalChannel}，节目：{$totalProg}");
 writeLog('====== EPG Filter End ======' . PHP_EOL);
 exit(0);
+
 
