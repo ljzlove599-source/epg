@@ -3,7 +3,7 @@ date_default_timezone_set('Asia/Shanghai');
 
 // ===================== 配置区（统一修改这里） =====================
 $config = [
-    // 源地址
+    // 源地址（明文 xml，非 gz）
     'remote_url'   => 'https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml',
     // 频道通配规则，fnmatch，不区分大小写
     'patterns'     => ['重庆*', 'CQTV*'],
@@ -27,10 +27,9 @@ $logDir      = $basePath . 'logs' . DIRECTORY_SEPARATOR;
 $cacheDir    = $basePath . 'cache' . DIRECTORY_SEPARATOR;
 
 $outGzFile   = $outputDir . 'epg_chongqing.xml.gz';
-$cacheGzFile = $cacheDir . 'epg_chongqing.gz';
+$cacheRawFile = $cacheDir . 'epg_chongqing.raw';
 $logFile     = $logDir . 'epg_chongqing.log';
 $lockFile    = $logDir . 'epg_chongqing.lock';
-// $outRawFile  = $outputDir . 'epg_chongqing.xml'; // 如需原始xml放开
 
 // ===================== 工具函数 =====================
 function writeLog($msg, $level = 'INFO')
@@ -105,7 +104,7 @@ function copyXmlTree(SimpleXMLElement $src, SimpleXMLElement $dst)
     }
 }
 
-function downloadGz(array $cfg, $savePath): bool
+function downloadRaw(array $cfg, $savePath): bool
 {
     $ua = 'PHP-EPG-Filter MultiEnv';
     for ($i = 1; $i <= $cfg['retry']; $i++) {
@@ -158,19 +157,10 @@ function downloadGz(array $cfg, $savePath): bool
     return false;
 }
 
-function readGzXml($gzPath): string
+function readRawXml($filePath): string
 {
-    if (!file_exists($gzPath)) return '';
-    $h = gzopen($gzPath, 'rb');
-    if (!$h) {
-        writeLog("解压失败：{$gzPath}", 'FATAL');
-        exit(1);
-    }
-    $xml = '';
-    while (!gzeof($h)) {
-        $xml .= gzread($h, 40960);
-    }
-    gzclose($h);
+    if (!file_exists($filePath)) return '';
+    $xml = file_get_contents($filePath);
     $xml = preg_replace('/^\xEF\xBB\xBF/', '', $xml);
     $xml = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F]/', '', $xml);
     return $xml;
@@ -195,12 +185,12 @@ $lock = getLock($lockFile);
 writeLog('====== EPG Filter Start (Multi-Env) ======');
 ini_set('memory_limit', '512M');
 libxml_use_internal_errors(true);
-libxml_disable_entity_loader(true); // 安全，防 XXE
+libxml_disable_entity_loader(true);
 
 // 缓存逻辑
 $refresh = true;
-if (file_exists($cacheGzFile)) {
-    $age = time() - filemtime($cacheGzFile);
+if (file_exists($cacheRawFile)) {
+    $age = time() - filemtime($cacheRawFile);
     if ($age < $config['cache_ttl']) {
         $refresh = false;
         writeLog("缓存未过期，复用本地缓存");
@@ -209,14 +199,14 @@ if (file_exists($cacheGzFile)) {
     }
 }
 if ($refresh) {
-    if (!downloadGz($config, $cacheGzFile)) {
+    if (!downloadRaw($config, $cacheRawFile)) {
         exit(1);
     }
 }
 
-$xmlText = readGzXml($cacheGzFile);
+$xmlText = readRawXml($cacheRawFile);
 if (empty($xmlText)) {
-    writeLog("解压后的 XML 为空", 'FATAL');
+    writeLog("读取 XML 为空", 'FATAL');
     exit(1);
 }
 
@@ -294,9 +284,7 @@ if ($gzSize === false) {
 }
 writeLog("输出压缩文件：{$outGzFile}，压缩后大小：{$gzSize}");
 
-// 如需原始 XML，放开下面
-// file_put_contents($outRawFile, $finalXml, LOCK_EX);
-
 writeLog("任务结束。频道：{$channelCount}，节目：{$progCount}");
 writeLog('====== EPG Filter End ======' . PHP_EOL);
 exit(0);
+
