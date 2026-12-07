@@ -1400,8 +1400,8 @@
     <title lang="zh">ViuTV News</title>
     <desc lang="zh">Get up to speed on critical news and events in Hong Kong and around the rest of the world. We give our viewers insight on the stories that matter the most, ranging from business to breaking news, key events, as well as all the latest sporting action, twice daily.</desc>
   </programme>
-  <programme start="20261213231500 +0800" stop="20261214101500 +0800" channel="096">
-    <title lang="zh">节目待定</title>
+  <programme start="20261213231500 +0800" stop="20261214011500 +0800" channel="096">
+    <title lang="zh">西班牙甲组足球联赛 第157集 -拉科鲁尼亚 对 毕尔包</title>
   </programme>
   <programme start="20261206001500 +0800" stop="20261206004500 +0800" channel="099">
     <title lang="zh">调教你男友 第9集 -女友</title>
@@ -2536,7 +2536,7 @@
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="099">
     <title lang="zh">属于钢琴的……悠长假期</title>
   </programme>
-  <programme start="20261213233000 +0800" stop="20261214103000 +0800" channel="099">
+  <programme start="20261213233000 +0800" stop="20261214000000 +0800" channel="099">
     <title lang="zh">SPY×FAMILY间谍家家酒 第三季 第47集 -奥斯汀的烦恼 / 普通的聚餐</title>
     <desc lang="zh">自从巴士劫持事件后，赛希尔宿舍的指导老师奥斯汀便饱受失眠之苦。在韩德森的介绍下，他决定接受洛伊德的诊察。交谈过程中，洛伊德察觉奥斯汀似乎在说谎，开始对此起了疑心。看来，他的失眠原因似乎另有隐情…&#13;
 &#13;
@@ -3300,7 +3300,7 @@
     <title lang="zh">CROSSROAD 〜急诊救命的约定〜 第1集</title>
     <desc lang="zh">故事以分秒必争的急诊最前线为舞台，讲述年轻的急诊医生、救护员与警察，虽然职业不同，却同样怀抱着救人的热血信念。面对职权欺凌、虐待等残酷的社会现实，以及不合理的体制墙壁，他们在理想与现实的夹缝中历经挫折与挣扎，最终一同交织出青涩而热血的正义，传递生命的接力棒并获得成长。</desc>
   </programme>
-  <programme start="20261213230000 +0800" stop="20261214100000 +0800" channel="102">
+  <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="102">
     <title lang="zh">私人银行家 第8集</title>
     <desc lang="zh">主角安野浩一，专为资产超过10亿日元的富豪服务，作为「私人银行家」精心保护客人的财富。他的职业生涯由证券人开始并一步一步成为业界传奇人物，管理着多名富有客户的财富。除了资产管理之外，也用一切可能的方式来解决富裕客人面临的问题，例如家庭成员之间的冲突。</desc>
   </programme>
@@ -4076,7 +4076,7 @@
   <programme start="20261213223000 +0800" stop="20261213233000 +0800" channel="105">
     <title lang="zh">我的秘密室友 第12集</title>
   </programme>
-  <programme start="20261213233000 +0800" stop="20261214103000 +0800" channel="105">
+  <programme start="20261213233000 +0800" stop="20261214003000 +0800" channel="105">
     <title lang="zh">我的秘密室友 第13集</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206020000 +0800" channel="106">
@@ -5019,7 +5019,7 @@
     <title lang="zh">职来职往2026 秋招季 第1集 -清华博士引发人才争夺战</title>
     <desc lang="zh">打破传统求职单向选择的逻辑，从企业「灭灯挑错」的评判模式，升级为发掘求职者自身闪光点的赋能模式。企业面试官可以随时爆灯抛出橄榄枝，同步明确岗位与薪酬待遇，大幅拓宽求职者的选择空间，让双向匹配更高效、更真诚。</desc>
   </programme>
-  <programme start="20261213230000 +0800" stop="20261214100000 +0800" channel="108">
+  <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="108">
     <title lang="zh">艺江南 第3季 第12集</title>
     <desc lang="zh">聚焦中国优秀文化传统，讲述文化名家和文艺人才的故事及师徒传习技艺的过程，记录与展现“名师带徒”计画创作成果。</desc>
   </programme>
@@ -41723,8 +41723,8 @@ close to the</desc>
     <desc lang="zh">An international news bulletin, presented live from the newsroom.</desc>
   </programme>
   <programme start="20261213131400 +0800" stop="20261213132100 +0800" channel="327">
-    <title lang="zh">News[直播]</title>
-    <desc lang="zh">An international news bulletin, presented live from the newsroom.</desc>
+    <title lang="zh">Sports</title>
+    <desc lang="zh">A summary of world sports news of the day, both on and off the pitch.</desc>
   </programme>
   <programme start="20261213132100 +0800" stop="20261213133000 +0800" channel="327">
     <title lang="zh">The Observers</title>
@@ -70531,8 +70531,773 @@ close to the</desc>
   <programme start="20261207025700 +0800" stop="20261207034400 +0800" channel="541">
     <title lang="zh">电视剧 画眉</title>
   </programme>
-  <programme start="20261207034400 +0800" stop="20261207144400 +0800" channel="541">
+  <programme start="20261207034400 +0800" stop="20261207043000 +0800" channel="541">
     <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261207043000 +0800" stop="20261207050000 +0800" channel="541">
+    <title lang="zh">寻古中国</title>
+  </programme>
+  <programme start="20261207050000 +0800" stop="20261207053000 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261207053000 +0800" stop="20261207060000 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261207060000 +0800" stop="20261207083000 +0800" channel="541">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20261207083000 +0800" stop="20261207091200 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261207091200 +0800" stop="20261207095800 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261207095800 +0800" stop="20261207104400 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261207104400 +0800" stop="20261207113000 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261207113000 +0800" stop="20261207120000 +0800" channel="541">
+    <title lang="zh">文脉春秋</title>
+  </programme>
+  <programme start="20261207120000 +0800" stop="20261207123200 +0800" channel="541">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20261207123200 +0800" stop="20261207130100 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261207130100 +0800" stop="20261207134700 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261207134700 +0800" stop="20261207143300 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261207143300 +0800" stop="20261207151900 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261207151900 +0800" stop="20261207160600 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261207160600 +0800" stop="20261207161200 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261207161200 +0800" stop="20261207164200 +0800" channel="541">
+    <title lang="zh">门楣之上</title>
+  </programme>
+  <programme start="20261207164200 +0800" stop="20261207172600 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261207172600 +0800" stop="20261207190000 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261207190000 +0800" stop="20261207193200 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261207193200 +0800" stop="20261207193500 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261207193500 +0800" stop="20261207194100 +0800" channel="541">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261207194100 +0800" stop="20261207200800 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261207200800 +0800" stop="20261207205400 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261207205400 +0800" stop="20261207214000 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261207214000 +0800" stop="20261207214300 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261207214300 +0800" stop="20261207220000 +0800" channel="541">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20261207220000 +0800" stop="20261207223200 +0800" channel="541">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261207223200 +0800" stop="20261207232100 +0800" channel="541">
+    <title lang="zh">千年徽州</title>
+  </programme>
+  <programme start="20261207232100 +0800" stop="20261208000700 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261208000700 +0800" stop="20261208005500 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261208005500 +0800" stop="20261208022900 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261208022900 +0800" stop="20261208025000 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261208025000 +0800" stop="20261208025700 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261208025700 +0800" stop="20261208025900 +0800" channel="541">
+    <title lang="zh">请您欣赏</title>
+  </programme>
+  <programme start="20261208025900 +0800" stop="20261208034600 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261208034600 +0800" stop="20261208043200 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261208043200 +0800" stop="20261208050000 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261208050000 +0800" stop="20261208053000 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261208053000 +0800" stop="20261208060000 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261208060000 +0800" stop="20261208083000 +0800" channel="541">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20261208083000 +0800" stop="20261208091200 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261208091200 +0800" stop="20261208095800 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261208095800 +0800" stop="20261208104400 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261208104400 +0800" stop="20261208113000 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261208113000 +0800" stop="20261208120000 +0800" channel="541">
+    <title lang="zh">文脉春秋</title>
+  </programme>
+  <programme start="20261208120000 +0800" stop="20261208123200 +0800" channel="541">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20261208123200 +0800" stop="20261208130100 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261208130100 +0800" stop="20261208134700 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261208134700 +0800" stop="20261208143400 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261208143400 +0800" stop="20261208152000 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261208152000 +0800" stop="20261208160800 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261208160800 +0800" stop="20261208161400 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261208161400 +0800" stop="20261208164400 +0800" channel="541">
+    <title lang="zh">门楣之上</title>
+  </programme>
+  <programme start="20261208164400 +0800" stop="20261208172800 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261208172800 +0800" stop="20261208190000 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261208190000 +0800" stop="20261208193200 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261208193200 +0800" stop="20261208193500 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261208193500 +0800" stop="20261208194100 +0800" channel="541">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261208194100 +0800" stop="20261208200800 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261208200800 +0800" stop="20261208205400 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261208205400 +0800" stop="20261208214000 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261208214000 +0800" stop="20261208214300 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261208214300 +0800" stop="20261208220000 +0800" channel="541">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20261208220000 +0800" stop="20261208223200 +0800" channel="541">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261208223200 +0800" stop="20261208232100 +0800" channel="541">
+    <title lang="zh">千年徽州</title>
+  </programme>
+  <programme start="20261208232100 +0800" stop="20261209000700 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261209000700 +0800" stop="20261209005500 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261209005500 +0800" stop="20261209022700 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261209022700 +0800" stop="20261209024800 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261209024800 +0800" stop="20261209025300 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261209025300 +0800" stop="20261209025500 +0800" channel="541">
+    <title lang="zh">请您欣赏</title>
+  </programme>
+  <programme start="20261209025500 +0800" stop="20261209025900 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261209025900 +0800" stop="20261209034600 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261209034600 +0800" stop="20261209043200 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261209043200 +0800" stop="20261209050000 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261209050000 +0800" stop="20261209053000 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261209053000 +0800" stop="20261209060000 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261209060000 +0800" stop="20261209083000 +0800" channel="541">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20261209083000 +0800" stop="20261209091200 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261209091200 +0800" stop="20261209095800 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261209095800 +0800" stop="20261209104400 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261209104400 +0800" stop="20261209113000 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261209113000 +0800" stop="20261209120000 +0800" channel="541">
+    <title lang="zh">文脉春秋</title>
+  </programme>
+  <programme start="20261209120000 +0800" stop="20261209123200 +0800" channel="541">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20261209123200 +0800" stop="20261209130100 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261209130100 +0800" stop="20261209134700 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261209134700 +0800" stop="20261209143300 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261209143300 +0800" stop="20261209151900 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261209151900 +0800" stop="20261209160600 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261209160600 +0800" stop="20261209161700 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261209161700 +0800" stop="20261209164700 +0800" channel="541">
+    <title lang="zh">门楣之上</title>
+  </programme>
+  <programme start="20261209164700 +0800" stop="20261209173100 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261209173100 +0800" stop="20261209190000 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209193200 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261209193200 +0800" stop="20261209193500 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261209193500 +0800" stop="20261209194100 +0800" channel="541">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261209194100 +0800" stop="20261209200800 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261209200800 +0800" stop="20261209205400 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261209205400 +0800" stop="20261209214000 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261209214000 +0800" stop="20261209214300 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261209214300 +0800" stop="20261209220000 +0800" channel="541">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20261209220000 +0800" stop="20261209223200 +0800" channel="541">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261209223200 +0800" stop="20261209232200 +0800" channel="541">
+    <title lang="zh">大黄河</title>
+  </programme>
+  <programme start="20261209232200 +0800" stop="20261210000800 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261210000800 +0800" stop="20261210005600 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261210005600 +0800" stop="20261210022500 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261210022500 +0800" stop="20261210024600 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261210024600 +0800" stop="20261210025300 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261210025300 +0800" stop="20261210025500 +0800" channel="541">
+    <title lang="zh">请您欣赏</title>
+  </programme>
+  <programme start="20261210025500 +0800" stop="20261210025900 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261210025900 +0800" stop="20261210034600 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261210034600 +0800" stop="20261210043200 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261210043200 +0800" stop="20261210050000 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261210050000 +0800" stop="20261210053000 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261210053000 +0800" stop="20261210060000 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261210060000 +0800" stop="20261210083000 +0800" channel="541">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20261210083000 +0800" stop="20261210091200 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261210091200 +0800" stop="20261210095800 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261210095800 +0800" stop="20261210104400 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261210104400 +0800" stop="20261210113000 +0800" channel="541">
+    <title lang="zh">电视剧 护宝寻踪</title>
+  </programme>
+  <programme start="20261210113000 +0800" stop="20261210120000 +0800" channel="541">
+    <title lang="zh">文脉春秋</title>
+  </programme>
+  <programme start="20261210120000 +0800" stop="20261210123200 +0800" channel="541">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20261210123200 +0800" stop="20261210130100 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261210130100 +0800" stop="20261210134700 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261210134700 +0800" stop="20261210143400 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261210143400 +0800" stop="20261210152000 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261210152000 +0800" stop="20261210160800 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261210160800 +0800" stop="20261210161400 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261210161400 +0800" stop="20261210164400 +0800" channel="541">
+    <title lang="zh">门楣之上</title>
+  </programme>
+  <programme start="20261210164400 +0800" stop="20261210172800 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261210172800 +0800" stop="20261210190000 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210193200 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261210193200 +0800" stop="20261210193500 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261210193500 +0800" stop="20261210194100 +0800" channel="541">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261210194100 +0800" stop="20261210200800 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261210200800 +0800" stop="20261210205400 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261210205400 +0800" stop="20261210214000 +0800" channel="541">
+    <title lang="zh">电视剧 多喜一家人</title>
+  </programme>
+  <programme start="20261210214000 +0800" stop="20261210214300 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261210214300 +0800" stop="20261210220000 +0800" channel="541">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20261210220000 +0800" stop="20261210223200 +0800" channel="541">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261210223200 +0800" stop="20261210232200 +0800" channel="541">
+    <title lang="zh">大黄河</title>
+  </programme>
+  <programme start="20261210232200 +0800" stop="20261211000800 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261211000800 +0800" stop="20261211005600 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261211005600 +0800" stop="20261211022800 +0800" channel="541">
+    <title lang="zh">简牍探中华</title>
+  </programme>
+  <programme start="20261211022800 +0800" stop="20261211024900 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261211024900 +0800" stop="20261211025400 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261211025400 +0800" stop="20261211025500 +0800" channel="541">
+    <title lang="zh">请您欣赏</title>
+  </programme>
+  <programme start="20261211025500 +0800" stop="20261211025900 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261211025900 +0800" stop="20261211034600 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261211034600 +0800" stop="20261211043200 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261211043200 +0800" stop="20261211050000 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261211050000 +0800" stop="20261211053000 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261211053000 +0800" stop="20261211060000 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261211060000 +0800" stop="20261211083000 +0800" channel="541">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20261211083000 +0800" stop="20261211091200 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261211091200 +0800" stop="20261211095800 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261211095800 +0800" stop="20261211104400 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261211104400 +0800" stop="20261211113000 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261211113000 +0800" stop="20261211120000 +0800" channel="541">
+    <title lang="zh">文脉春秋</title>
+  </programme>
+  <programme start="20261211120000 +0800" stop="20261211123200 +0800" channel="541">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20261211123200 +0800" stop="20261211130100 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261211130100 +0800" stop="20261211134700 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261211134700 +0800" stop="20261211143300 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261211143300 +0800" stop="20261211151900 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261211151900 +0800" stop="20261211160600 +0800" channel="541">
+    <title lang="zh">电视剧 九个弹孔</title>
+  </programme>
+  <programme start="20261211160600 +0800" stop="20261211161700 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261211161700 +0800" stop="20261211164700 +0800" channel="541">
+    <title lang="zh">门楣之上</title>
+  </programme>
+  <programme start="20261211164700 +0800" stop="20261211173100 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261211173100 +0800" stop="20261211190000 +0800" channel="541">
+    <title lang="zh">成语探华夏</title>
+  </programme>
+  <programme start="20261211190000 +0800" stop="20261211193200 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261211193200 +0800" stop="20261211193500 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261211193500 +0800" stop="20261211194100 +0800" channel="541">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261211194100 +0800" stop="20261211200800 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261211200800 +0800" stop="20261211214000 +0800" channel="541">
+    <title lang="zh">三餐四季</title>
+  </programme>
+  <programme start="20261211214000 +0800" stop="20261211214300 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261211214300 +0800" stop="20261211220000 +0800" channel="541">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20261211220000 +0800" stop="20261211223200 +0800" channel="541">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261211223200 +0800" stop="20261211232200 +0800" channel="541">
+    <title lang="zh">大黄河</title>
+  </programme>
+  <programme start="20261211232200 +0800" stop="20261212000800 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261212000800 +0800" stop="20261212005600 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261212005600 +0800" stop="20261212022500 +0800" channel="541">
+    <title lang="zh">成语探华夏</title>
+  </programme>
+  <programme start="20261212022500 +0800" stop="20261212024600 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261212024600 +0800" stop="20261212025000 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261212025000 +0800" stop="20261212025400 +0800" channel="541">
+    <title lang="zh">请您欣赏</title>
+  </programme>
+  <programme start="20261212025400 +0800" stop="20261212025900 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261212025900 +0800" stop="20261212034600 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261212034600 +0800" stop="20261212043200 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261212043200 +0800" stop="20261212050000 +0800" channel="541">
+    <title lang="zh">今日说法</title>
+  </programme>
+  <programme start="20261212050000 +0800" stop="20261212053000 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261212053000 +0800" stop="20261212060000 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261212060000 +0800" stop="20261212083000 +0800" channel="541">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20261212083000 +0800" stop="20261212091200 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261212091200 +0800" stop="20261212095800 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261212095800 +0800" stop="20261212104400 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261212104400 +0800" stop="20261212113000 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261212113000 +0800" stop="20261212120000 +0800" channel="541">
+    <title lang="zh">文脉春秋</title>
+  </programme>
+  <programme start="20261212120000 +0800" stop="20261212123200 +0800" channel="541">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20261212123200 +0800" stop="20261212130300 +0800" channel="541">
+    <title lang="zh">农耕探文明</title>
+  </programme>
+  <programme start="20261212130300 +0800" stop="20261212134900 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261212134900 +0800" stop="20261212143600 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261212143600 +0800" stop="20261212152200 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261212152200 +0800" stop="20261212161000 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261212161000 +0800" stop="20261212161600 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261212161600 +0800" stop="20261212164600 +0800" channel="541">
+    <title lang="zh">门楣之上</title>
+  </programme>
+  <programme start="20261212164600 +0800" stop="20261212173000 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261212173000 +0800" stop="20261212190000 +0800" channel="541">
+    <title lang="zh">成语探华夏</title>
+  </programme>
+  <programme start="20261212190000 +0800" stop="20261212193200 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261212193200 +0800" stop="20261212193500 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261212193500 +0800" stop="20261212194100 +0800" channel="541">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261212194100 +0800" stop="20261212200800 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261212200800 +0800" stop="20261212214000 +0800" channel="541">
+    <title lang="zh">金石探文明</title>
+  </programme>
+  <programme start="20261212214000 +0800" stop="20261212214300 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261212214300 +0800" stop="20261212220000 +0800" channel="541">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20261212220000 +0800" stop="20261212223200 +0800" channel="541">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261212223200 +0800" stop="20261212232200 +0800" channel="541">
+    <title lang="zh">大黄河</title>
+  </programme>
+  <programme start="20261212232200 +0800" stop="20261213000800 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261213000800 +0800" stop="20261213005600 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
+  </programme>
+  <programme start="20261213005600 +0800" stop="20261213022600 +0800" channel="541">
+    <title lang="zh">成语探华夏</title>
+  </programme>
+  <programme start="20261213022600 +0800" stop="20261213023700 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261213023700 +0800" stop="20261213024900 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261213024900 +0800" stop="20261213025300 +0800" channel="541">
+    <title lang="zh">请您欣赏</title>
+  </programme>
+  <programme start="20261213025300 +0800" stop="20261213025700 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261213025700 +0800" stop="20261213034400 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261213034400 +0800" stop="20261213043000 +0800" channel="541">
+    <title lang="zh">电视剧 画眉</title>
+  </programme>
+  <programme start="20261213043000 +0800" stop="20261213050000 +0800" channel="541">
+    <title lang="zh">寻古中国</title>
+  </programme>
+  <programme start="20261213050000 +0800" stop="20261213053000 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261213060000 +0800" stop="20261213083000 +0800" channel="541">
+    <title lang="zh">朝闻天下</title>
+  </programme>
+  <programme start="20261213083000 +0800" stop="20261213091200 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261213091200 +0800" stop="20261213095800 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261213095800 +0800" stop="20261213104400 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261213104400 +0800" stop="20261213113000 +0800" channel="541">
+    <title lang="zh">电视剧 江海潮生</title>
+  </programme>
+  <programme start="20261213113000 +0800" stop="20261213120000 +0800" channel="541">
+    <title lang="zh">文脉春秋</title>
+  </programme>
+  <programme start="20261213120000 +0800" stop="20261213123200 +0800" channel="541">
+    <title lang="zh">新闻30分</title>
+  </programme>
+  <programme start="20261213123200 +0800" stop="20261213130300 +0800" channel="541">
+    <title lang="zh">农耕探文明</title>
+  </programme>
+  <programme start="20261213130300 +0800" stop="20261213134900 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261213134900 +0800" stop="20261213143600 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261213143600 +0800" stop="20261213152200 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261213152200 +0800" stop="20261213161000 +0800" channel="541">
+    <title lang="zh">电视剧 兵自风中来</title>
+  </programme>
+  <programme start="20261213161000 +0800" stop="20261213161600 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261213161600 +0800" stop="20261213164600 +0800" channel="541">
+    <title lang="zh">门楣之上</title>
+  </programme>
+  <programme start="20261213164600 +0800" stop="20261213173000 +0800" channel="541">
+    <title lang="zh">生活圈</title>
+  </programme>
+  <programme start="20261213173000 +0800" stop="20261213190000 +0800" channel="541">
+    <title lang="zh">成语探华夏</title>
+  </programme>
+  <programme start="20261213190000 +0800" stop="20261213193200 +0800" channel="541">
+    <title lang="zh">新闻联播</title>
+  </programme>
+  <programme start="20261213193200 +0800" stop="20261213193500 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261213193500 +0800" stop="20261213194100 +0800" channel="541">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261213194100 +0800" stop="20261213200800 +0800" channel="541">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261213200800 +0800" stop="20261213213600 +0800" channel="541">
+    <title lang="zh">金石探文明</title>
+  </programme>
+  <programme start="20261213213600 +0800" stop="20261213214000 +0800" channel="541">
+    <title lang="zh">精彩一刻</title>
+  </programme>
+  <programme start="20261213214000 +0800" stop="20261213214300 +0800" channel="541">
+    <title lang="zh">公益宣传短片</title>
+  </programme>
+  <programme start="20261213214300 +0800" stop="20261213220000 +0800" channel="541">
+    <title lang="zh">焦点访谈</title>
+  </programme>
+  <programme start="20261213220000 +0800" stop="20261213223200 +0800" channel="541">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261213223200 +0800" stop="20261213232200 +0800" channel="541">
+    <title lang="zh">大黄河</title>
+  </programme>
+  <programme start="20261213232200 +0800" stop="20261214000800 +0800" channel="541">
+    <title lang="zh">电视剧 南来北往</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206004500 +0800" channel="542">
     <title lang="zh">电视剧</title>
@@ -75848,7 +76613,7 @@ close to the</desc>
   <programme start="20261213220000 +0800" stop="20261213230000 +0800" channel="611">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213230000 +0800" stop="20261214100000 +0800" channel="611">
+  <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="611">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206020000 +0800" channel="612">
@@ -76139,7 +76904,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="612">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213220000 +0800" stop="20261214090000 +0800" channel="612">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="612">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206020000 +0800" channel="613">
@@ -76427,7 +77192,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="613">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213220000 +0800" stop="20261214090000 +0800" channel="613">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="613">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206013000 +0800" stop="20261206040000 +0800" channel="620">
@@ -77780,7 +78545,7 @@ close to the</desc>
   <programme start="20261213211500 +0800" stop="20261213213000 +0800" channel="621">
     <title lang="zh">英超金球 -第十四周</title>
   </programme>
-  <programme start="20261213213000 +0800" stop="20261214083000 +0800" channel="621">
+  <programme start="20261213213000 +0800" stop="20261214000000 +0800" channel="621">
     <title lang="zh">英格兰超级联赛 -阿仙奴 对 般尼茅夫[直播]</title>
   </programme>
   <programme start="20261206010000 +0800" stop="20261206033000 +0800" channel="622">
@@ -77948,7 +78713,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213215000 +0800" channel="622">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213215000 +0800" stop="20261214085000 +0800" channel="622">
+  <programme start="20261213215000 +0800" stop="20261214000000 +0800" channel="622">
     <title lang="zh">英格兰超级联赛 -白礼顿 对 爱华顿[直播]</title>
   </programme>
   <programme start="20261206010000 +0800" stop="20261206040000 +0800" channel="623">
@@ -78098,7 +78863,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213215000 +0800" channel="623">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213215000 +0800" stop="20261214085000 +0800" channel="623">
+  <programme start="20261213215000 +0800" stop="20261214000000 +0800" channel="623">
     <title lang="zh">英格兰超级联赛 -新特兰 对 诺定咸森林[直播]</title>
   </programme>
   <programme start="20261206010000 +0800" stop="20261206040000 +0800" channel="624">
@@ -78242,7 +79007,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="624">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="624">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="624">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206040000 +0800" channel="625">
@@ -78386,7 +79151,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="625">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="625">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="625">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206040000 +0800" channel="626">
@@ -78530,7 +79295,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="626">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="626">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="626">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206040000 +0800" channel="627">
@@ -78674,7 +79439,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="627">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="627">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="627">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206040000 +0800" channel="628">
@@ -78818,7 +79583,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="628">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="628">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="628">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206040000 +0800" channel="629">
@@ -78962,7 +79727,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="629">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="629">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="629">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206010000 +0800" channel="630">
@@ -79239,7 +80004,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261209091500 +0800" stop="20261209093000 +0800" channel="630">
-    <title lang="zh">英超金球 -第十二周</title>
+    <title lang="zh">一CUE过百 第220集</title>
   </programme>
   <programme start="20261209093000 +0800" stop="20261209143000 +0800" channel="630">
     <title lang="zh">BWF 世界巡回赛 总决赛 2026 -第一天分组赛1 (B)[直播]</title>
@@ -79263,7 +80028,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261209164500 +0800" stop="20261209170000 +0800" channel="630">
-    <title lang="zh">英超金球 -第十二周</title>
+    <title lang="zh">一CUE过百 第220集</title>
   </programme>
   <programme start="20261209170000 +0800" stop="20261209220000 +0800" channel="630">
     <title lang="zh">BWF 世界巡回赛 总决赛 2026 -第一天分组赛2 (B)[直播]</title>
@@ -79562,7 +80327,7 @@ close to the</desc>
   <programme start="20261213223000 +0800" stop="20261213230000 +0800" channel="630">
     <title lang="zh">英超故事26/27 -朴智星</title>
   </programme>
-  <programme start="20261213230000 +0800" stop="20261214100000 +0800" channel="630">
+  <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="630">
     <title lang="zh">英格兰超级联赛精华 -第十二周</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206010000 +0800" channel="631">
@@ -80144,7 +80909,7 @@ close to the</desc>
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="631">
     <title lang="zh">今周ATP 2026 第47集</title>
   </programme>
-  <programme start="20261213233000 +0800" stop="20261214103000 +0800" channel="631">
+  <programme start="20261213233000 +0800" stop="20261214000000 +0800" channel="631">
     <title lang="zh">英超故事26/27 -朴智星</title>
   </programme>
   <programme start="20261206013000 +0800" stop="20261206033000 +0800" channel="632">
@@ -81062,7 +81827,7 @@ close to the</desc>
   <programme start="20261213213000 +0800" stop="20261213234500 +0800" channel="633">
     <title lang="zh">NFL 美式足球赛 26/27 -明尼苏达维京人 @ 新英伦爱国者</title>
   </programme>
-  <programme start="20261213234500 +0800" stop="20261214104500 +0800" channel="633">
+  <programme start="20261213234500 +0800" stop="20261214000000 +0800" channel="633">
     <title lang="zh">一CUE过百 第206集</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206020000 +0800" channel="634">
@@ -81491,7 +82256,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="634">
     <title lang="zh">WTA 26 中国网球公开赛 -半准决赛(3)</title>
   </programme>
-  <programme start="20261213220000 +0800" stop="20261214090000 +0800" channel="634">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="634">
     <title lang="zh">保诚香港网球公开赛2026 -双打决赛</title>
   </programme>
   <programme start="20261206010000 +0800" stop="20261206020000 +0800" channel="635">
@@ -82370,7 +83135,7 @@ close to the</desc>
   <programme start="20261213233000 +0800" stop="20261213234500 +0800" channel="636">
     <title lang="zh">一CUE过百 第216集</title>
   </programme>
-  <programme start="20261213234500 +0800" stop="20261214104500 +0800" channel="636">
+  <programme start="20261213234500 +0800" stop="20261214000000 +0800" channel="636">
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206001500 +0800" channel="637">
@@ -82524,7 +83289,7 @@ close to the</desc>
     <title lang="zh">满分 147 第40集</title>
   </programme>
   <programme start="20261207030000 +0800" stop="20261207060000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(2)[直播]</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(2) - 卓林普 对 吴宜泽[直播]</title>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207061500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82563,7 +83328,7 @@ close to the</desc>
     <title lang="zh">满分 147 第40集</title>
   </programme>
   <programme start="20261207090000 +0800" stop="20261207113000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(1) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261207113000 +0800" stop="20261207114500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82572,7 +83337,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261207120000 +0800" stop="20261207143000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(1) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261207143000 +0800" stop="20261207144500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82581,7 +83346,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261207150000 +0800" stop="20261207173000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(2) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261207173000 +0800" stop="20261207174500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82590,7 +83355,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261207180000 +0800" stop="20261207203000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(1) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261207203000 +0800" stop="20261207204500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82599,7 +83364,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261207210000 +0800" stop="20261207233000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(2) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261207233000 +0800" stop="20261207234500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82652,8 +83417,11 @@ close to the</desc>
   <programme start="20261208144500 +0800" stop="20261208150000 +0800" channel="637">
     <title lang="zh">满分 147 第41集</title>
   </programme>
-  <programme start="20261208150000 +0800" stop="20261208173000 +0800" channel="637">
+  <programme start="20261208150000 +0800" stop="20261208171500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(1) - 卓林普 对 奥苏利云</title>
+  </programme>
+  <programme start="20261208171500 +0800" stop="20261208173000 +0800" channel="637">
+    <title lang="zh">一CUE过百 第226集</title>
   </programme>
   <programme start="20261208173000 +0800" stop="20261208174500 +0800" channel="637">
     <title lang="zh">一CUE过百 第213集</title>
@@ -82661,8 +83429,11 @@ close to the</desc>
   <programme start="20261208174500 +0800" stop="20261208180000 +0800" channel="637">
     <title lang="zh">满分 147 第41集</title>
   </programme>
-  <programme start="20261208180000 +0800" stop="20261208203000 +0800" channel="637">
+  <programme start="20261208180000 +0800" stop="20261208201500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(3) - 梅菲 对 吴宜泽</title>
+  </programme>
+  <programme start="20261208201500 +0800" stop="20261208203000 +0800" channel="637">
+    <title lang="zh">一CUE过百 第226集</title>
   </programme>
   <programme start="20261208203000 +0800" stop="20261208204500 +0800" channel="637">
     <title lang="zh">一CUE过百 第213集</title>
@@ -82671,7 +83442,7 @@ close to the</desc>
     <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261208210000 +0800" stop="20261208233000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1) - 常冰玉 对 卓林普</title>
   </programme>
   <programme start="20261208233000 +0800" stop="20261208234500 +0800" channel="637">
     <title lang="zh">一CUE过百 第213集</title>
@@ -82715,8 +83486,11 @@ close to the</desc>
   <programme start="20261209114500 +0800" stop="20261209120000 +0800" channel="637">
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
-  <programme start="20261209120000 +0800" stop="20261209143000 +0800" channel="637">
+  <programme start="20261209120000 +0800" stop="20261209141500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(1) - 卓林普 对 奥苏利云</title>
+  </programme>
+  <programme start="20261209141500 +0800" stop="20261209143000 +0800" channel="637">
+    <title lang="zh">一CUE过百 第226集</title>
   </programme>
   <programme start="20261209143000 +0800" stop="20261209144500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82724,8 +83498,11 @@ close to the</desc>
   <programme start="20261209144500 +0800" stop="20261209150000 +0800" channel="637">
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
-  <programme start="20261209150000 +0800" stop="20261209173000 +0800" channel="637">
+  <programme start="20261209150000 +0800" stop="20261209171500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(3) - 梅菲 对 吴宜泽</title>
+  </programme>
+  <programme start="20261209171500 +0800" stop="20261209173000 +0800" channel="637">
+    <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261209173000 +0800" stop="20261209174500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82734,7 +83511,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261209180000 +0800" stop="20261209203000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1) - 常冰玉 对 卓林普</title>
   </programme>
   <programme start="20261209203000 +0800" stop="20261209204500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82743,7 +83520,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261209210000 +0800" stop="20261209233000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2) - 张安达 对 吴宜泽</title>
   </programme>
   <programme start="20261209233000 +0800" stop="20261209234500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82778,8 +83555,11 @@ close to the</desc>
   <programme start="20261210084500 +0800" stop="20261210090000 +0800" channel="637">
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
-  <programme start="20261210090000 +0800" stop="20261210113000 +0800" channel="637">
+  <programme start="20261210090000 +0800" stop="20261210111500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(1) - 卓林普 对 奥苏利云</title>
+  </programme>
+  <programme start="20261210111500 +0800" stop="20261210113000 +0800" channel="637">
+    <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261210113000 +0800" stop="20261210114500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82787,8 +83567,11 @@ close to the</desc>
   <programme start="20261210114500 +0800" stop="20261210120000 +0800" channel="637">
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
-  <programme start="20261210120000 +0800" stop="20261210143000 +0800" channel="637">
+  <programme start="20261210120000 +0800" stop="20261210141500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(3) - 梅菲 对 吴宜泽</title>
+  </programme>
+  <programme start="20261210141500 +0800" stop="20261210143000 +0800" channel="637">
+    <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261210143000 +0800" stop="20261210144500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82797,7 +83580,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261210150000 +0800" stop="20261210173000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1) - 常冰玉 对 卓林普</title>
   </programme>
   <programme start="20261210173000 +0800" stop="20261210174500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
@@ -82806,22 +83589,22 @@ close to the</desc>
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261210180000 +0800" stop="20261210203000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2) - 张安达 对 吴宜泽</title>
   </programme>
   <programme start="20261210203000 +0800" stop="20261210204500 +0800" channel="637">
-    <title lang="zh">一CUE过百 第216集</title>
+    <title lang="zh">一CUE过百 第227集</title>
   </programme>
   <programme start="20261210204500 +0800" stop="20261210210000 +0800" channel="637">
-    <title lang="zh">一CUE过百 第217集</title>
+    <title lang="zh">一CUE过百 第228集</title>
   </programme>
   <programme start="20261210210000 +0800" stop="20261210233000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(1) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261210233000 +0800" stop="20261210234500 +0800" channel="637">
-    <title lang="zh">一CUE过百 第216集</title>
+    <title lang="zh">一CUE过百 第229集</title>
   </programme>
   <programme start="20261210234500 +0800" stop="20261211000000 +0800" channel="637">
-    <title lang="zh">一CUE过百 第217集</title>
+    <title lang="zh">一CUE过百 第230集</title>
   </programme>
   <programme start="20261211000000 +0800" stop="20261211023000 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -16强 - 丁俊晖 对 吴宜泽</title>
@@ -82841,8 +83624,11 @@ close to the</desc>
   <programme start="20261211054500 +0800" stop="20261211060000 +0800" channel="637">
     <title lang="zh">满分 147 第41集</title>
   </programme>
-  <programme start="20261211060000 +0800" stop="20261211083000 +0800" channel="637">
+  <programme start="20261211060000 +0800" stop="20261211081500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(1) - 卓林普 对 奥苏利云</title>
+  </programme>
+  <programme start="20261211081500 +0800" stop="20261211083000 +0800" channel="637">
+    <title lang="zh">一CUE过百 第226集</title>
   </programme>
   <programme start="20261211083000 +0800" stop="20261211084500 +0800" channel="637">
     <title lang="zh">一CUE过百 第213集</title>
@@ -82850,8 +83636,11 @@ close to the</desc>
   <programme start="20261211084500 +0800" stop="20261211090000 +0800" channel="637">
     <title lang="zh">满分 147 第41集</title>
   </programme>
-  <programme start="20261211090000 +0800" stop="20261211113000 +0800" channel="637">
+  <programme start="20261211090000 +0800" stop="20261211111500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(3) - 梅菲 对 吴宜泽</title>
+  </programme>
+  <programme start="20261211111500 +0800" stop="20261211113000 +0800" channel="637">
+    <title lang="zh">一CUE过百 第226集</title>
   </programme>
   <programme start="20261211113000 +0800" stop="20261211114500 +0800" channel="637">
     <title lang="zh">一CUE过百 第213集</title>
@@ -82860,7 +83649,7 @@ close to the</desc>
     <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261211120000 +0800" stop="20261211143000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1) - 常冰玉 对 卓林普</title>
   </programme>
   <programme start="20261211143000 +0800" stop="20261211144500 +0800" channel="637">
     <title lang="zh">一CUE过百 第213集</title>
@@ -82869,7 +83658,7 @@ close to the</desc>
     <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261211150000 +0800" stop="20261211173000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2) - 张安达 对 吴宜泽</title>
   </programme>
   <programme start="20261211173000 +0800" stop="20261211174500 +0800" channel="637">
     <title lang="zh">一CUE过百 第213集</title>
@@ -82878,10 +83667,10 @@ close to the</desc>
     <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261211180000 +0800" stop="20261211203000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(1) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261211203000 +0800" stop="20261211230000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(2) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261211230000 +0800" stop="20261212000000 +0800" channel="637">
     <title lang="zh">WST: 局中焦点 -中国焦点</title>
@@ -82895,8 +83684,11 @@ close to the</desc>
   <programme start="20261212024500 +0800" stop="20261212030000 +0800" channel="637">
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
-  <programme start="20261212030000 +0800" stop="20261212053000 +0800" channel="637">
+  <programme start="20261212030000 +0800" stop="20261212051500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(1) - 卓林普 对 奥苏利云</title>
+  </programme>
+  <programme start="20261212051500 +0800" stop="20261212053000 +0800" channel="637">
+    <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261212053000 +0800" stop="20261212054500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82904,8 +83696,11 @@ close to the</desc>
   <programme start="20261212054500 +0800" stop="20261212060000 +0800" channel="637">
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
-  <programme start="20261212060000 +0800" stop="20261212083000 +0800" channel="637">
+  <programme start="20261212060000 +0800" stop="20261212081500 +0800" channel="637">
     <title lang="zh">英国桌球锦标赛 2026 -半准决赛(3) - 梅菲 对 吴宜泽</title>
+  </programme>
+  <programme start="20261212081500 +0800" stop="20261212083000 +0800" channel="637">
+    <title lang="zh">满分 147 第41集</title>
   </programme>
   <programme start="20261212083000 +0800" stop="20261212084500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82914,7 +83709,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261212090000 +0800" stop="20261212113000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(1) - 常冰玉 对 卓林普</title>
   </programme>
   <programme start="20261212113000 +0800" stop="20261212114500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82923,7 +83718,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261212120000 +0800" stop="20261212143000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -准决赛(2) - 张安达 对 吴宜泽</title>
   </programme>
   <programme start="20261212143000 +0800" stop="20261212144500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82932,7 +83727,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261212150000 +0800" stop="20261212173000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(1)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(1) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261212173000 +0800" stop="20261212174500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -82941,7 +83736,7 @@ close to the</desc>
     <title lang="zh">一CUE过百 第215集</title>
   </programme>
   <programme start="20261212180000 +0800" stop="20261212203000 +0800" channel="637">
-    <title lang="zh">英国桌球锦标赛 2026 -决赛(2)</title>
+    <title lang="zh">英国桌球锦标赛 2026 -决赛(2) - 卓林普 对 吴宜泽</title>
   </programme>
   <programme start="20261212203000 +0800" stop="20261212204500 +0800" channel="637">
     <title lang="zh">一CUE过百 第214集</title>
@@ -83045,7 +83840,7 @@ close to the</desc>
   <programme start="20261213233000 +0800" stop="20261213234500 +0800" channel="637">
     <title lang="zh">一CUE过百 第216集</title>
   </programme>
-  <programme start="20261213234500 +0800" stop="20261214104500 +0800" channel="637">
+  <programme start="20261213234500 +0800" stop="20261214000000 +0800" channel="637">
     <title lang="zh">一CUE过百 第217集</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206003000 +0800" channel="638">
@@ -85295,19 +86090,16 @@ close to the</desc>
   <programme start="20261209040000 +0800" stop="20261209060000 +0800" channel="641">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261209060000 +0800" stop="20261209063000 +0800" channel="641">
+  <programme start="20261209060000 +0800" stop="20261209080000 +0800" channel="641">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209090000 +0800" channel="641">
-    <title lang="zh">NBA 杯 -准决赛[直播]</title>
+  <programme start="20261209080000 +0800" stop="20261209103000 +0800" channel="641">
+    <title lang="zh">NBA 杯 -准决赛 - 波士顿塞尔特人 对 亚特兰大鹰队[直播]</title>
   </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="641">
-    <title lang="zh">请留意下场播映赛事</title>
+  <programme start="20261209103000 +0800" stop="20261209130000 +0800" channel="641">
+    <title lang="zh">NBA 杯 -准决赛 - 圣安东尼奥马刺 对 孟菲斯灰熊[直播]</title>
   </programme>
-  <programme start="20261209100000 +0800" stop="20261209123000 +0800" channel="641">
-    <title lang="zh">NBA 杯 -准决赛[直播]</title>
-  </programme>
-  <programme start="20261209123000 +0800" stop="20261209140000 +0800" channel="641">
+  <programme start="20261209130000 +0800" stop="20261209140000 +0800" channel="641">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261209140000 +0800" stop="20261209160000 +0800" channel="641">
@@ -85469,7 +86261,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="641">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213220000 +0800" stop="20261214090000 +0800" channel="641">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="641">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206003000 +0800" channel="642">
@@ -86813,7 +87605,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="644">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="644">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="644">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206040000 +0800" channel="645">
@@ -86957,7 +87749,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="645">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="645">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="645">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206040000 +0800" channel="646">
@@ -87101,7 +87893,7 @@ close to the</desc>
   <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="646">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261214070000 +0800" channel="646">
+  <programme start="20261213200000 +0800" stop="20261214000000 +0800" channel="646">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206020000 +0800" channel="647">
@@ -87389,7 +88181,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="647">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213220000 +0800" stop="20261214090000 +0800" channel="647">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="647">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206011000 +0800" channel="651">
@@ -87689,7 +88481,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="651">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213220000 +0800" stop="20261214090000 +0800" channel="651">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="651">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206020000 +0800" channel="652">
@@ -87983,7 +88775,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="652">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
-  <programme start="20261213220000 +0800" stop="20261214090000 +0800" channel="652">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="652">
     <title lang="zh">请留意下场播映赛事</title>
   </programme>
   <programme start="20261206002500 +0800" stop="20261206003000 +0800" channel="668">
@@ -88613,7 +89405,7 @@ close to the</desc>
   <programme start="20261213231000 +0800" stop="20261213235500 +0800" channel="668">
     <title lang="zh">赛事重温 第28集</title>
   </programme>
-  <programme start="20261213235500 +0800" stop="20261214105500 +0800" channel="668">
+  <programme start="20261213235500 +0800" stop="20261214000000 +0800" channel="668">
     <title lang="zh">带你游马房 -黄宝妮</title>
   </programme>
   <programme start="20261206023000 +0800" stop="20261206025600 +0800" channel="674">
@@ -90025,13 +90817,7 @@ close to the</desc>
   <programme start="20261212160000 +0800" stop="20261212163000 +0800" channel="683">
     <title lang="zh">欧洲巡回赛精华26/27 -南非高尔夫球挑战赛</title>
   </programme>
-  <programme start="20261212163000 +0800" stop="20261212164500 +0800" channel="683">
-    <title lang="zh">Swing Theory -Patrick Cantlay</title>
-  </programme>
-  <programme start="20261212164500 +0800" stop="20261212170000 +0800" channel="683">
-    <title lang="zh">LPGA - Playing Through: The Sarah Schmelzel Story</title>
-  </programme>
-  <programme start="20261212170000 +0800" stop="20261212213000 +0800" channel="683">
+  <programme start="20261212163000 +0800" stop="20261212213000 +0800" channel="683">
     <title lang="zh">欧洲巡回赛26/27 毛里裘斯高尔夫球公开赛 -第3天[直播]</title>
   </programme>
   <programme start="20261212213000 +0800" stop="20261212220000 +0800" channel="683">
@@ -90052,20 +90838,17 @@ close to the</desc>
   <programme start="20261213010000 +0800" stop="20261213020000 +0800" channel="683">
     <title lang="zh">Korn Ferry Tour Highlights 2026 -Korn Ferry Tour Championship presented by United Leasing &amp; Finance</title>
   </programme>
-  <programme start="20261213020000 +0800" stop="20261213063000 +0800" channel="683">
+  <programme start="20261213020000 +0800" stop="20261213070000 +0800" channel="683">
     <title lang="zh">欧洲巡回赛26/27 毛里裘斯高尔夫球公开赛 -第3天</title>
-  </programme>
-  <programme start="20261213063000 +0800" stop="20261213070000 +0800" channel="683">
-    <title lang="zh">欧洲巡回赛精华26/27 -南非高尔夫球挑战赛</title>
   </programme>
   <programme start="20261213070000 +0800" stop="20261213073000 +0800" channel="683">
     <title lang="zh">高尔夫球挑战系列赛2026 第27集</title>
   </programme>
-  <programme start="20261213073000 +0800" stop="20261213120000 +0800" channel="683">
+  <programme start="20261213073000 +0800" stop="20261213123000 +0800" channel="683">
     <title lang="zh">欧洲巡回赛26/27 毛里裘斯高尔夫球公开赛 -第3天</title>
   </programme>
-  <programme start="20261213120000 +0800" stop="20261213130000 +0800" channel="683">
-    <title lang="zh">第154届英国高尔夫球公开赛官方影片</title>
+  <programme start="20261213123000 +0800" stop="20261213130000 +0800" channel="683">
+    <title lang="zh">欧洲巡回赛精华26/27 -澳洲高尔夫球公开赛</title>
   </programme>
   <programme start="20261213130000 +0800" stop="20261213140000 +0800" channel="683">
     <title lang="zh">英国女子高尔夫球公开赛2026官方影片</title>
@@ -90097,7 +90880,7 @@ close to the</desc>
   <programme start="20261213223000 +0800" stop="20261213230000 +0800" channel="683">
     <title lang="zh">欧洲巡回赛精华26/27 -南非高尔夫球挑战赛</title>
   </programme>
-  <programme start="20261213230000 +0800" stop="20261214100000 +0800" channel="683">
+  <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="683">
     <title lang="zh">第154届英国高尔夫球公开赛官方影片</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206010000 +0800" channel="684">
@@ -90248,7 +91031,7 @@ close to the</desc>
     <title lang="zh">PGA冠军巡回赛2026 世界冠军杯 -第3天B</title>
   </programme>
   <programme start="20261210220000 +0800" stop="20261210230000 +0800" channel="684">
-    <title lang="zh">PGA冠军巡回赛学习中心2026 赛季回顾</title>
+    <title lang="zh">2026 PGA高尔夫球锦标赛官方影片</title>
   </programme>
   <programme start="20261210230000 +0800" stop="20261211000000 +0800" channel="684">
     <title lang="zh">PGA冠军巡回赛精华2026 -世界冠军杯</title>
@@ -90275,7 +91058,7 @@ close to the</desc>
     <title lang="zh">PGA巡回赛2026 巴哈马世界高尔夫球挑战赛 -第4天</title>
   </programme>
   <programme start="20261212000000 +0800" stop="20261212010000 +0800" channel="684">
-    <title lang="zh">PGA冠军巡回赛精华2026 -小岩城高尔夫球锦标赛</title>
+    <title lang="zh">2026 PGA高尔夫球锦标赛官方影片</title>
   </programme>
   <programme start="20261212010000 +0800" stop="20261212020000 +0800" channel="684">
     <title lang="zh">PGA巡回赛精华2026 -德州奥斯汀高尔夫球锦标赛</title>
@@ -90326,7 +91109,7 @@ close to the</desc>
     <title lang="zh">PGA巡回赛2026 佛罗里达男女子高尔夫球队际邀请赛 -第1天</title>
   </programme>
   <programme start="20261212200000 +0800" stop="20261212210000 +0800" channel="684">
-    <title lang="zh">PGA冠军巡回赛精华2026 -小岩城高尔夫球锦标赛</title>
+    <title lang="zh">2026 PGA高尔夫球锦标赛官方影片</title>
   </programme>
   <programme start="20261212210000 +0800" stop="20261213000000 +0800" channel="684">
     <title lang="zh">PGA巡回赛2026 佛罗里达男女子高尔夫球队际邀请赛 -第1天</title>
@@ -90385,7 +91168,7 @@ close to the</desc>
   <programme start="20261213200000 +0800" stop="20261213210000 +0800" channel="684">
     <title lang="zh">PGA冠军巡回赛精华2026 -嘉信理财集团高尔夫球锦标赛</title>
   </programme>
-  <programme start="20261213210000 +0800" stop="20261214080000 +0800" channel="684">
+  <programme start="20261213210000 +0800" stop="20261214000000 +0800" channel="684">
     <title lang="zh">PGA巡回赛2026 佛罗里达男女子高尔夫球队际邀请赛 -第2天</title>
   </programme>
   <programme start="20261206000000 +0800" stop="20261206003000 +0800" channel="711">
@@ -98173,156 +98956,148 @@ close to the</desc>
     <desc lang="zh">Direction l'Afrique, avec des reportages, des invités de marque et les correspondants de France 24, pour revenir sur toute l'actualité du continent.</desc>
   </programme>
   <programme start="20261213130000 +0800" stop="20261213131500 +0800" channel="715">
-    <title lang="zh">A la une : le journal[直播]</title>
-    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir, pour suivre en continu les événements majeurs en France et dans le monde.</desc>
+    <title lang="zh">A la une : le journal</title>
+    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir.</desc>
   </programme>
   <programme start="20261213131500 +0800" stop="20261213133000 +0800" channel="715">
     <title lang="zh">Une semaine en France</title>
     <desc lang="zh">Politique, économie, société, nous prenons le temps chaque week-end d'analyser et de commenter les temps forts de l'actualité française des derniers jours.</desc>
   </programme>
   <programme start="20261213133000 +0800" stop="20261213134500 +0800" channel="715">
-    <title lang="zh">A la une : le journal[直播]</title>
-    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir, pour suivre en continu les événements majeurs en France et dans le monde.</desc>
+    <title lang="zh">A la une : le journal</title>
+    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir.</desc>
   </programme>
   <programme start="20261213134500 +0800" stop="20261213140000 +0800" channel="715">
     <title lang="zh">Une semaine reportages</title>
     <desc lang="zh">Le meilleur des reportages de la semaine, réalisés par les reporters et les correspondants de France 24, pour comprendre les enjeux du monde.</desc>
   </programme>
-  <programme start="20261213140000 +0800" stop="20261213142200 +0800" channel="715">
-    <title lang="zh">A la une : le journal[直播]</title>
-    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir, pour suivre en continu les événements majeurs en France et dans le monde.</desc>
+  <programme start="20261213140000 +0800" stop="20261213142000 +0800" channel="715">
+    <title lang="zh">A la une : le journal</title>
+    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir.</desc>
   </programme>
-  <programme start="20261213142200 +0800" stop="20261213143000 +0800" channel="715">
-    <title lang="zh">Sports[直播]</title>
+  <programme start="20261213142000 +0800" stop="20261213143000 +0800" channel="715">
+    <title lang="zh">Chronique sports</title>
     <desc lang="zh">Chaque jour, le point sur l'actualité sportive, de la Ligue des champions, à la NBA, en passant par le tennis, le cyclisme ou encore le cricket.</desc>
   </programme>
   <programme start="20261213143000 +0800" stop="20261213150000 +0800" channel="715">
-    <title lang="zh">A la une : le journal[直播]</title>
-    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir, pour suivre en continu les événements majeurs en France et dans le monde.</desc>
+    <title lang="zh">A la une : le journal</title>
+    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir.</desc>
   </programme>
   <programme start="20261213150000 +0800" stop="20261213151500 +0800" channel="715">
-    <title lang="zh">A la une : le journal[直播]</title>
-    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir, pour suivre en continu les événements majeurs en France et dans le monde.</desc>
+    <title lang="zh">A la une : le journal</title>
+    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir.</desc>
   </programme>
-  <programme start="20261213151500 +0800" stop="20261213153000 +0800" channel="715">
-    <title lang="zh">L'invité de A la Une[直播]</title>
-    <desc lang="zh">Dans un contexte international marqué par des tensions économiques et politiques, l'invité de l'émission revient sur les principaux défis mondiaux. Il analyse les dynamiques actuelles et leurs impacts sur les relations internationales.</desc>
+  <programme start="20261213151500 +0800" stop="20261213153100 +0800" channel="715">
+    <title lang="zh">L'invité de A la Une</title>
+    <desc lang="zh">Géopolitique, environnement, sciences sociales, culture, nos invités nous offrent un regard transversal sur l'actualité qui rythme nos journées.</desc>
   </programme>
-  <programme start="20261213153000 +0800" stop="20261213155700 +0800" channel="715">
+  <programme start="20261213153100 +0800" stop="20261213160000 +0800" channel="715">
     <title lang="zh">Aux avant-postes</title>
-    <desc lang="zh">Dans un monde en pleine mutation, Ali Laïdi décrypte, avec ses invités, les enjeux cachés des conflits économiques, géopolitiques et culturels, afin d'en comprendre les dynamiques profondes.</desc>
-  </programme>
-  <programme start="20261213155700 +0800" stop="20261213160000 +0800" channel="715">
-    <title lang="zh">L'instant mobile</title>
-    <desc lang="zh">Une émission d'information au format court qui traite des sujets les plus captivants venus du monde entier. À travers des reportages dynamiques et un regard incisif, elle propose un condensé de l'actualité internationale pour rester informé rapidement et efficacement.</desc>
+    <desc lang="zh">Dans un monde en plein bouleversement, Ali Laïdi est aux avant-postes pour décrypter avec ses invités les coulisses des conflits économiques, géopolitiques, culturels</desc>
   </programme>
   <programme start="20261213160000 +0800" stop="20261213163000 +0800" channel="715">
-    <title lang="zh">A la une : le journal[直播]</title>
-    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir, pour suivre en continu les événements majeurs en France et dans le monde.</desc>
+    <title lang="zh">A la une : le journal</title>
+    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir.</desc>
   </programme>
   <programme start="20261213163000 +0800" stop="20261213170000 +0800" channel="715">
-    <title lang="zh">A la une : le journal[直播]</title>
-    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir, pour suivre en continu les événements majeurs en France et dans le monde.</desc>
+    <title lang="zh">A la une : le journal</title>
+    <desc lang="zh">Tout ce qui fait et fera la une de la journée : économie, international, analyses et décryptages, revue de presse et grands temps forts à venir.</desc>
   </programme>
   <programme start="20261213170000 +0800" stop="20261213171500 +0800" channel="715">
-    <title lang="zh">Paris direct : le journal[直播]</title>
-    <desc lang="zh">Un flux d'actualités en continu pour suivre en temps réel les breaking news, les sujets tendances et les analyses sur la culture, la santé, la technologie et l'environnement. Reste informé de tout ce qui compte, au moment où cela se passe en continu 24/7.</desc>
+    <title lang="zh">Paris direct : le journal</title>
+    <desc lang="zh">Un tour complet de l'actualité en direct : breaking news, sujets chauds, grandes tendances culture, santé, tech, environnement… pour ne rien manquer.</desc>
   </programme>
   <programme start="20261213171500 +0800" stop="20261213173000 +0800" channel="715">
     <title lang="zh">A l'affiche</title>
     <desc lang="zh">Comment les artistes nous racontent-ils le monde ? Nous recevons les cinéastes, les écrivains, les photographes ou encore les musiciens qui font l'actualité partout dans le monde.</desc>
   </programme>
   <programme start="20261213173000 +0800" stop="20261213174500 +0800" channel="715">
-    <title lang="zh">Paris direct : le journal[直播]</title>
-    <desc lang="zh">Un flux d'actualités en continu pour suivre en temps réel les breaking news, les sujets tendances et les analyses sur la culture, la santé, la technologie et l'environnement. Reste informé de tout ce qui compte, au moment où cela se passe en continu 24/7.</desc>
+    <title lang="zh">Paris direct : le journal</title>
+    <desc lang="zh">Un tour complet de l'actualité en direct : breaking news, sujets chauds, grandes tendances culture, santé, tech, environnement… pour ne rien manquer.</desc>
   </programme>
   <programme start="20261213174500 +0800" stop="20261213175100 +0800" channel="715">
     <title lang="zh">Plan B</title>
-    <desc lang="zh">À la découverte d'initiatives concrètes et innovantes dans les domaines de l'écologie, de l'économie circulaire, de la transition énergétique et de la consommation responsable, afin de mieux comprendre les solutions qui façonnent le monde de demain</desc>
+    <desc lang="zh">Chaque semaine, dans Plan B, l'Economie autrement, venez rencontrer celles et ceux qui inventent de nouvelles façons de produire et de consommer.</desc>
   </programme>
   <programme start="20261213175100 +0800" stop="20261213180000 +0800" channel="715">
     <title lang="zh">Sports</title>
     <desc lang="zh">Chaque jour, le point sur l'actualité sportive, de la Ligue des champions, à la NBA, en passant par le tennis, le cyclisme ou encore le cricket.</desc>
   </programme>
   <programme start="20261213180000 +0800" stop="20261213181000 +0800" channel="715">
-    <title lang="zh">Paris direct : le journal[直播]</title>
-    <desc lang="zh">Un flux d'actualités en continu pour suivre en temps réel les breaking news, les sujets tendances et les analyses sur la culture, la santé, la technologie et l'environnement. Reste informé de tout ce qui compte, au moment où cela se passe en continu 24/7.</desc>
+    <title lang="zh">Paris direct : le journal</title>
+    <desc lang="zh">Un tour complet de l'actualité en direct : breaking news, sujets chauds, grandes tendances culture, santé, tech, environnement… pour ne rien manquer.</desc>
   </programme>
   <programme start="20261213181000 +0800" stop="20261213183000 +0800" channel="715">
     <title lang="zh">Ici l'Europe : on en débat</title>
     <desc lang="zh">Rendez-vous à Bruxelles pour un entretien avec une personnalité européenne de premier plan, suivi d'un débat animé entre différents eurodéputés.</desc>
   </programme>
   <programme start="20261213183000 +0800" stop="20261213184000 +0800" channel="715">
-    <title lang="zh">Paris direct : le journal[直播]</title>
-    <desc lang="zh">Un flux d'actualités en continu pour suivre en temps réel les breaking news, les sujets tendances et les analyses sur la culture, la santé, la technologie et l'environnement. Reste informé de tout ce qui compte, au moment où cela se passe en continu 24/7.</desc>
+    <title lang="zh">Paris direct : le journal</title>
+    <desc lang="zh">Un tour complet de l'actualité en direct : breaking news, sujets chauds, grandes tendances culture, santé, tech, environnement… pour ne rien manquer.</desc>
   </programme>
   <programme start="20261213184000 +0800" stop="20261213190000 +0800" channel="715">
     <title lang="zh">Légendes urbaines</title>
     <desc lang="zh">Juliette Fievet donne la parole aux actrices et acteurs des cultures urbaines en révélant leur face cachée' derrière les clichés et les postures.'</desc>
   </programme>
   <programme start="20261213190000 +0800" stop="20261213191500 +0800" channel="715">
-    <title lang="zh">Paris direct : le journal[直播]</title>
-    <desc lang="zh">Un flux d'actualités en continu pour suivre en temps réel les breaking news, les sujets tendances et les analyses sur la culture, la santé, la technologie et l'environnement. Reste informé de tout ce qui compte, au moment où cela se passe en continu 24/7.</desc>
+    <title lang="zh">Paris direct : le journal</title>
+    <desc lang="zh">Un tour complet de l'actualité en direct : breaking news, sujets chauds, grandes tendances culture, santé, tech, environnement… pour ne rien manquer.</desc>
   </programme>
-  <programme start="20261213191500 +0800" stop="20261213195500 +0800" channel="715">
+  <programme start="20261213191500 +0800" stop="20261213200000 +0800" channel="715">
     <title lang="zh">La semaine de l'éco</title>
     <desc lang="zh">Karina Chabour et ses invités analysent en profondeur l'actualité économique internationale de la semaine, pour en décrypter les enjeux économiques majeurs.</desc>
   </programme>
-  <programme start="20261213195500 +0800" stop="20261213200000 +0800" channel="715">
-    <title lang="zh">L'instant mobile</title>
-    <desc lang="zh">Une émission d'information au format court qui traite des sujets les plus captivants venus du monde entier. À travers des reportages dynamiques et un regard incisif, elle propose un condensé de l'actualité internationale pour rester informé rapidement et efficacement.</desc>
+  <programme start="20261213200000 +0800" stop="20261213201500 +0800" channel="715">
+    <title lang="zh">Paris direct : le journal</title>
+    <desc lang="zh">Un tour complet de l'actualité en direct : breaking news, sujets chauds, grandes tendances culture, santé, tech, environnement… pour ne rien manquer.</desc>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261213203000 +0800" channel="715">
-    <title lang="zh">L'info du jour[直播]</title>
-    <desc lang="zh">Un éclairage sur un événement marquant de l'actualité du jour, sélectionné pour sa portée et ses implications. Décrypté avec du recul, il permet de comprendre les enjeux sous-jacents, les conséquences possibles et les dynamiques qui façonnent le monde d'aujourd'hui.</desc>
+  <programme start="20261213201500 +0800" stop="20261213203000 +0800" channel="715">
+    <title lang="zh">L'invité de A la Une</title>
+    <desc lang="zh">Géopolitique, environnement, sciences sociales, culture, nos invités nous offrent un regard transversal sur l'actualité qui rythme nos journées.</desc>
   </programme>
-  <programme start="20261213203000 +0800" stop="20261213204500 +0800" channel="715">
-    <title lang="zh">Paris direct : le journal[直播]</title>
-    <desc lang="zh">Un flux d'actualités en continu pour suivre en temps réel les breaking news, les sujets tendances et les analyses sur la culture, la santé, la technologie et l'environnement. Reste informé de tout ce qui compte, au moment où cela se passe en continu 24/7.</desc>
+  <programme start="20261213203000 +0800" stop="20261213204600 +0800" channel="715">
+    <title lang="zh">Paris direct : le journal</title>
+    <desc lang="zh">Un tour complet de l'actualité en direct : breaking news, sujets chauds, grandes tendances culture, santé, tech, environnement… pour ne rien manquer.</desc>
   </programme>
-  <programme start="20261213204500 +0800" stop="20261213210000 +0800" channel="715">
+  <programme start="20261213204600 +0800" stop="20261213210000 +0800" channel="715">
     <title lang="zh">C'est en France</title>
-    <desc lang="zh">Un regard approfondi sur l'actualité en France : société, politique et culture. À travers des reportages et des interviews, nous explorons les enjeux du quotidien pour mieux comprendre la réalité vécue par les Français aujourd'hui.</desc>
+    <desc lang="zh">Un décryptage de ce qui fait l'actualité en France : société, politique ou culture. Avec des reportages et des interviews pour mieux comprendre le quotidien des Français.</desc>
   </programme>
   <programme start="20261213210000 +0800" stop="20261213213000 +0800" channel="715">
-    <title lang="zh">Autour du monde : le journal[直播]</title>
-    <desc lang="zh">Les informations qui font la une aux quatre coins du monde sont décryptées à travers des reportages, des analyses approfondies et le travail de correspondants internationaux. Un regard global et complet sur l'actualité pour mieux comprendre les événements qui façonnent notre époque.</desc>
+    <title lang="zh">Autour du monde : le journal</title>
+    <desc lang="zh">Les infos qui font la une tout autour du monde : reportages, analyses, et correspondants aux quatre coins du globe pour un point complet de l'actualité.</desc>
   </programme>
   <programme start="20261213213000 +0800" stop="20261213220000 +0800" channel="715">
     <title lang="zh">Le monde dans tous ses Etats</title>
-    <desc lang="zh">Un décryptage, en compagnie d'un(e) invité(e), de l'actualité politique et géopolitique d'un pays, à travers des reportages, des invités et des analyses des correspondants de france.tv et France 24.</desc>
+    <desc lang="zh">Raphaël Kahane décrypte, en compagnie d'un(e) invité(e), l'actualité politique et géopolitique d'un pays, à travers des reportages et analyses des correspondants.</desc>
   </programme>
   <programme start="20261213220000 +0800" stop="20261213221000 +0800" channel="715">
-    <title lang="zh">Autour du monde : le journal[直播]</title>
-    <desc lang="zh">Les informations qui font la une aux quatre coins du monde sont décryptées à travers des reportages, des analyses approfondies et le travail de correspondants internationaux. Un regard global et complet sur l'actualité pour mieux comprendre les événements qui façonnent notre époque.</desc>
+    <title lang="zh">Autour du monde : le journal</title>
+    <desc lang="zh">Les infos qui font la une tout autour du monde : reportages, analyses, et correspondants aux quatre coins du globe pour un point complet de l'actualité.</desc>
   </programme>
   <programme start="20261213221000 +0800" stop="20261213223000 +0800" channel="715">
     <title lang="zh">Ici l'Europe : on vous écoute</title>
-    <desc lang="zh">Une émission d'interviews et de débats qui donne la parole aux citoyens européens. Elle propose une série de rencontres avec des personnalités politiques de premier plan.</desc>
+    <desc lang="zh">Rendez-vous à Bruxelles pour un entretien avec une personnalité européenne de premier plan, suivi d'un débat animé entre différents eurodéputés.</desc>
   </programme>
   <programme start="20261213223000 +0800" stop="20261213224000 +0800" channel="715">
-    <title lang="zh">Autour du monde : le journal[直播]</title>
-    <desc lang="zh">Les informations qui font la une aux quatre coins du monde sont décryptées à travers des reportages, des analyses approfondies et le travail de correspondants internationaux. Un regard global et complet sur l'actualité pour mieux comprendre les événements qui façonnent notre époque.</desc>
+    <title lang="zh">Autour du monde : le journal</title>
+    <desc lang="zh">Les infos qui font la une tout autour du monde : reportages, analyses, et correspondants aux quatre coins du globe pour un point complet de l'actualité.</desc>
   </programme>
-  <programme start="20261213224000 +0800" stop="20261213225600 +0800" channel="715">
+  <programme start="20261213224000 +0800" stop="20261213230000 +0800" channel="715">
     <title lang="zh">Le Paris des arts</title>
     <desc lang="zh">Une balade culturelle dans Paris en compagnie d'un invité. Valérie Fayolle jette des ponts d'un art à un autre, d'un artiste à l'autre, de la France au reste du monde.</desc>
   </programme>
-  <programme start="20261213225600 +0800" stop="20261213230000 +0800" channel="715">
-    <title lang="zh">Culture prime</title>
-    <desc lang="zh">Des vidéos culturelles réunies sous un même label et une identité visuelle cohérente, portées par une ligne éditoriale commune : raconter l'actualité à travers le prisme de la culture.</desc>
+  <programme start="20261213230000 +0800" stop="20261213231500 +0800" channel="715">
+    <title lang="zh">Autour du monde : le journal</title>
+    <desc lang="zh">Les infos qui font la une tout autour du monde : reportages, analyses, et correspondants aux quatre coins du globe pour un point complet de l'actualité.</desc>
   </programme>
-  <programme start="20261213230000 +0800" stop="20261213231400 +0800" channel="715">
-    <title lang="zh">Autour du monde : le journal[直播]</title>
-    <desc lang="zh">Les informations qui font la une aux quatre coins du monde sont décryptées à travers des reportages, des analyses approfondies et le travail de correspondants internationaux. Un regard global et complet sur l'actualité pour mieux comprendre les événements qui façonnent notre époque.</desc>
-  </programme>
-  <programme start="20261213231400 +0800" stop="20261213233000 +0800" channel="715">
+  <programme start="20261213231500 +0800" stop="20261213233000 +0800" channel="715">
     <title lang="zh">Reporters</title>
-    <desc lang="zh">Un reportage grand format réalisé par une équipe de reporters de France 24 qui permet d'aborder une problématique en profondeur et de revenir sur un fait marquant de l'actualité.</desc>
+    <desc lang="zh">Un reportage grand format réalisé par une équipe de reporters de France 24 qui permet d'aborder une problématique en profondeur et de revenir sur un fait marquant de l'actualité.</desc>
   </programme>
   <programme start="20261213233000 +0800" stop="20261213234500 +0800" channel="715">
-    <title lang="zh">Autour du monde : le journal[直播]</title>
-    <desc lang="zh">Les informations qui font la une aux quatre coins du monde sont décryptées à travers des reportages, des analyses approfondies et le travail de correspondants internationaux. Un regard global et complet sur l'actualité pour mieux comprendre les événements qui façonnent notre époque.</desc>
+    <title lang="zh">Autour du monde : le journal</title>
+    <desc lang="zh">Les infos qui font la une tout autour du monde : reportages, analyses, et correspondants aux quatre coins du globe pour un point complet de l'actualité.</desc>
   </programme>
   <programme start="20261213234500 +0800" stop="20261213235100 +0800" channel="715">
     <title lang="zh">Les observateurs</title>
@@ -102438,35 +103213,27 @@ close to the</desc>
   </programme>
   <programme start="20261206080000 +0800" stop="20261206082200 +0800" channel="772">
     <title lang="zh">Extraa Shots Kabir Singh 第1季第1集 -Extraa Shots Kabir Singh</title>
-    <desc lang="zh">Watch behind the scenes and meet the cast and crew of the movie.</desc>
   </programme>
   <programme start="20261206082200 +0800" stop="20261206104100 +0800" channel="772">
     <title lang="zh">Chehre -Chehre</title>
-    <desc lang="zh">An 80-year-old man with a penchant for real life games in a story about rights and wrongs.</desc>
   </programme>
   <programme start="20261206104100 +0800" stop="20261206125500 +0800" channel="772">
     <title lang="zh">Ek Chalis Ki Last Local -Ek Chalis Ki Last Local</title>
-    <desc lang="zh">A comic thriller about two people who miss the last local train at 1:40 am and how missing of their train changes their course of life forever.</desc>
   </programme>
   <programme start="20261206125500 +0800" stop="20261206144300 +0800" channel="772">
     <title lang="zh">Dhobi Ghat -Dhobi Ghat</title>
-    <desc lang="zh">Four people from different walks of life find themselves connected to each other by fate. While Shai is befriended by Munna, Arun, a painter, gets engrossed in the video diaries of Yasmin.</desc>
   </programme>
   <programme start="20261206144300 +0800" stop="20261206173100 +0800" channel="772">
     <title lang="zh">Aulad -Aulad</title>
-    <desc lang="zh">Believing his wife to be dead, Anand gives up his own child to Yashoda, who has lost her husband and her baby. However, he faces a dilemma when his wife returns.</desc>
   </programme>
   <programme start="20261206173100 +0800" stop="20261206200000 +0800" channel="772">
     <title lang="zh">Mere Husband Ki Biwi -Mere Husband Ki Biwi</title>
-    <desc lang="zh">A divorced man's life turns chaotic when his college crush returns just as his amnesiac ex-wife reappears, sparking a hilarious love triangle full of confusion</desc>
   </programme>
   <programme start="20261206200000 +0800" stop="20261206222700 +0800" channel="772">
     <title lang="zh">Alpha -Alpha</title>
-    <desc lang="zh">A genetically enhanced assassin hunts those tied to a secret military program, only to uncover a buried family history that changes what her revenge means.</desc>
   </programme>
   <programme start="20261206222700 +0800" stop="20261207010200 +0800" channel="772">
     <title lang="zh">Dange -Dange</title>
-    <desc lang="zh">Former friends Xavier and Yuva meet again in college as adversaries when their respective cohorts come to blows during their annual cultural festival.</desc>
   </programme>
   <programme start="20261207010200 +0800" stop="20261207024700 +0800" channel="772">
     <title lang="zh">Rifle Club -Rifle Club</title>

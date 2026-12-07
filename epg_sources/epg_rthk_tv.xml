@@ -950,7 +950,6 @@
   </programme>
   <programme start="20261207131000 +0800" stop="20261207140000 +0800" channel="tv31">
     <title lang="zh-Hans">精灵一点</title>
-    <desc lang="zh-Hans">精灵一点 12月7日</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/healthpedia_tv</url>
   </programme>
   <programme start="20261207140000 +0800" stop="20261207140500 +0800" channel="tv31">
@@ -1010,6 +1009,7 @@
   </programme>
   <programme start="20261207183000 +0800" stop="20261207190000 +0800" channel="tv31">
     <title lang="zh-Hans">凝聚香港</title>
+    <desc lang="zh-Hans">第一千一百六十六集</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/hkunited</url>
   </programme>
   <programme start="20261207190000 +0800" stop="20261207193000 +0800" channel="tv31">
@@ -1059,6 +1059,7 @@
   </programme>
   <programme start="20261207233000 +0800" stop="20261208000000 +0800" channel="tv31">
     <title lang="zh-Hans">凝聚香港</title>
+    <desc lang="zh-Hans">第一千一百六十六集</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/hkunited</url>
   </programme>
   <programme start="20261207000000 +0800" stop="20261207073500 +0800" channel="tv32">
@@ -1072,26 +1073,38 @@
   <programme start="20261207074000 +0800" stop="20261207080500 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
-  <programme start="20261207080500 +0800" stop="20261207100000 +0800" channel="tv32">
+  <programme start="20261207080500 +0800" stop="20261207093500 +0800" channel="tv32">
     <title lang="zh-Hans">千禧年代</title>
     <desc lang="zh-Hans">千禧年代 12月7日</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/talkabout</url>
   </programme>
-  <programme start="20261207100000 +0800" stop="20261207100500 +0800" channel="tv32">
+  <programme start="20261207093500 +0800" stop="20261207094400 +0800" channel="tv32">
+    <title lang="zh-Hans">千禧年代</title>
+    <desc lang="zh-Hans">千禧年代 12月7日</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/talkabout</url>
+  </programme>
+  <programme start="20261207094400 +0800" stop="20261207100000 +0800" channel="tv32">
+    <title lang="zh-Hans">千禧年代</title>
+    <desc lang="zh-Hans">千禧年代 12月7日</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/talkabout</url>
+  </programme>
+  <programme start="20261207100000 +0800" stop="20261207100200 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
-  <programme start="20261207100500 +0800" stop="20261207103000 +0800" channel="tv32">
-    <title lang="zh-Hans">湾区全媒睇</title>
-    <desc lang="zh-Hans">第一千三百零五集</desc>
-    <url>https://www.rthk.hk/tv/dtt32/programme/gbalifestyle</url>
+  <programme start="20261207100200 +0800" stop="20261207100600 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
   </programme>
-  <programme start="20261207103000 +0800" stop="20261207103500 +0800" channel="tv32">
+  <programme start="20261207100600 +0800" stop="20261207101800 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261207101800 +0800" stop="20261207103700 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261207103700 +0800" stop="20261207110000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
-  </programme>
-  <programme start="20261207103500 +0800" stop="20261207110000 +0800" channel="tv32">
-    <title lang="zh-Hans">铿锵集</title>
-    <desc lang="zh-Hans">低空「落地」</desc>
-    <url>https://www.rthk.hk/tv/dtt32/programme/hkcc</url>
   </programme>
   <programme start="20261207110000 +0800" stop="20261207111000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -1147,7 +1160,18 @@
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261207133700 +0800" stop="20261207140000 +0800" channel="tv32">
+  <programme start="20261207133700 +0800" stop="20261207133800 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+  </programme>
+  <programme start="20261207133800 +0800" stop="20261207134500 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261207134500 +0800" stop="20261207135000 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261207135000 +0800" stop="20261207140000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
   <programme start="20261207140000 +0800" stop="20261207141000 +0800" channel="tv32">
@@ -1280,6 +1304,7 @@
   </programme>
   <programme start="20261207220500 +0800" stop="20261207223000 +0800" channel="tv32">
     <title lang="zh-Hans">凝聚香港</title>
+    <desc lang="zh-Hans">第一千一百六十六集</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
   <programme start="20261207223000 +0800" stop="20261207230000 +0800" channel="tv32">
@@ -1787,6 +1812,7 @@
   </programme>
   <programme start="20261208060000 +0800" stop="20261208063000 +0800" channel="tv31">
     <title lang="zh-Hans">凝聚香港</title>
+    <desc lang="zh-Hans">第一千一百六十六集</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/hkunited</url>
   </programme>
   <programme start="20261208063000 +0800" stop="20261208065000 +0800" channel="tv31">
@@ -1877,6 +1903,7 @@
   </programme>
   <programme start="20261208160500 +0800" stop="20261208163000 +0800" channel="tv31">
     <title lang="zh-Hans">凝聚香港</title>
+    <desc lang="zh-Hans">第一千一百六十六集</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/hkunited</url>
   </programme>
   <programme start="20261208163000 +0800" stop="20261208165000 +0800" channel="tv31">
@@ -1937,7 +1964,6 @@
   </programme>
   <programme start="20261208212000 +0800" stop="20261208212500 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">医人不如医国：香港西医书院岁月</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261208212500 +0800" stop="20261208213000 +0800" channel="tv31">
@@ -1983,6 +2009,7 @@
   </programme>
   <programme start="20261208013000 +0800" stop="20261208020000 +0800" channel="tv32">
     <title lang="zh-Hans">凝聚香港</title>
+    <desc lang="zh-Hans">第一千一百六十六集</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
   <programme start="20261208020000 +0800" stop="20261208073500 +0800" channel="tv32">
@@ -2014,6 +2041,7 @@
   </programme>
   <programme start="20261208103500 +0800" stop="20261208110000 +0800" channel="tv32">
     <title lang="zh-Hans">凝聚香港</title>
+    <desc lang="zh-Hans">第一千一百六十六集</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
   <programme start="20261208110000 +0800" stop="20261208111000 +0800" channel="tv32">
@@ -2809,7 +2837,6 @@
   </programme>
   <programme start="20261209212000 +0800" stop="20261209212500 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">四大寇：杨耀记里的中国青年</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261209212500 +0800" stop="20261209213000 +0800" channel="tv31">
@@ -3513,9 +3540,8 @@
     <url>https://www.rthk.hk/tv/dtt31/programme/theviewpoint</url>
   </programme>
   <programme start="20261210023000 +0800" stop="20261210033000 +0800" channel="tv31">
-    <title lang="zh-Hans">中医药旗舰展新篇</title>
-    <desc lang="zh-Hans">香港中医医院</desc>
-    <url>https://www.rthk.hk/tv/dtt31/programme/cmhgcmtichimedspecial</url>
+    <title lang="zh-Hans">非凡人物</title>
+    <url>https://www.rthk.hk/tv/dtt31/programme/theextraordinary</url>
   </programme>
   <programme start="20261210033000 +0800" stop="20261210043000 +0800" channel="tv31">
     <title lang="zh-Hans">家事法庭</title>
@@ -3673,7 +3699,6 @@
   </programme>
   <programme start="20261210212000 +0800" stop="20261210212500 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">改良的终路：上李鸿章书</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261210212500 +0800" stop="20261210213000 +0800" channel="tv31">
@@ -4378,9 +4403,8 @@
     <url>https://www.rthk.hk/tv/dtt31/programme/18heartfeltvibestv</url>
   </programme>
   <programme start="20261211023000 +0800" stop="20261211033000 +0800" channel="tv31">
-    <title lang="zh-Hans">中医药旗舰展新篇</title>
-    <desc lang="zh-Hans">中药验真章</desc>
-    <url>https://www.rthk.hk/tv/dtt31/programme/cmhgcmtichimedspecial</url>
+    <title lang="zh-Hans">非凡人物</title>
+    <url>https://www.rthk.hk/tv/dtt31/programme/theextraordinary</url>
   </programme>
   <programme start="20261211033000 +0800" stop="20261211043000 +0800" channel="tv31">
     <title lang="zh-Hans">家事法庭</title>
@@ -4538,7 +4562,6 @@
   </programme>
   <programme start="20261211212000 +0800" stop="20261211212500 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">共和的第一滴血：兴中会与陆皓东</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261211212500 +0800" stop="20261211213000 +0800" channel="tv31">
@@ -5363,7 +5386,6 @@
   </programme>
   <programme start="20261212172000 +0800" stop="20261212173000 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">医人不如医国：香港西医书院岁月</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261212173000 +0800" stop="20261212180000 +0800" channel="tv31">
@@ -5427,7 +5449,6 @@
   </programme>
   <programme start="20261212232000 +0800" stop="20261212233000 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">四大寇：杨耀记里的中国青年</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261212233000 +0800" stop="20261213000000 +0800" channel="tv31">
@@ -6252,12 +6273,10 @@
   </programme>
   <programme start="20261213184000 +0800" stop="20261213185000 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">改良的终路：上李鸿章书</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261213185000 +0800" stop="20261213190000 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
-    <desc lang="zh-Hans">共和的第一滴血：兴中会与陆皓东</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261213190000 +0800" stop="20261213191500 +0800" channel="tv31">
@@ -6924,23 +6943,22 @@
     <title lang="zh-Hans">政正关你事</title>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
   </programme>
-  <programme start="20261214080500 +0800" stop="20261214100000 +0800" channel="tv31">
+  <programme start="20261214080500 +0800" stop="20261214093000 +0800" channel="tv31">
     <title lang="zh-Hans">千禧年代</title>
     <desc lang="zh-Hans">千禧年代 12月14日</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/talkabout</url>
   </programme>
-  <programme start="20261214100000 +0800" stop="20261214105500 +0800" channel="tv31">
-    <title lang="zh-Hans">故乡，别来无恙</title>
-    <desc lang="zh-Hans">第六集：吴芸误会刘文山是小偷</desc>
-    <url>https://www.rthk.hk/tv/dtt31/programme/therewillbeampletime</url>
-  </programme>
-  <programme start="20261214105500 +0800" stop="20261214120000 +0800" channel="tv31">
+  <programme start="20261214093000 +0800" stop="20261214120000 +0800" channel="tv31">
     <title lang="zh-Hans">香港电台电视节目</title>
   </programme>
-  <programme start="20261214120000 +0800" stop="20261214130000 +0800" channel="tv31">
-    <title lang="zh-Hans">31看世界 - 绿能革命</title>
-    <desc lang="zh-Hans">绿能革命: 与时竞赛(上)</desc>
-    <url>https://www.rthk.hk/tv/dtt31/programme/greenenergyrevolution2024</url>
+  <programme start="20261214120000 +0800" stop="20261214123000 +0800" channel="tv31">
+    <title lang="zh-Hans">习近平的文化情缘</title>
+    <url>https://www.rthk.hk/tv/dtt31/programme/the_heritage_guardian</url>
+  </programme>
+  <programme start="20261214123000 +0800" stop="20261214130000 +0800" channel="tv31">
+    <title lang="zh-Hans">2026 一带一路</title>
+    <desc lang="zh-Hans">一带一路‧「港」你知 (半小时版)</desc>
+    <url>https://www.rthk.hk/tv/dtt31/programme/beltandroadhkinaction2026</url>
   </programme>
   <programme start="20261214130000 +0800" stop="20261214130700 +0800" channel="tv31">
     <title lang="zh-Hans">新闻简报</title>
@@ -7040,9 +7058,9 @@
     <url>https://www.rthk.hk/tv/dtt31/programme/kanshenzhou</url>
   </programme>
   <programme start="20261214223000 +0800" stop="20261214233000 +0800" channel="tv31">
-    <title lang="zh-Hans">故乡，别来无恙</title>
-    <desc lang="zh-Hans">第六集：吴芸误会刘文山是小偷</desc>
-    <url>https://www.rthk.hk/tv/dtt31/programme/therewillbeampletime</url>
+    <title lang="zh-Hans">狮子山下- 继往开来50年</title>
+    <desc lang="zh-Hans">狮子山下．继往开来50年《悬浮粒子》2016</desc>
+    <url>https://www.rthk.hk/tv/dtt31/programme/btlr_50aspecial</url>
   </programme>
   <programme start="20261214233000 +0800" stop="20261215000000 +0800" channel="tv31">
     <title lang="zh-Hans">凝聚香港</title>
@@ -7224,7 +7242,9 @@
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
   <programme start="20261214223000 +0800" stop="20261214230000 +0800" channel="tv32">
-    <title lang="zh-Hans">生活．健康．资讯</title>
+    <title lang="zh-Hans">亚太广播联盟机械人大赛2026</title>
+    <desc lang="zh-Hans">第一集：烽火连天</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/aburobocon2026docu</url>
   </programme>
   <programme start="20261214230000 +0800" stop="20261214233000 +0800" channel="tv32">
     <title lang="zh-Hans">看神州</title>
