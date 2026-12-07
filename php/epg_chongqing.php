@@ -1,321 +1,302 @@
 <?php
-// ===================== 配置分离（修改这里即可，无需动核心逻辑） =====================
-// 1. 路径配置（使用__DIR__适配CLI/Docker绝对路径，兼容群晖）
-$basePath = rtrim(__DIR__, DIRECTORY_SEPARATOR) . DIRECTORY_SEPARATOR;
-$outputDir = $basePath . 'epg_sources' . DIRECTORY_SEPARATOR;
-$logDir = $basePath . 'logs' . DIRECTORY_SEPARATOR;
-$cacheDir = $basePath . 'cache/'; // 本地缓存目录
-// 输出改为 gz 压缩包
-$outputXmlGzFile = $outputDir . 'epg_chongqing.xml.gz';
-// 如需同时保留原始xml，开启下面一行
-// $outputXmlRawFile = $outputDir . 'epg_hebei.xml';
-$logFile = $logDir . 'epg_chongqing.log';
-$cacheGzFile = $cacheDir . 'epg_chongqing.gz'; // 远程gz缓存文件
-$remoteEpgUrl = 'https://gh-proxy.org/https://raw.githubusercontent.com/zsz520/epg/main/cqcu.xml.gz';
+date_default_timezone_set('Asia/Shanghai');
 
-// ========== 新增代理配置，按需开启 ==========
-$useProxy = false;          // true启用代理，false不使用
-$proxyType = 'http';        // http / socks5
-$proxyAddress = '192.168.25.2:7890';
-// =====================
+// ===================== 配置区（统一修改这里） =====================
+$config = [
+    // 源地址
+    'remote_url'   => 'https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml',
+    // 频道通配规则，fnmatch，不区分大小写
+    'patterns'     => ['重庆*', 'CQTV*'],
 
-// 2. 日志配置
-$maxLogSize = 1024 * 1024; // 日志最大1MB，超过则轮转
-$logBackupSuffix = '_bak';
-// 3. 【通配符频道规则】支持 * ? 通配符，FNM_CASEFOLD忽略大小写
-$targetChannelPatterns = [
-    '重庆*', 'CQTV*'
+    // 代理（本地环境按需开，GitHub Actions 一般保持 false）
+    'use_proxy'    => false,
+    'proxy_type'   => 'http', // http / socks5
+    'proxy_addr'   => '192.168.25.2:7890',
+
+    'timeout'      => 45,
+    'retry'        => 3,
+    'cache_ttl'    => 4 * 3600, // 缓存有效期秒
+    'gz_level'     => 6,
+    'max_log_size' => 1 * 1024 * 1024, // 日志轮转阈值
 ];
-// 4. 网络&缓存配置
-$timeout = 30;
-$httpRetry = 3; // 下载重试次数
-$cacheExpire = 4 * 3600; // 缓存4小时过期，重新拉取远程
-$scriptLockFile = $logDir . 'epg_chongqing.lock';
-$gzipCompressLevel = 6; // 压缩等级 1最快-9最小，6均衡
-// ===================== 配置结束 =====================
-// --------------- 通用工具函数（全平台兼容优化） ---------------
-/**
- * 日志写入（带自动轮转，不再清空历史日志）
- */
-function writeLog($message, $level = 'INFO') {
-    global $logFile, $maxLogSize, $logBackupSuffix;
-    if (file_exists($logFile) && filesize($logFile) > $maxLogSize) {
-        $bakName = $logFile . $logBackupSuffix . '_' . date('YmdHis');
-        rename($logFile, $bakName);
+
+// 目录结构：脚本所在目录为基准，多环境统一
+$basePath    = rtrim(__DIR__, DIRECTORY_SEPARATOR) . DIRECTORY_SEPARATOR;
+$outputDir   = $basePath . 'epg_sources' . DIRECTORY_SEPARATOR;
+$logDir      = $basePath . 'logs' . DIRECTORY_SEPARATOR;
+$cacheDir    = $basePath . 'cache' . DIRECTORY_SEPARATOR;
+
+$outGzFile   = $outputDir . 'epg_chongqing.xml.gz';
+$cacheGzFile = $cacheDir . 'epg_chongqing.gz';
+$logFile     = $logDir . 'epg_chongqing.log';
+$lockFile    = $logDir . 'epg_chongqing.lock';
+// $outRawFile  = $outputDir . 'epg_chongqing.xml'; // 如需原始xml放开
+
+// ===================== 工具函数 =====================
+function writeLog($msg, $level = 'INFO')
+{
+    global $logFile, $max_log_size;
+    if (file_exists($logFile) && filesize($logFile) > $max_log_size) {
+        $bak = $logFile . '_bak_' . date('YmdHis');
+        rename($logFile, $bak);
     }
-    $timestamp = date('Y-m-d H:i:s');
-    $logContent = "[$timestamp] [$level] $message" . PHP_EOL;
-    file_put_contents($logFile, $logContent, FILE_APPEND | LOCK_EX);
+    $ts = date('Y-m-d H:i:s');
+    $line = "[$ts] [$level] $msg" . PHP_EOL;
+    echo $line;
+    file_put_contents($logFile, $line, FILE_APPEND | LOCK_EX);
 }
-/**
- * 目录创建+权限校验，自动775兼容群晖web权限
- */
-function checkDirWritable($dir) {
+
+function ensureDir($dir)
+{
     if (!is_dir($dir)) {
         mkdir($dir, 0775, true);
-        writeLog("自动创建目录: $dir");
+        writeLog("自动创建目录：{$dir}");
     }
     if (!is_writable($dir)) {
-        writeLog("目录权限不足，不可写入: $dir", 'FATAL');
+        writeLog("目录不可写：{$dir}", 'FATAL');
         exit(1);
     }
-    return true;
 }
-/**
- * 跨平台单实例锁（flock文件排他锁，抛弃posix_kill）
- */
-function getScriptLock() {
-    global $scriptLockFile;
-    $fp = fopen($scriptLockFile, 'c+');
+
+function checkExtensions()
+{
+    $need = ['curl', 'SimpleXML', 'zlib'];
+    foreach ($need as $ext) {
+        if (!extension_loaded(strtolower($ext))) {
+            writeLog("缺少必须扩展：{$ext}", 'FATAL');
+            exit(1);
+        }
+    }
+}
+
+function getLock($lockPath)
+{
+    $fp = fopen($lockPath, 'c+');
     if (!$fp) {
-        writeLog("锁文件创建失败: $scriptLockFile", 'FATAL');
+        writeLog("锁文件创建失败：{$lockPath}", 'FATAL');
         exit(1);
     }
-    // 非阻塞排他锁，获取失败直接退出
     if (!flock($fp, LOCK_EX | LOCK_NB)) {
-        writeLog("脚本正在运行中，排他锁占用，终止本次执行", 'ERROR');
+        writeLog("脚本正在运行，排他锁占用，退出", 'ERROR');
         exit(1);
     }
-    // 脚本结束自动释放锁（进程销毁OS自动释放，无残留）
-    register_shutdown_function(function() use ($fp, $scriptLockFile) {
+    register_shutdown_function(function () use ($fp, $lockPath) {
         flock($fp, LOCK_UN);
         fclose($fp);
-        @unlink($scriptLockFile);
+        @unlink($lockPath);
     });
-    writeLog("成功获取脚本运行排他锁");
+    writeLog("成功获取运行锁");
     return $fp;
 }
-/**
- * 安全XML转义，兼容单双引号 ENT_QUOTES
- */
-function xmlSafeStr($str): string {
+
+function xmlSafeStr($str): string
+{
     return htmlspecialchars((string)$str, ENT_XML1 | ENT_QUOTES, 'UTF-8');
 }
 
-/**
- * 【重写】使用CURL下载远程gz，支持代理，解决SSL reset by peer
- */
-function downloadRemoteGz(string $url, string $savePath, int $retry, int $timeout): bool {
-    global $useProxy, $proxyType, $proxyAddress;
-    $ua = 'Mozilla/5.0 (Linux; Synology Docker) PHP-EPG-Filter';
+function copyXmlTree(SimpleXMLElement $src, SimpleXMLElement $dst)
+{
+    foreach ($src->attributes() as $k => $v) {
+        $dst->addAttribute((string)$k, xmlSafeStr((string)$v));
+    }
+    foreach ($src->children() as $child) {
+        $newChild = $dst->addChild($child->getName(), xmlSafeStr((string)$child));
+        copyXmlTree($child, $newChild);
+    }
+}
 
-    for ($i = 1; $i <= $retry; $i++) {
-        writeLog("第{$i}次尝试下载源文件: $url");
+function downloadGz(array $cfg, $savePath): bool
+{
+    $ua = 'PHP-EPG-Filter MultiEnv';
+    for ($i = 1; $i <= $cfg['retry']; $i++) {
+        writeLog("第 {$i} 次下载源：{$cfg['remote_url']}");
         $ch = curl_init();
         curl_setopt_array($ch, [
-            CURLOPT_URL => $url,
-            CURLOPT_USERAGENT => $ua,
-            CURLOPT_TIMEOUT => $timeout,
-            CURLOPT_CONNECTTIMEOUT => $timeout,
+            CURLOPT_URL            => $cfg['remote_url'],
+            CURLOPT_USERAGENT      => $ua,
+            CURLOPT_TIMEOUT        => $cfg['timeout'],
+            CURLOPT_CONNECTTIMEOUT => $cfg['timeout'],
             CURLOPT_FOLLOWLOCATION => true,
-            CURLOPT_MAXREDIRS => 5,
+            CURLOPT_MAXREDIRS      => 5,
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_SSL_VERIFYPEER => false,
             CURLOPT_SSL_VERIFYHOST => false,
         ]);
 
-        // 启用代理
-        if ($useProxy) {
-            curl_setopt($ch, CURLOPT_PROXY, $proxyAddress);
-            if (strtolower($proxyType) === 'socks5') {
-                curl_setopt($ch, CURLOPT_PROXYTYPE, CURLPROXY_SOCKS5);
-            } else {
-                curl_setopt($ch, CURLOPT_PROXYTYPE, CURLPROXY_HTTP);
-            }
-            writeLog("本次下载启用代理：$proxyType://$proxyAddress");
+        if ($cfg['use_proxy']) {
+            curl_setopt($ch, CURLOPT_PROXY, $cfg['proxy_addr']);
+            $type = strtolower($cfg['proxy_type']) === 'socks5' ? CURLPROXY_SOCKS5 : CURLPROXY_HTTP;
+            curl_setopt($ch, CURLOPT_PROXYTYPE, $type);
+            writeLog("使用代理：{$cfg['proxy_type']}://{$cfg['proxy_addr']}");
         }
 
         $raw = curl_exec($ch);
-        $httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        $curlErr = curl_error($ch);
+        $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        $err = curl_error($ch);
         curl_close($ch);
 
-        if ($curlErr !== '') {
-            writeLog("第{$i}次curl错误: {$curlErr}", 'WARN');
+        if ($err !== '') {
+            writeLog("CURL 错误：{$err}", 'WARN');
             sleep(2);
             continue;
         }
-        if ($httpCode < 200 || $httpCode >=300) {
-            writeLog("第{$i}次HTTP状态码异常：$httpCode", 'WARN');
+        if ($code < 200 || $code >= 300) {
+            writeLog("HTTP 状态码：{$code}", 'WARN');
             sleep(2);
             continue;
         }
         if ($raw === false || strlen($raw) < 1024) {
-            writeLog("第{$i}次返回内容过短/空，疑似下载中断", 'WARN');
+            writeLog("返回内容过短或为空", 'WARN');
             sleep(2);
             continue;
         }
-        // 写入缓存文件
         file_put_contents($savePath, $raw, LOCK_EX);
-        writeLog("源gz文件下载完成，保存至: $savePath，文件大小：" . strlen($raw) . "字节");
+        writeLog("源文件已缓存到：{$savePath}，大小：" . strlen($raw));
         return true;
     }
-    writeLog("所有下载重试耗尽，拉取远程源失败", 'FATAL');
+    writeLog("全部重试失败，下载源失败", 'FATAL');
     return false;
 }
 
-/**
- * 读取gzip文件原始XML文本
- */
-function readGzXml(string $gzPath): string {
+function readGzXml($gzPath): string
+{
     if (!file_exists($gzPath)) return '';
-    $handle = gzopen($gzPath, 'rb');
-    if (!$handle) {
-        writeLog("解压gz文件失败: $gzPath", 'FATAL');
+    $h = gzopen($gzPath, 'rb');
+    if (!$h) {
+        writeLog("解压失败：{$gzPath}", 'FATAL');
         exit(1);
     }
-    $xmlRaw = '';
-    while (!gzeof($handle)) {
-        $xmlRaw .= gzread($handle, 4096 * 10); // 分块读取防内存溢出
+    $xml = '';
+    while (!gzeof($h)) {
+        $xml .= gzread($h, 40960);
     }
-    gzclose($handle);
-    // 清理BOM、不可见控制字符
-    $xmlRaw = preg_replace('/^\xEF\xBB\xBF/', '', $xmlRaw);
-    $xmlRaw = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F]/', '', $xmlRaw);
-    return $xmlRaw;
+    gzclose($h);
+    $xml = preg_replace('/^\xEF\xBB\xBF/', '', $xml);
+    $xml = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F]/', '', $xml);
+    return $xml;
 }
-/**
- * 递归复制全部子节点（完整保留XMLTV所有字段）
- */
-function copyAllXmlNodes(SimpleXMLElement $source, SimpleXMLElement $dest): void {
-    // 复制当前节点所有属性
-    foreach ($source->attributes() as $k => $v) {
-        $dest->addAttribute((string)$k, xmlSafeStr((string)$v));
-    }
-    // 复制所有子节点（递归，兼容所有EPG标签）
-    foreach ($source->children() as $child) {
-        $newChild = $dest->addChild($child->getName(), xmlSafeStr((string)$child));
-        copyAllXmlNodes($child, $newChild);
-    }
+
+function saveToGz($content, $path, $level): int|false
+{
+    $fp = gzopen($path, 'wb' . $level);
+    if (!$fp) return false;
+    $w = gzwrite($fp, $content);
+    gzclose($fp);
+    return $w;
 }
-/**
- * 将文本直接保存为 gz 压缩文件
- */
-function saveStringToGz(string $content, string $gzPath, int $level = 6): int|false {
-    $gzFp = gzopen($gzPath, 'wb' . $level);
-    if (!$gzFp) return false;
-    $writeLen = gzwrite($gzFp, $content);
-    gzclose($gzFp);
-    return $writeLen;
-}
-// --------------- 初始化流程 ---------------
-checkDirWritable($outputDir);
-checkDirWritable($logDir);
-checkDirWritable($cacheDir);
-$lockFp = getScriptLock();
-writeLog('====== EPG筛选脚本启动（输出xml.gz压缩版） ======');
-// 全局环境配置
-ini_set('default_socket_timeout', $timeout);
+
+// ===================== 主流程 =====================
+checkExtensions();
+ensureDir($outputDir);
+ensureDir($logDir);
+ensureDir($cacheDir);
+$lock = getLock($lockFile);
+
+writeLog('====== EPG Filter Start (Multi-Env) ======');
 ini_set('memory_limit', '512M');
 libxml_use_internal_errors(true);
-libxml_disable_entity_loader(false);
-// 处理缓存：判断是否过期，重新下载gz
-$needRefresh = true;
+libxml_disable_entity_loader(true); // 安全，防 XXE
+
+// 缓存逻辑
+$refresh = true;
 if (file_exists($cacheGzFile)) {
-    $mtime = filemtime($cacheGzFile);
-    if (time() - $mtime < $cacheExpire) {
-        $needRefresh = false;
-        writeLog("本地缓存未过期，复用缓存文件");
+    $age = time() - filemtime($cacheGzFile);
+    if ($age < $config['cache_ttl']) {
+        $refresh = false;
+        writeLog("缓存未过期，复用本地缓存");
     } else {
-        writeLog("缓存已过期，重新拉取远程源");
+        writeLog("缓存过期，重新拉取远程源");
     }
 }
-if ($needRefresh) {
-    $dlOk = downloadRemoteGz($remoteEpgUrl, $cacheGzFile, $httpRetry, $timeout);
-    if (!$dlOk) exit(1);
+if ($refresh) {
+    if (!downloadGz($config, $cacheGzFile)) {
+        exit(1);
+    }
 }
-// 解压读取XML原始文本
-$xmlRawText = readGzXml($cacheGzFile);
-if (empty($xmlRawText)) {
-    writeLog("解压后XML内容为空", 'FATAL');
+
+$xmlText = readGzXml($cacheGzFile);
+if (empty($xmlText)) {
+    writeLog("解压后的 XML 为空", 'FATAL');
     exit(1);
 }
-// 加载源XML
-$sourceXml = simplexml_load_string($xmlRawText);
-if ($sourceXml === false) {
-    $errs = libxml_get_errors();
-    foreach ($errs as $e) writeLog("XML解析错误：{$e->message} 行{$e->line}", 'ERROR');
+
+$src = simplexml_load_string($xmlText);
+if ($src === false) {
+    foreach (libxml_get_errors() as $e) {
+        writeLog("XML 解析错误：{$e->message} 行 {$e->line}", 'ERROR');
+    }
     exit(1);
 }
-writeLog("源XML加载完成，开始频道匹配（通配符规则共" . count($targetChannelPatterns) . "条）");
-// 新建目标XML
-$newTv = new SimpleXMLElement('<?xml version="1.0" encoding="UTF-8"?><tv></tv>');
-$newTv->addAttribute('generator-info-name', 'PHP EPG Filter - Wildcard & Gzip Output');
-$newTv->addAttribute('source-info-name', 'Chongqing Local Filtered EPG');
-$matchedChannelIds = [];
-$foundChannelList = [];
-$matchChannelTotal = 0;
-// 频道遍历 + 通配符匹配核心逻辑
-foreach ($sourceXml->channel as $chNode) {
-    $cid = trim((string)$chNode['id']);
-    $displayName = trim((string)$chNode->{'display-name'}[0] ?? '');
-    if (empty($cid) || empty($displayName)) continue;
-    // 循环所有通配规则匹配
-    $isMatch = false;
-    foreach ($targetChannelPatterns as $pattern) {
-        if (fnmatch($pattern, $displayName, FNM_CASEFOLD)) {
-            $isMatch = true;
+
+$target = new SimpleXMLElement('<?xml version="1.0" encoding="UTF-8"?><tv></tv>');
+$target->addAttribute('generator-info-name', 'PHP EPG Filter MultiEnv');
+
+$matchedCid = [];
+$listName = [];
+$channelCount = 0;
+
+foreach ($src->channel as $ch) {
+    $cid = trim((string)$ch['id']);
+    $dn  = trim((string)($ch->{'display-name'}[0] ?? ''));
+    if (empty($cid) || empty($dn)) continue;
+
+    $ok = false;
+    foreach ($config['patterns'] as $p) {
+        if (fnmatch($p, $dn, FNM_CASEFOLD)) {
+            $ok = true;
             break;
         }
     }
-    if (!$isMatch) continue;
-    // 去重：同一频道ID只写入一次
-    if (isset($matchedChannelIds[$cid])) continue;
-    $matchedChannelIds[$cid] = true;
-    $matchChannelTotal++;
-    $foundChannelList[] = "$displayName (ID:$cid)";
-    writeLog("匹配通配符规则：$displayName | ChannelID: $cid");
-    // 完整复制频道所有节点（递归复制全部字段）
-    $newCh = $newTv->addChild('channel');
-    copyAllXmlNodes($chNode, $newCh);
+    if (!$ok) continue;
+    if (isset($matchedCid[$cid])) continue;
+
+    $matchedCid[$cid] = true;
+    $channelCount++;
+    $listName[] = "{$dn} (ID:{$cid})";
+    writeLog("匹配频道：{$dn} | {$cid}");
+
+    $newCh = $target->addChild('channel');
+    copyXmlTree($ch, $newCh);
 }
-writeLog("频道匹配完成，共匹配到 $matchChannelTotal 个唯一频道");
-if (!empty($foundChannelList)) {
-    writeLog("匹配频道列表：" . implode(' | ', $foundChannelList));
+
+writeLog("频道匹配完成，共 {$channelCount} 个唯一频道");
+if ($listName) {
+    writeLog("列表：" . implode(' | ', $listName));
 } else {
-    writeLog("未匹配到任何符合通配规则的频道，请检查频道名称规则", 'WARNING');
+    writeLog("警告：没有匹配任何频道，请检查 pattern", 'WARNING');
 }
-// 筛选节目单
-$programTotal = 0;
-writeLog("开始筛选匹配频道的节目单");
-foreach ($sourceXml->programme as $progNode) {
-    $progCid = trim((string)$progNode['channel']);
-    if (!isset($matchedChannelIds[$progCid])) continue;
-    $newProg = $newTv->addChild('programme');
-    copyAllXmlNodes($progNode, $newProg);
-    $programTotal++;
+
+$progCount = 0;
+foreach ($src->programme as $prog) {
+    $pcid = trim((string)$prog['channel']);
+    if (!isset($matchedCid[$pcid])) continue;
+    $newP = $target->addChild('programme');
+    copyXmlTree($prog, $newP);
+    $progCount++;
 }
-writeLog("节目单筛选完成，共 $programTotal 条节目数据");
-// 生成完整XML文本
-$finalXml = $newTv->asXML();
+writeLog("节目筛选完成，共 {$progCount} 条节目");
+
+$finalXml = $target->asXML();
 if (empty($finalXml)) {
-    writeLog("生成目标XML为空", 'FATAL');
+    writeLog("生成 XML 为空", 'FATAL');
     exit(1);
 }
-// 先校验XML合法性（压缩前校验，避免产出损坏压缩包）
-$checkXml = simplexml_load_string($finalXml);
-if ($checkXml === false) {
-    writeLog("警告：生成的XML格式存在异常，终止保存", 'WARN');
+$check = simplexml_load_string($finalXml);
+if ($check === false) {
+    writeLog("校验失败，产出 XML 异常", 'WARN');
     exit(1);
 }
-// 1. 输出压缩包 xml.gz（核心新增逻辑）
-$writeGzSize = saveStringToGz($finalXml, $outputXmlGzFile, $gzipCompressLevel);
-if ($writeGzSize === false) {
-    writeLog("写入压缩EPG文件失败：$outputXmlGzFile", 'FATAL');
+
+$gzSize = saveToGz($finalXml, $outGzFile, $config['gz_level']);
+if ($gzSize === false) {
+    writeLog("写入 gz 文件失败：{$outGzFile}", 'FATAL');
     exit(1);
 }
-// 可选：同时输出原始xml文件，取消注释即可
-/*
-$writeRawSize = file_put_contents($outputXmlRawFile, $finalXml, LOCK_EX);
-if ($writeRawSize === false) {
-    writeLog("写入原始XML文件失败：$outputXmlRawFile", 'WARN');
-} else {
-    writeLog("原始XML保存成功，大小：$writeRawSize 字节");
-}
-*/
-writeLog("任务执行成功！压缩EPG文件：$outputXmlGzFile");
-writeLog("统计：匹配频道=$matchChannelTotal | 节目条数=$programTotal");
-writeLog("原始XML文本长度：" . strlen($finalXml) . " 字节，压缩后：$writeGzSize 字节");
-writeLog('====== 脚本正常结束 ======' . PHP_EOL);
+writeLog("输出压缩文件：{$outGzFile}，压缩后大小：{$gzSize}");
+
+// 如需原始 XML，放开下面
+// file_put_contents($outRawFile, $finalXml, LOCK_EX);
+
+writeLog("任务结束。频道：{$channelCount}，节目：{$progCount}");
+writeLog('====== EPG Filter End ======' . PHP_EOL);
 exit(0);
-?>
