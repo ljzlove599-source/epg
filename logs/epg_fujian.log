@@ -1,5 +1,2 @@
-[2026-12-08 02:33:11][INFO] ✅ 日期范围：过去1天 + 今天 + 未来0天，共2天
-[2026-12-08 02:33:11][INFO] ✅ ===== 开始处理电视频道 =====
-[2026-12-08 02:33:11][INFO] ✅ 电视EPG输出路径：/home/runner/work/epg/epg/php/epg_sources/epg_fujian_tv.xml
 
-【全局致命错误】Return value of FJTV_EPG::xmlOpenStream() must be an instance of mixed, resource returned
+【全局致命错误】请求失败，重试1次用尽，错误：Operation timed out after 12002 milliseconds with 0 bytes received 状态码：0 响应长度：-1
