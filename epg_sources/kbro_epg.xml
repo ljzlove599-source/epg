@@ -26600,14 +26600,17 @@
   <programme start="20261209010000 +0800" stop="20261209020000 +0800" channel="71">
     <title lang="zh-CN">P.S. I Hate You(爱与背叛):17</title>
   </programme>
-  <programme start="20261209020000 +0800" stop="20261209050000 +0800" channel="71">
+  <programme start="20261209020000 +0800" stop="20261209043000 +0800" channel="71">
     <title lang="zh-CN">2026-2027 NFL美式足球-达拉斯牛仔VS西雅图海鹰</title>
   </programme>
-  <programme start="20261209050000 +0800" stop="20261209064500 +0800" channel="71">
+  <programme start="20261209043000 +0800" stop="20261209061500 +0800" channel="71">
     <title lang="zh-CN">114学年度HBL高中篮球乙级联赛-南澳高中VS台中二中(男)</title>
   </programme>
-  <programme start="20261209064500 +0800" stop="20261209070000 +0800" channel="71">
-    <title lang="zh-CN">一城一味･八闽有鲜味:2</title>
+  <programme start="20261209061500 +0800" stop="20261209062700 +0800" channel="71">
+    <title lang="zh-CN">一城一味･长安有滋味:1</title>
+  </programme>
+  <programme start="20261209062700 +0800" stop="20261209070000 +0800" channel="71">
+    <title lang="zh-CN">一城一味･长安有滋味:3</title>
   </programme>
   <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="71">
     <title lang="zh-CN">宫:17</title>
@@ -58355,10 +58358,10 @@
   <programme start="20261209140000 +0800" stop="20261209163000 +0800" channel="210">
     <title lang="zh-CN">2026中信杯黑豹旗</title>
   </programme>
-  <programme start="20261209163000 +0800" stop="20261209180000 +0800" channel="210">
+  <programme start="20261209163000 +0800" stop="20261209170000 +0800" channel="210">
     <title lang="zh-CN">键盘球探</title>
   </programme>
-  <programme start="20261209180000 +0800" stop="20261209200000 +0800" channel="210">
+  <programme start="20261209170000 +0800" stop="20261209200000 +0800" channel="210">
     <title lang="zh-CN">2026日本职棒</title>
   </programme>
   <programme start="20261209200000 +0800" stop="20261209220000 +0800" channel="210">
@@ -112317,7 +112320,7 @@
     <title lang="zh-CN">黄金面具:3</title>
   </programme>
   <programme start="20261209130000 +0800" stop="20261209140000 +0800" channel="1040">
-    <title lang="zh-CN">元气探索家:12</title>
+    <title lang="zh-CN">元气探索家:23</title>
   </programme>
   <programme start="20261209140000 +0800" stop="20261209150000 +0800" channel="1040">
     <title lang="zh-CN">全民星攻略:1376</title>
@@ -112665,7 +112668,7 @@
     <title lang="zh-CN">黄金面具:9</title>
   </programme>
   <programme start="20261214130000 +0800" stop="20261214140000 +0800" channel="1040">
-    <title lang="zh-CN">元气探索家:12</title>
+    <title lang="zh-CN">元气探索家:19</title>
   </programme>
   <programme start="20261214140000 +0800" stop="20261214150000 +0800" channel="1040">
     <title lang="zh-CN">浪漫医生金师傅:5</title>
@@ -116825,8 +116828,11 @@
   <programme start="20261208230000 +0800" stop="20261209000000 +0800" channel="1098">
     <title lang="zh-CN">2023 Triton Poker 蒙地卡罗邀请赛</title>
   </programme>
-  <programme start="20261209000000 +0800" stop="20261209030000 +0800" channel="1098">
+  <programme start="20261209000000 +0800" stop="20261209023000 +0800" channel="1098">
     <title lang="zh-CN">澳洲职棒</title>
+  </programme>
+  <programme start="20261209023000 +0800" stop="20261209030000 +0800" channel="1098">
+    <title lang="zh-CN">键盘球探</title>
   </programme>
   <programme start="20261209030000 +0800" stop="20261209033000 +0800" channel="1098">
     <title lang="zh-CN">野球名人房</title>
@@ -116834,8 +116840,11 @@
   <programme start="20261209033000 +0800" stop="20261209060000 +0800" channel="1098">
     <title lang="zh-CN">2026中信杯黑豹旗</title>
   </programme>
-  <programme start="20261209060000 +0800" stop="20261209090000 +0800" channel="1098">
+  <programme start="20261209060000 +0800" stop="20261209084500 +0800" channel="1098">
     <title lang="zh-CN">2026中华职棒</title>
+  </programme>
+  <programme start="20261209084500 +0800" stop="20261209090000 +0800" channel="1098">
+    <title lang="zh-CN">台湾囡仔拼日职</title>
   </programme>
   <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="1098">
     <title lang="zh-CN">麻将大师</title>

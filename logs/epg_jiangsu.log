@@ -1,0 +1,40 @@
+[GET NEW TOKEN] 获取成功
+
+正在抓取：江苏卫视
+[DEBUG] channel 670 epg数组长度：7
+✅ 江苏卫视 抓取完成，本次新增节目：212 条
+
+正在抓取：江苏城市
+【异常】江苏城市: curl error: Connection timed out after 15001 milliseconds
+
+正在抓取：江苏综艺
+[DEBUG] channel 663 epg数组长度：6
+✅ 江苏综艺 抓取完成，本次新增节目：141 条
+
+正在抓取：江苏影视
+[DEBUG] channel 664 epg数组长度：6
+✅ 江苏影视 抓取完成，本次新增节目：185 条
+
+正在抓取：江苏新闻
+[DEBUG] channel 668 epg数组长度：6
+✅ 江苏新闻 抓取完成，本次新增节目：271 条
+
+正在抓取：江苏教育
+[DEBUG] channel 666 epg数组长度：6
+✅ 江苏教育 抓取完成，本次新增节目：204 条
+
+正在抓取：江苏体育休闲
+[DEBUG] channel 665 epg数组长度：6
+✅ 江苏体育休闲 抓取完成，本次新增节目：286 条
+
+正在抓取：优漫卡通
+[DEBUG] channel 667 epg数组长度：6
+✅ 优漫卡通 抓取完成，本次新增节目：178 条
+
+正在抓取：江苏国际
+[DEBUG] channel 671 epg数组长度：6
+✅ 江苏国际 抓取完成，本次新增节目：156 条
+
+【汇总】总共采集节目数量：1633
+
+📁 XML已生成：/home/runner/work/epg/epg/php/epg_sources/epg_jiangsu.xml
