@@ -100,7 +100,10 @@ function copyXmlTree(SimpleXMLElement $src, SimpleXMLElement $dst) {
     }
 }
 
-function downloadRaw(array $cfg, string $url): string|false {
+/**
+ * @return string|false
+ */
+function downloadRaw(array $cfg, string $url) {
     $ua = 'PHP-EPG-Filter MultiEnv';
     for ($i = 1; $i <= $cfg['retry']; $i++) {
         writeLog("第 {$i} 次下载源：{$url}");
@@ -150,7 +153,10 @@ function downloadRaw(array $cfg, string $url): string|false {
     return false;
 }
 
-function decompressGz(string $bin): string|false {
+/**
+ * @return string|false
+ */
+function decompressGz(string $bin) {
     $out = gzdecode($bin);
     if ($out === false) {
         writeLog("gzdecode 解压失败", 'ERROR');
@@ -170,7 +176,10 @@ function readXmlText(string $rawBin, bool $isGz): string {
     return $xml;
 }
 
-function saveToGz($content, $path, $level): int|false {
+/**
+ * @return int|false
+ */
+function saveToGz($content, $path, $level) {
     $fp = gzopen($path, 'wb' . $level);
     if (!$fp) return false;
     $w = gzwrite($fp, $content);
