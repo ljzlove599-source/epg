@@ -206,7 +206,10 @@ function getScriptLock()
     return $fp;
 }
 
-function curlGet(string $url, int $timeout, string $ua, int $retry = 3): string|false
+/**
+ * @return string|false
+ */
+function curlGet(string $url, int $timeout, string $ua, int $retry = 3)
 {
     for ($i = 1; $i <= $retry; $i++) {
         $ch = curl_init($url);
@@ -287,7 +290,10 @@ function isValidGzip(string $path): bool
     return $magic === "\x1f\x8b";
 }
 
-function gdtv_api_request(string $url): ?string
+/**
+ * @return string|null
+ */
+function gdtv_api_request(string $url)
 {
     global $config;
     $cfg = $config['api'];
@@ -331,7 +337,10 @@ function gdtv_api_request(string $url): ?string
     return null;
 }
 
-function cache_get(string $key, int $ttl = 1800): ?array
+/**
+ * @return array|null
+ */
+function cache_get(string $key, int $ttl = 1800)
 {
     global $config;
     $file = rtrim($config['cache']['dir'], '/') . '/' . md5($key) . '.json';
@@ -430,7 +439,10 @@ function readGzXml(string $gzPath): string
     return $buf;
 }
 
-function saveStringToGz(string $content, string $path, int $level = 6): int|false
+/**
+ * @return int|false
+ */
+function saveStringToGz(string $content, string $path, int $level = 6)
 {
     $h = gzopen($path, 'wb' . $level);
     if (!$h) return false;
@@ -504,7 +516,9 @@ function crawlFromOfficialApi(): SimpleXMLElement
                     ];
                 }
             }
-            usort($menus, fn($a, $b) => $a['beginAt'] <=> $b['beginAt']);
+            usort($menus, function($a, $b) {
+                return $a['beginAt'] <=> $b['beginAt'];
+            });
             $seen = [];
             $uniq = [];
             foreach ($menus as $m) {
@@ -766,3 +780,4 @@ $peakMem = round(memory_get_peak_usage(true) / 1024 / 1024, 2);
 writeLog("执行完成，耗时 {$cost} s，内存峰值 {$peakMem} MB");
 writeLog('====== 结束 ======' . PHP_EOL);
 exit(0);
+
