@@ -1,5 +1,5 @@
 <?php
-// gitv.php - 银河 GITV EPG 采集（内置频道表，不需要 gitv_ch.txt）
+// gitv.php - 对齐 Python 版行为：逗号转斜杠、连续失败熔断、naive 北京时间
 declare(strict_types=1);
 
 date_default_timezone_set('Asia/Shanghai');
@@ -10,6 +10,7 @@ define('OUT_DIR', __DIR__ . '/epg_sources');
 define('OUT_FILE', OUT_DIR . '/epg_gitv.xml.gz');
 define('URL_TPL', 'http://live.epg.gitv.tv:29010/chnDayEpg/{region}/{b64}/{date}.json');
 define('UA', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36');
+define('MAX_FAIL_STREAK', 5); // 连续失败阈值，和 Python 思路对齐
 
 // 采集偏移天数
 $fetchDays = [-1, 0, 1, 2];
@@ -228,7 +229,10 @@ function normalizeText(string $s): string
     return $s;
 }
 
-function msToBjTime($v): ?DateTime
+/**
+ * 对齐 Python _ms：毫秒时间戳 → naive 北京时间（不带 tz）
+ */
+function msToNaiveBj($v): ?DateTime
 {
     if (!is_numeric($v)) return null;
     $v = (int)$v;
@@ -238,7 +242,8 @@ function msToBjTime($v): ?DateTime
     $ts = intdiv($v, 1000);
     try {
         $dt = new DateTime("@$ts", new DateTimeZone('UTC'));
-        $dt->setTimezone(new DateTimeZone('Asia/Shanghai'));
+        $dt->modify('+8 hours');
+        $dt->setTimezone(new DateTimeZone('UTC')); // 变成 naive 效果
         return $dt;
     } catch (Exception $e) {
         return null;
@@ -279,14 +284,15 @@ function parsePrograms(?array $json, string $date): array
     $progs = [];
     foreach ($data as $it) {
         $title = normalizeText((string)($it['title'] ?? ''));
-        $start = msToBjTime($it['startTime'] ?? null);
-        $stop = msToBjTime($it['endTime'] ?? null);
+        $start = msToNaiveBj($it['startTime'] ?? null);
+        $stop = msToNaiveBj($it['endTime'] ?? null);
         if ($title === '' || $start === null) continue;
         $progs[] = [
             'start' => $start,
-            'stop' => $stop,
+            'stop'  => $stop,
             'title' => $title,
-            'cat' => normalizeText((string)($it['tag'] ?? '')),
+            'cat'   => normalizeText((string)($it['tag'] ?? '')),
+            'desc'  => '',
         ];
     }
     usort($progs, fn($a, $b) => $a['start'] <=> $b['start']);
@@ -308,14 +314,14 @@ function formatXmlTvDate(DateTime $dt): string
     return $dt->format('YmdHis') . ' +0800';
 }
 
-// ========== 主采集 ==========
-mkdirIfNotExists(OUT_DIR);
-$allEpg = [];
-
-foreach ($channelList as [$tvgid, $codeField, $disp]) {
+/**
+ * 对齐 Python _cands：全部逗号（含中文）转为 / 再分割
+ */
+function buildCandidates(string $codeField): array
+{
     $cands = [];
-    $codeField = strtr($codeField, ['，' => ',']);
-    $pieces = explode('/', $codeField);
+    $s = strtr($codeField, ['，' => '/', ',' => '/']);
+    $pieces = explode('/', $s);
     foreach ($pieces as $c) {
         $c = trim($c);
         if ($c === '') continue;
@@ -329,38 +335,72 @@ foreach ($channelList as [$tvgid, $codeField, $disp]) {
         }
         $cands[] = [$r, $chn];
     }
+    return $cands;
+}
+
+// ========== 主采集 ==========
+mkdirIfNotExists(OUT_DIR);
+$allEpg = [];
+$working = [];      // tvgid => [region, chn]
+$failedList = [];
+$failStreak = 0;
+
+foreach ($channelList as [$tvgid, $codeField, $disp]) {
+    $cands = buildCandidates($codeField);
     if (empty($cands)) continue;
 
-    $working = null;
     $dayMap = [];
+    $anyOk = false;
     foreach ($fetchDays as $offset) {
         $dObj = (new DateTime())->modify("$offset day");
         $dateStr = $dObj->format('Ymd');
         $progs = [];
 
         $order = [];
-        if ($working !== null) {
-            $order[] = $working;
+        if (isset($working[$tvgid])) {
+            $order[] = $working[$tvgid];
         }
         foreach ($cands as $item) {
-            if ($item !== $working) $order[] = $item;
+            if (!isset($working[$tvgid]) || $item !== $working[$tvgid]) {
+                $order[] = $item;
+            }
         }
 
         foreach ($order as [$r, $chn]) {
             $json = getEpgJson($r, $chn, $dateStr);
             $p = parsePrograms($json, $dateStr);
             if (!empty($p)) {
-                if ($working !== [$r, $chn]) {
+                if (!isset($working[$tvgid]) || $working[$tvgid] !== [$r, $chn]) {
                     echo "[gitv] $tvgid 命中码: $chn\n";
-                    $working = [$r, $chn];
+                    $working[$tvgid] = [$r, $chn];
                 }
                 $progs = $p;
                 break;
             }
         }
         $dayMap[$dateStr] = $progs;
+        $anyOk = $anyOk || !empty($progs);
     }
-    $allEpg[$tvgid] = $dayMap;
+
+    if ($anyOk) {
+        $failStreak = 0;
+        $allEpg[$tvgid] = $dayMap;
+    } else {
+        $failedList[] = $tvgid;
+        $failStreak++;
+        echo "[gitv] $tvgid 无数据\n";
+        if ($failStreak >= MAX_FAIL_STREAK) {
+            echo "[gitv] 连续 {$failStreak} 个频道无数据，判定接口不可用，提前结束\n";
+            break;
+        }
+    }
+}
+
+if (!empty($failedList)) {
+    $show = array_slice($failedList, 0, 20);
+    echo "[gitv] 无数据频道 " . count($failedList) . " 个："
+        . implode(', ', $show)
+        . (count($failedList) > 20 ? '...' : '') . "\n";
 }
 
 // ========== 输出 XMLTV ==========
@@ -396,3 +436,4 @@ if ($gz === false) {
 gzwrite($gz, $xml);
 gzclose($gz);
 echo "完成，输出：" . OUT_FILE . "\n";
+
