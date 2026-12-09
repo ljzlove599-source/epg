@@ -1,7 +1,41 @@
-PHP Fatal error:  Uncaught Exception: curl错误: Connection timed out after 15002 milliseconds in /home/runner/work/epg/epg/php/epg_jiangsu.php:132
-Stack trace:
-#0 /home/runner/work/epg/epg/php/epg_jiangsu.php(92): JstvEpg->httpPost()
-#1 /home/runner/work/epg/epg/php/epg_jiangsu.php(180): JstvEpg->getAccessToken()
-#2 /home/runner/work/epg/epg/php/epg_jiangsu.php(305): JstvEpg->buildProgramList()
-#3 {main}
-  thrown in /home/runner/work/epg/epg/php/epg_jiangsu.php on line 132
+[GET NEW TOKEN] 获取成功
+
+正在抓取：江苏卫视
+[DEBUG] channel 670 epg数组长度：6
+✅ 江苏卫视 抓取完成，本次新增节目：186 条
+
+正在抓取：江苏城市
+[DEBUG] channel 669 epg数组长度：5
+✅ 江苏城市 抓取完成，本次新增节目：125 条
+
+正在抓取：江苏综艺
+[DEBUG] channel 663 epg数组长度：5
+✅ 江苏综艺 抓取完成，本次新增节目：118 条
+
+正在抓取：江苏影视
+[DEBUG] channel 664 epg数组长度：5
+✅ 江苏影视 抓取完成，本次新增节目：153 条
+
+正在抓取：江苏新闻
+[DEBUG] channel 668 epg数组长度：5
+✅ 江苏新闻 抓取完成，本次新增节目：224 条
+
+正在抓取：江苏教育
+[DEBUG] channel 666 epg数组长度：5
+✅ 江苏教育 抓取完成，本次新增节目：167 条
+
+正在抓取：江苏体育休闲
+[DEBUG] channel 665 epg数组长度：5
+✅ 江苏体育休闲 抓取完成，本次新增节目：238 条
+
+正在抓取：优漫卡通
+[DEBUG] channel 667 epg数组长度：5
+✅ 优漫卡通 抓取完成，本次新增节目：150 条
+
+正在抓取：江苏国际
+[DEBUG] channel 671 epg数组长度：5
+✅ 江苏国际 抓取完成，本次新增节目：132 条
+
+【汇总】总共采集节目数量：1493
+
+📁 XML已生成：/home/runner/work/epg/epg/php/epg_sources/epg_jiangsu.xml
