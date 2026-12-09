@@ -21677,13 +21677,19 @@
   <programme start="20261210000000 +0800" stop="20261210010000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261210010000 +0800" stop="20261210030000 +0800" channel="51">
+  <programme start="20261210010000 +0800" stop="20261210020000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261210020000 +0800" stop="20261210030000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261210030000 +0800" stop="20261210040000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261210040000 +0800" stop="20261210060000 +0800" channel="51">
+  <programme start="20261210040000 +0800" stop="20261210050000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261210050000 +0800" stop="20261210060000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261210060000 +0800" stop="20261210090000 +0800" channel="51">
@@ -21692,31 +21698,64 @@
   <programme start="20261210090000 +0800" stop="20261210100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261210100000 +0800" stop="20261210150000 +0800" channel="51">
+  <programme start="20261210100000 +0800" stop="20261210110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261210110000 +0800" stop="20261210120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261210120000 +0800" stop="20261210130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261210130000 +0800" stop="20261210140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261210140000 +0800" stop="20261210150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261210150000 +0800" stop="20261210160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261210160000 +0800" stop="20261210200000 +0800" channel="51">
+  <programme start="20261210160000 +0800" stop="20261210170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261210200000 +0800" stop="20261210220000 +0800" channel="51">
+  <programme start="20261210170000 +0800" stop="20261210180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261210180000 +0800" stop="20261210190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261210200000 +0800" stop="20261210210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261210220000 +0800" stop="20261211000000 +0800" channel="51">
+  <programme start="20261210210000 +0800" stop="20261210220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261210220000 +0800" stop="20261210230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261210230000 +0800" stop="20261211000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261211000000 +0800" stop="20261211010000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261211010000 +0800" stop="20261211030000 +0800" channel="51">
+  <programme start="20261211010000 +0800" stop="20261211020000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261211020000 +0800" stop="20261211030000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261211030000 +0800" stop="20261211040000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261211040000 +0800" stop="20261211060000 +0800" channel="51">
+  <programme start="20261211040000 +0800" stop="20261211050000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261211050000 +0800" stop="20261211060000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261211060000 +0800" stop="20261211090000 +0800" channel="51">
@@ -21725,19 +21764,46 @@
   <programme start="20261211090000 +0800" stop="20261211100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261211100000 +0800" stop="20261211150000 +0800" channel="51">
+  <programme start="20261211100000 +0800" stop="20261211110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261211110000 +0800" stop="20261211120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261211120000 +0800" stop="20261211130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261211130000 +0800" stop="20261211140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261211140000 +0800" stop="20261211150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261211150000 +0800" stop="20261211160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261211160000 +0800" stop="20261211200000 +0800" channel="51">
+  <programme start="20261211160000 +0800" stop="20261211170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261211200000 +0800" stop="20261211220000 +0800" channel="51">
+  <programme start="20261211170000 +0800" stop="20261211180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261211180000 +0800" stop="20261211190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261211190000 +0800" stop="20261211200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261211200000 +0800" stop="20261211210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261211220000 +0800" stop="20261212000000 +0800" channel="51">
+  <programme start="20261211210000 +0800" stop="20261211220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261211220000 +0800" stop="20261211230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261211230000 +0800" stop="20261212000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261212000000 +0800" stop="20261212010000 +0800" channel="51">
@@ -21764,19 +21830,46 @@
   <programme start="20261212090000 +0800" stop="20261212100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261212100000 +0800" stop="20261212150000 +0800" channel="51">
+  <programme start="20261212100000 +0800" stop="20261212110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261212110000 +0800" stop="20261212120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261212120000 +0800" stop="20261212130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261212130000 +0800" stop="20261212140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261212140000 +0800" stop="20261212150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261212150000 +0800" stop="20261212160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261212160000 +0800" stop="20261212200000 +0800" channel="51">
+  <programme start="20261212160000 +0800" stop="20261212170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261212200000 +0800" stop="20261212220000 +0800" channel="51">
+  <programme start="20261212170000 +0800" stop="20261212180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261212180000 +0800" stop="20261212190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261212190000 +0800" stop="20261212200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261212200000 +0800" stop="20261212210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261212220000 +0800" stop="20261213000000 +0800" channel="51">
+  <programme start="20261212210000 +0800" stop="20261212220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261212220000 +0800" stop="20261212230000 +0800" channel="51">
+    <title lang="zh-CN">东森夜线新闻</title>
+  </programme>
+  <programme start="20261212230000 +0800" stop="20261213000000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
   <programme start="20261213000000 +0800" stop="20261213010000 +0800" channel="51">
@@ -21803,7 +21896,19 @@
   <programme start="20261213090000 +0800" stop="20261213100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261213100000 +0800" stop="20261213150000 +0800" channel="51">
+  <programme start="20261213100000 +0800" stop="20261213110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261213110000 +0800" stop="20261213120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261213120000 +0800" stop="20261213130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261213130000 +0800" stop="20261213140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261213140000 +0800" stop="20261213150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261213150000 +0800" stop="20261213153000 +0800" channel="51">
@@ -21812,14 +21917,26 @@
   <programme start="20261213153000 +0800" stop="20261213160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261213160000 +0800" stop="20261213200000 +0800" channel="51">
+  <programme start="20261213160000 +0800" stop="20261213170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261213200000 +0800" stop="20261213220000 +0800" channel="51">
+  <programme start="20261213170000 +0800" stop="20261213180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261213180000 +0800" stop="20261213190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261213190000 +0800" stop="20261213200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261213200000 +0800" stop="20261213210000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261213210000 +0800" stop="20261213220000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261213220000 +0800" stop="20261213230000 +0800" channel="51">
-    <title lang="zh-CN">全球GPT</title>
+    <title lang="zh-CN">东森夜线新闻</title>
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
@@ -21828,7 +21945,7 @@
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
   <programme start="20261214010000 +0800" stop="20261214020000 +0800" channel="51">
-    <title lang="zh-CN">全球GPT</title>
+    <title lang="zh-CN">东森夜线新闻</title>
   </programme>
   <programme start="20261214020000 +0800" stop="20261214030000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
@@ -21848,31 +21965,64 @@
   <programme start="20261214090000 +0800" stop="20261214100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261214100000 +0800" stop="20261214150000 +0800" channel="51">
+  <programme start="20261214100000 +0800" stop="20261214110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261214110000 +0800" stop="20261214120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261214120000 +0800" stop="20261214130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261214130000 +0800" stop="20261214140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261214140000 +0800" stop="20261214150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261214150000 +0800" stop="20261214160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261214160000 +0800" stop="20261214200000 +0800" channel="51">
+  <programme start="20261214160000 +0800" stop="20261214170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261214200000 +0800" stop="20261214220000 +0800" channel="51">
+  <programme start="20261214170000 +0800" stop="20261214180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261214180000 +0800" stop="20261214190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261214190000 +0800" stop="20261214200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261214200000 +0800" stop="20261214210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261214220000 +0800" stop="20261215000000 +0800" channel="51">
+  <programme start="20261214210000 +0800" stop="20261214220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261214220000 +0800" stop="20261214230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261214230000 +0800" stop="20261215000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261215000000 +0800" stop="20261215010000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261215010000 +0800" stop="20261215030000 +0800" channel="51">
+  <programme start="20261215010000 +0800" stop="20261215020000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261215020000 +0800" stop="20261215030000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261215030000 +0800" stop="20261215040000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261215040000 +0800" stop="20261215060000 +0800" channel="51">
+  <programme start="20261215040000 +0800" stop="20261215050000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261215050000 +0800" stop="20261215060000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261215060000 +0800" stop="20261215090000 +0800" channel="51">
@@ -21881,19 +22031,46 @@
   <programme start="20261215090000 +0800" stop="20261215100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261215100000 +0800" stop="20261215150000 +0800" channel="51">
+  <programme start="20261215100000 +0800" stop="20261215110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261215110000 +0800" stop="20261215120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261215140000 +0800" stop="20261215150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261215150000 +0800" stop="20261215160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261215160000 +0800" stop="20261215200000 +0800" channel="51">
+  <programme start="20261215160000 +0800" stop="20261215170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261215200000 +0800" stop="20261215220000 +0800" channel="51">
+  <programme start="20261215170000 +0800" stop="20261215180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261215180000 +0800" stop="20261215190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261215220000 +0800" stop="20261216000000 +0800" channel="51">
+  <programme start="20261215210000 +0800" stop="20261215220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261215220000 +0800" stop="20261215230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261215230000 +0800" stop="20261216000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261209010000 +0800" stop="20261209013000 +0800" channel="53">
@@ -58340,9 +58517,6 @@
   <programme start="20261210163000 +0800" stop="20261210170000 +0800" channel="210">
     <title lang="zh-CN">键盘球探</title>
   </programme>
-  <programme start="20261210170000 +0800" stop="20261210200000 +0800" channel="210">
-    <title lang="zh-CN">2026日本职棒</title>
-  </programme>
   <programme start="20261210200000 +0800" stop="20261210220000 +0800" channel="210">
     <title lang="zh-CN">企业排球联赛</title>
   </programme>
@@ -77910,7 +78084,7 @@
     <title lang="zh-CN">民视晚间新闻</title>
   </programme>
   <programme start="20261209190000 +0800" stop="20261209210000 +0800" channel="301">
-    <title lang="zh-CN">2023东亚超级联赛</title>
+    <title lang="zh-CN">2026-27东亚超级联赛</title>
   </programme>
   <programme start="20261209210000 +0800" stop="20261209213000 +0800" channel="301">
     <title lang="zh-CN">消费高手:8027</title>
@@ -78117,196 +78291,196 @@
     <title lang="zh-CN">爱:98</title>
   </programme>
   <programme start="20261212000000 +0800" stop="20261212021500 +0800" channel="301">
-    <title lang="zh-CN">豆腐妈妈</title>
+    <title lang="zh-CN">豆腐妈妈:253</title>
   </programme>
   <programme start="20261212021500 +0800" stop="20261212023000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2628</title>
   </programme>
   <programme start="20261212023000 +0800" stop="20261212033000 +0800" channel="301">
-    <title lang="zh-CN">春花望露</title>
+    <title lang="zh-CN">春花望露:898</title>
   </programme>
   <programme start="20261212033000 +0800" stop="20261212040000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2570</title>
   </programme>
   <programme start="20261212040000 +0800" stop="20261212043000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5385</title>
   </programme>
   <programme start="20261212043000 +0800" stop="20261212050000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:8022</title>
   </programme>
   <programme start="20261212050000 +0800" stop="20261212053000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:3055</title>
   </programme>
   <programme start="20261212053000 +0800" stop="20261212060000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:7995</title>
   </programme>
   <programme start="20261212060000 +0800" stop="20261212063000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2862</title>
   </programme>
   <programme start="20261212063000 +0800" stop="20261212070000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5339</title>
   </programme>
   <programme start="20261212070000 +0800" stop="20261212080000 +0800" channel="301">
     <title lang="zh-CN">民视七点晨间新闻</title>
   </programme>
   <programme start="20261212080000 +0800" stop="20261212083000 +0800" channel="301">
-    <title lang="zh-CN">健康Dear+</title>
+    <title lang="zh-CN">健康Dear+:1</title>
   </programme>
   <programme start="20261212083000 +0800" stop="20261212090000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2986</title>
   </programme>
   <programme start="20261212090000 +0800" stop="20261212093000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:7942</title>
   </programme>
   <programme start="20261212093000 +0800" stop="20261212100000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5347</title>
   </programme>
   <programme start="20261212100000 +0800" stop="20261212103000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5387</title>
   </programme>
   <programme start="20261212103000 +0800" stop="20261212110000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5331</title>
   </programme>
   <programme start="20261212110000 +0800" stop="20261212113000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2520</title>
   </programme>
   <programme start="20261212113000 +0800" stop="20261212120000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:7999</title>
   </programme>
   <programme start="20261212120000 +0800" stop="20261212123000 +0800" channel="301">
-    <title lang="zh-CN">民视无线午间新闻</title>
+    <title lang="zh-CN">民视午间新闻</title>
   </programme>
   <programme start="20261212123000 +0800" stop="20261212130000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2900</title>
   </programme>
   <programme start="20261212130000 +0800" stop="20261212140000 +0800" channel="301">
-    <title lang="zh-CN">综艺新时代</title>
+    <title lang="zh-CN">综艺新时代:373</title>
   </programme>
   <programme start="20261212140000 +0800" stop="20261212160000 +0800" channel="301">
-    <title lang="zh-CN">综艺大集合</title>
+    <title lang="zh-CN">综艺大集合:1297</title>
   </programme>
   <programme start="20261212160000 +0800" stop="20261212163000 +0800" channel="301">
-    <title lang="zh-CN">快乐故事屋</title>
+    <title lang="zh-CN">快乐故事屋:1046</title>
   </programme>
   <programme start="20261212163000 +0800" stop="20261212170000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5392</title>
   </programme>
   <programme start="20261212170000 +0800" stop="20261212190000 +0800" channel="301">
     <title lang="zh-CN">PLG职篮大赛</title>
   </programme>
   <programme start="20261212190000 +0800" stop="20261212210000 +0800" channel="301">
-    <title lang="zh-CN">2026-27东亚超级联赛EASL</title>
+    <title lang="zh-CN">2023东亚超级联赛</title>
   </programme>
   <programme start="20261212210000 +0800" stop="20261212220000 +0800" channel="301">
-    <title lang="zh-CN">医学大联盟</title>
+    <title lang="zh-CN">医学大联盟:557</title>
   </programme>
   <programme start="20261212220000 +0800" stop="20261212230000 +0800" channel="301">
-    <title lang="zh-CN">医学大联盟</title>
+    <title lang="zh-CN">医学大联盟:568</title>
   </programme>
   <programme start="20261212230000 +0800" stop="20261212233000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:7942</title>
   </programme>
   <programme start="20261212233000 +0800" stop="20261213000000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2660</title>
   </programme>
   <programme start="20261213000000 +0800" stop="20261213020000 +0800" channel="301">
-    <title lang="zh-CN">超级冰冰Show</title>
+    <title lang="zh-CN">超级冰冰Show:140</title>
   </programme>
   <programme start="20261213020000 +0800" stop="20261213023000 +0800" channel="301">
-    <title lang="zh-CN">娱乐超skr</title>
+    <title lang="zh-CN">娱乐超skr:333</title>
   </programme>
   <programme start="20261213023000 +0800" stop="20261213030000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:8026</title>
   </programme>
   <programme start="20261213030000 +0800" stop="20261213033000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:3112</title>
   </programme>
   <programme start="20261213033000 +0800" stop="20261213040000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:2570</title>
   </programme>
   <programme start="20261213040000 +0800" stop="20261213043000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:4986</title>
   </programme>
   <programme start="20261213043000 +0800" stop="20261213050000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:7941</title>
   </programme>
   <programme start="20261213050000 +0800" stop="20261213053000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:3022</title>
   </programme>
   <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:7974</title>
   </programme>
   <programme start="20261213060000 +0800" stop="20261213063000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:3112</title>
   </programme>
   <programme start="20261213063000 +0800" stop="20261213070000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5324</title>
   </programme>
   <programme start="20261213070000 +0800" stop="20261213080000 +0800" channel="301">
     <title lang="zh-CN">民视七点晨间新闻</title>
   </programme>
   <programme start="20261213080000 +0800" stop="20261213083000 +0800" channel="301">
-    <title lang="zh-CN">健康零极限</title>
+    <title lang="zh-CN">健康零极限:1</title>
   </programme>
   <programme start="20261213083000 +0800" stop="20261213090000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:3108</title>
   </programme>
   <programme start="20261213090000 +0800" stop="20261213100000 +0800" channel="301">
-    <title lang="zh-CN">Go Go Taiwan台北市税捐稽征处</title>
+    <title lang="zh-CN">Go Go Taiwan:670</title>
   </programme>
   <programme start="20261213100000 +0800" stop="20261213103000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5392</title>
   </programme>
   <programme start="20261213103000 +0800" stop="20261213110000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5301</title>
   </programme>
   <programme start="20261213110000 +0800" stop="20261213113000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:3087</title>
   </programme>
   <programme start="20261213113000 +0800" stop="20261213120000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:7942</title>
   </programme>
   <programme start="20261213120000 +0800" stop="20261213123000 +0800" channel="301">
-    <title lang="zh-CN">民视无线午间新闻</title>
+    <title lang="zh-CN">民视午间新闻</title>
   </programme>
   <programme start="20261213123000 +0800" stop="20261213133000 +0800" channel="301">
-    <title lang="zh-CN">苦力</title>
+    <title lang="zh-CN">苦力:29</title>
   </programme>
   <programme start="20261213133000 +0800" stop="20261213143000 +0800" channel="301">
-    <title lang="zh-CN">苦力</title>
+    <title lang="zh-CN">苦力:30</title>
   </programme>
   <programme start="20261213143000 +0800" stop="20261213153000 +0800" channel="301">
-    <title lang="zh-CN">综艺新时代</title>
+    <title lang="zh-CN">综艺新时代:372</title>
   </programme>
   <programme start="20261213153000 +0800" stop="20261213160000 +0800" channel="301">
-    <title lang="zh-CN">元气加油站</title>
+    <title lang="zh-CN">元气加油站:3115</title>
   </programme>
   <programme start="20261213160000 +0800" stop="20261213163000 +0800" channel="301">
-    <title lang="zh-CN">娱乐超skr</title>
+    <title lang="zh-CN">娱乐超skr:333</title>
   </programme>
   <programme start="20261213163000 +0800" stop="20261213170000 +0800" channel="301">
-    <title lang="zh-CN">美凤有约</title>
+    <title lang="zh-CN">美凤有约:5380</title>
   </programme>
   <programme start="20261213170000 +0800" stop="20261213190000 +0800" channel="301">
     <title lang="zh-CN">PLG职篮大赛</title>
   </programme>
   <programme start="20261213190000 +0800" stop="20261213193000 +0800" channel="301">
-    <title lang="zh-CN">台篮吃瓜第一品牌</title>
+    <title lang="zh-CN">台篮吃瓜第一品牌:70</title>
   </programme>
   <programme start="20261213193000 +0800" stop="20261213200000 +0800" channel="301">
-    <title lang="zh-CN">消费高手</title>
+    <title lang="zh-CN">消费高手:8028</title>
   </programme>
   <programme start="20261213200000 +0800" stop="20261213210000 +0800" channel="301">
-    <title lang="zh-CN">姊妹亮起来江泳锜</title>
+    <title lang="zh-CN">姊妹亮起来:391</title>
   </programme>
   <programme start="20261213210000 +0800" stop="20261213220000 +0800" channel="301">
-    <title lang="zh-CN">姊妹亮起来江泳锜</title>
+    <title lang="zh-CN">姊妹亮起来:392</title>
   </programme>
   <programme start="20261213220000 +0800" stop="20261213230000 +0800" channel="301">
-    <title lang="zh-CN">爱</title>
+    <title lang="zh-CN">爱:99</title>
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="301">
-    <title lang="zh-CN">爱</title>
+    <title lang="zh-CN">爱:100</title>
   </programme>
   <programme start="20261214000000 +0800" stop="20261214020000 +0800" channel="301">
     <title lang="zh-CN">综艺大集合</title>
@@ -116828,8 +117002,11 @@
   <programme start="20261210100000 +0800" stop="20261210110000 +0800" channel="1098">
     <title lang="zh-CN">2026 FIBA 3vs3大师赛</title>
   </programme>
-  <programme start="20261210110000 +0800" stop="20261210120000 +0800" channel="1098">
+  <programme start="20261210110000 +0800" stop="20261210114500 +0800" channel="1098">
     <title lang="zh-CN">The Announcer-梦想之声</title>
+  </programme>
+  <programme start="20261210114500 +0800" stop="20261210120000 +0800" channel="1098">
+    <title lang="zh-CN">西甲新星报到</title>
   </programme>
   <programme start="20261210120000 +0800" stop="20261210150000 +0800" channel="1098">
     <title lang="zh-CN">2026日本职棒</title>

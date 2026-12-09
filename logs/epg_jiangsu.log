@@ -1,6 +1,7 @@
-PHP Fatal error:  Uncaught Exception: 鉴权失败 code=null msg:unknown in /home/runner/work/epg/epg/php/epg_jiangsu.php:104
+PHP Fatal error:  Uncaught Exception: curl错误: Connection timed out after 15002 milliseconds in /home/runner/work/epg/epg/php/epg_jiangsu.php:132
 Stack trace:
-#0 /home/runner/work/epg/epg/php/epg_jiangsu.php(180): JstvEpg->getAccessToken()
-#1 /home/runner/work/epg/epg/php/epg_jiangsu.php(305): JstvEpg->buildProgramList()
-#2 {main}
-  thrown in /home/runner/work/epg/epg/php/epg_jiangsu.php on line 104
+#0 /home/runner/work/epg/epg/php/epg_jiangsu.php(92): JstvEpg->httpPost()
+#1 /home/runner/work/epg/epg/php/epg_jiangsu.php(180): JstvEpg->getAccessToken()
+#2 /home/runner/work/epg/epg/php/epg_jiangsu.php(305): JstvEpg->buildProgramList()
+#3 {main}
+  thrown in /home/runner/work/epg/epg/php/epg_jiangsu.php on line 132

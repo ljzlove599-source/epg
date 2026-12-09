@@ -1,0 +1,79 @@
+✅ Cookie会话初始化完成
+
+===== 采集频道：云南卫视 (ID:yunnanweishi) =====
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanweishi
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：3
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanweishi
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：2
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanweishi
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：1
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanweishi
+【HTTP状态码】403
+❌ 频道无EPG节目数据
+
+===== 采集频道：云南都市 (ID:yunnandushi) =====
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnandushi
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：3
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnandushi
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：2
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnandushi
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：1
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnandushi
+【HTTP状态码】403
+❌ 频道无EPG节目数据
+
+===== 采集频道：康旅频道 (ID:yunnangonggong) =====
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnangonggong
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：3
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnangonggong
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：2
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnangonggong
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：1
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnangonggong
+【HTTP状态码】403
+❌ 频道无EPG节目数据
+
+===== 采集频道：澜湄国际 (ID:yunnanguoji) =====
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanguoji
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：3
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanguoji
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：2
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanguoji
+【HTTP状态码】403
+请求拦截，等待4秒重试，剩余次数：1
+
+【请求】https://yntv-api.yntv.cn/index/jmd/getRq?name=yunnanguoji
+【HTTP状态码】403
+❌ 频道无EPG节目数据
+
+===== 全部采集完成，总真实节目条数：0 =====
+
+📁 Cookie目录：/home/runner/work/epg/epg/php/epg_cache/cookie/
+📁 日志目录：/home/runner/work/epg/epg/php/epg_cache/log/
+📁 XML输出文件：/home/runner/work/epg/epg/php/epg_sources/epg_yunnan.xml

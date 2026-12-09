@@ -1254,7 +1254,7 @@
   <programme start="20261209235000 +0800" stop="20261210005000 +0800" channel="2">
     <title lang="zh-CN">RTPi Directo</title>
   </programme>
-  <programme start="20261210130000 +0800" stop="20261210143000 +0800" channel="2">
+  <programme start="20261210133000 +0800" stop="20261210143000 +0800" channel="2">
     <title lang="zh-CN">Telejornal RTPi (Diferido)</title>
   </programme>
   <programme start="20261210143000 +0800" stop="20261210153000 +0800" channel="2">
@@ -2800,7 +2800,10 @@
   <programme start="20261214195800 +0800" stop="20261214200000 +0800" channel="5">
     <title lang="zh-CN">TDM 新视点</title>
   </programme>
-  <programme start="20261214200000 +0800" stop="20261214210000 +0800" channel="5">
+  <programme start="20261214200000 +0800" stop="20261214203000 +0800" channel="5">
+    <title lang="zh-CN">规划同行 施政解读 - 司长专访</title>
+  </programme>
+  <programme start="20261214203000 +0800" stop="20261214210000 +0800" channel="5">
     <title lang="zh-CN">录播澳视新闻</title>
   </programme>
   <programme start="20261214210000 +0800" stop="20261214220000 +0800" channel="5">
@@ -2818,10 +2821,10 @@
   <programme start="20261214231500 +0800" stop="20261214235000 +0800" channel="5">
     <title lang="zh-CN">晚间新闻</title>
   </programme>
-  <programme start="20261214235000 +0800" stop="20261215000500 +0800" channel="5">
+  <programme start="20261214235000 +0800" stop="20261215000100 +0800" channel="5">
     <title lang="zh-CN">体育新闻</title>
   </programme>
-  <programme start="20261215000500 +0800" stop="20261215003700 +0800" channel="5">
+  <programme start="20261215000100 +0800" stop="20261215003700 +0800" channel="5">
     <title lang="zh-CN">丝路时间U Silk : 中国之极</title>
     <desc lang="zh-CN">中国九百六十万平方公里;五千年历史; 五十六个民族;亦是全球生物多样性最丰富的国家之一。通过一系列节目，展现中国人文景观、壮观的更迭四季景色，珍稀野生动物，中国广袤边疆地区坚韧、蓬勃生命精神。</desc>
   </programme>
@@ -2955,7 +2958,10 @@
   <programme start="20261215195800 +0800" stop="20261215200000 +0800" channel="5">
     <title lang="zh-CN">TDM 新视点</title>
   </programme>
-  <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="5">
+  <programme start="20261215200000 +0800" stop="20261215203000 +0800" channel="5">
+    <title lang="zh-CN">规划同行 施政解读 - 司长专访</title>
+  </programme>
+  <programme start="20261215203000 +0800" stop="20261215210000 +0800" channel="5">
     <title lang="zh-CN">录播澳视新闻</title>
   </programme>
   <programme start="20261215210000 +0800" stop="20261215220000 +0800" channel="5">
@@ -2970,13 +2976,13 @@
   <programme start="20261215231500 +0800" stop="20261215235000 +0800" channel="5">
     <title lang="zh-CN">晚间新闻</title>
   </programme>
-  <programme start="20261215235000 +0800" stop="20261216000500 +0800" channel="5">
+  <programme start="20261215235000 +0800" stop="20261216000300 +0800" channel="5">
     <title lang="zh-CN">体育新闻</title>
   </programme>
-  <programme start="20261216000500 +0800" stop="20261216003500 +0800" channel="5">
+  <programme start="20261216000300 +0800" stop="20261216003400 +0800" channel="5">
     <title lang="zh-CN">重播大湾区经济新闻</title>
   </programme>
-  <programme start="20261216003500 +0800" stop="20261216004500 +0800" channel="5">
+  <programme start="20261216003400 +0800" stop="20261216004500 +0800" channel="5">
     <title lang="zh-CN">澳门早晨精华篇</title>
   </programme>
   <programme start="20261216004500 +0800" stop="20261216011500 +0800" channel="5">

@@ -8565,13 +8565,13 @@
   <programme start="20261212220000 +0800" stop="20261213000000 +0800" channel="mod.12">
     <title lang="zh">天才冲冲冲(1047)(护)</title>
   </programme>
-  <programme start="20261213001000 +0800" stop="20261213021000 +0800" channel="mod.12">
+  <programme start="20261213001500 +0800" stop="20261213021500 +0800" channel="mod.12">
     <title lang="zh">女侠俱乐部(2)(普)</title>
   </programme>
-  <programme start="20261213021000 +0800" stop="20261213041000 +0800" channel="mod.12">
+  <programme start="20261213021500 +0800" stop="20261213041500 +0800" channel="mod.12">
     <title lang="zh">天才冲冲冲(1046)(护)</title>
   </programme>
-  <programme start="20261213041000 +0800" stop="20261213050000 +0800" channel="mod.12">
+  <programme start="20261213041500 +0800" stop="20261213050000 +0800" channel="mod.12">
     <title lang="zh">咱的城  咱的市  咱台湾的味(5)(普)</title>
   </programme>
   <programme start="20261213050000 +0800" stop="20261213070000 +0800" channel="mod.12">
@@ -52875,14 +52875,20 @@
   <programme start="20261209084700 +0800" stop="20261209090000 +0800" channel="mod.123">
     <title lang="zh">周三会议预报(普)</title>
   </programme>
-  <programme start="20261209180000 +0800" stop="20261210000000 +0800" channel="mod.123">
-    <title lang="zh">当日立法院会议转播(普)</title>
+  <programme start="20261209203100 +0800" stop="20261209232000 +0800" channel="mod.123">
+    <title lang="zh">内政委员会(普)</title>
   </programme>
-  <programme start="20261210000000 +0800" stop="20261210050000 +0800" channel="mod.123">
-    <title lang="zh">前日立法院会议转播(普)</title>
+  <programme start="20261209232000 +0800" stop="20261210000000 +0800" channel="mod.123">
+    <title lang="zh">外交及国防委员会(普)</title>
   </programme>
-  <programme start="20261210050000 +0800" stop="20261210084700 +0800" channel="mod.123">
-    <title lang="zh">前日立法院会议转播(普)</title>
+  <programme start="20261210022100 +0800" stop="20261210045100 +0800" channel="mod.123">
+    <title lang="zh">外交及国防委员会(普)</title>
+  </programme>
+  <programme start="20261210045100 +0800" stop="20261210055600 +0800" channel="mod.123">
+    <title lang="zh">外交及国防委员会(普)</title>
+  </programme>
+  <programme start="20261210055600 +0800" stop="20261210084700 +0800" channel="mod.123">
+    <title lang="zh">经济委员会(普)</title>
   </programme>
   <programme start="20261210084700 +0800" stop="20261210090000 +0800" channel="mod.123">
     <title lang="zh">周四会议预报(普)</title>
@@ -53073,17 +53079,23 @@
   <programme start="20261209063600 +0800" stop="20261209084700 +0800" channel="mod.124">
     <title lang="zh">立法院院会(普)</title>
   </programme>
-  <programme start="20261209084700 +0800" stop="20261209090000 +0800" channel="mod.124">
-    <title lang="zh">周三会议预报(普)</title>
+  <programme start="20261209162000 +0800" stop="20261209181300 +0800" channel="mod.124">
+    <title lang="zh">交通委员会(普)</title>
   </programme>
-  <programme start="20261209180000 +0800" stop="20261210000000 +0800" channel="mod.124">
-    <title lang="zh">当日立法院会议转播(普)</title>
+  <programme start="20261209181300 +0800" stop="20261210000000 +0800" channel="mod.124">
+    <title lang="zh">司法及法制委员会(普)</title>
   </programme>
-  <programme start="20261210000000 +0800" stop="20261210050000 +0800" channel="mod.124">
-    <title lang="zh">前日立法院会议转播(普)</title>
+  <programme start="20261210000900 +0800" stop="20261210050900 +0800" channel="mod.124">
+    <title lang="zh">社会福利及卫生环境委员会(普)</title>
   </programme>
-  <programme start="20261210050000 +0800" stop="20261210084700 +0800" channel="mod.124">
-    <title lang="zh">前日立法院会议转播(普)</title>
+  <programme start="20261210050900 +0800" stop="20261210062100 +0800" channel="mod.124">
+    <title lang="zh">社会福利及卫生环境委员会(普)</title>
+  </programme>
+  <programme start="20261210062100 +0800" stop="20261210072600 +0800" channel="mod.124">
+    <title lang="zh">教育及文化委员会(普)</title>
+  </programme>
+  <programme start="20261210072600 +0800" stop="20261210084700 +0800" channel="mod.124">
+    <title lang="zh">交通委员会(普)</title>
   </programme>
   <programme start="20261210084700 +0800" stop="20261210090000 +0800" channel="mod.124">
     <title lang="zh">周四会议预报(普)</title>
@@ -78778,7 +78790,7 @@
     <title lang="zh">BWF 年终赛 第一日回顾 中华队(普)</title>
   </programme>
   <programme start="20261210093000 +0800" stop="20261210143000 +0800" channel="mod.200">
-    <title lang="zh">LIVE BWF 年终赛 第二日(上) 第2场地 12/10(普)</title>
+    <title lang="zh">LIVE BWF 年终赛 中华队 第二日(上) 第2场地 12/10(普)</title>
   </programme>
   <programme start="20261210143000 +0800" stop="20261210161000 +0800" channel="mod.200">
     <title lang="zh">2026 世界短水道游泳锦标赛 准决赛/决赛 12/5(普)</title>
@@ -78840,20 +78852,11 @@
   <programme start="20261211063000 +0800" stop="20261211073000 +0800" channel="mod.200">
     <title lang="zh">欧冠精华 第6比赛日 12/9(普)</title>
   </programme>
-  <programme start="20261211073000 +0800" stop="20261211083000 +0800" channel="mod.200">
-    <title lang="zh">欧冠精华 第6比赛日 12/10(普)</title>
+  <programme start="20261211073000 +0800" stop="20261211093000 +0800" channel="mod.200">
+    <title lang="zh">WTT总决赛 第二日回顾 林昀儒/郑怡静(普)</title>
   </programme>
-  <programme start="20261211083000 +0800" stop="20261211113000 +0800" channel="mod.200">
-    <title lang="zh">LIVE NBA 骑士 VS 热火 12/11 例行赛(普)</title>
-  </programme>
-  <programme start="20261211113000 +0800" stop="20261211120000 +0800" channel="mod.200">
-    <title lang="zh">NBA动态#6(普)</title>
-  </programme>
-  <programme start="20261211120000 +0800" stop="20261211123000 +0800" channel="mod.200">
-    <title lang="zh">体坛最前线 12/10(普)</title>
-  </programme>
-  <programme start="20261211123000 +0800" stop="20261211143000 +0800" channel="mod.200">
-    <title lang="zh">NBA 骑士 VS 热火 12/11 例行赛(普)</title>
+  <programme start="20261211093000 +0800" stop="20261211143000 +0800" channel="mod.200">
+    <title lang="zh">LIVE BWF 年终赛 第三日(上) 第2场地 12/11(普)</title>
   </programme>
   <programme start="20261211143000 +0800" stop="20261211144500 +0800" channel="mod.200">
     <title lang="zh">法甲精华 第12轮(普)</title>
@@ -79080,17 +79083,11 @@
   <programme start="20261215035000 +0800" stop="20261215060500 +0800" channel="mod.200">
     <title lang="zh">LIVE 英超 赫尔城 VS 托特纳姆热刺 第15轮(原音)(普)</title>
   </programme>
-  <programme start="20261215060500 +0800" stop="20261215063000 +0800" channel="mod.200">
-    <title lang="zh">体坛最前线 12/14(普)</title>
-  </programme>
-  <programme start="20261215063000 +0800" stop="20261215083000 +0800" channel="mod.200">
+  <programme start="20261215060500 +0800" stop="20261215080000 +0800" channel="mod.200">
     <title lang="zh">2026 世界短水道游泳锦标赛 准决赛/决赛 12/1(普)</title>
   </programme>
-  <programme start="20261215083000 +0800" stop="20261215090000 +0800" channel="mod.200">
-    <title lang="zh">NBA动态#7(普)</title>
-  </programme>
-  <programme start="20261215090000 +0800" stop="20261215093000 +0800" channel="mod.200">
-    <title lang="zh">体坛最前线 12/14(普)</title>
+  <programme start="20261215080000 +0800" stop="20261215093000 +0800" channel="mod.200">
+    <title lang="zh">HBL 北市成功 VS 东泰高中 12/14 男生复赛(普)</title>
   </programme>
   <programme start="20261215093000 +0800" stop="20261215123000 +0800" channel="mod.200">
     <title lang="zh">LIVE NBA 尼克 VS 火箭 12/15 例行赛(普)</title>
@@ -79525,7 +79522,7 @@
     <title lang="zh">WTT总决赛 第一日回顾 林昀儒(普)</title>
   </programme>
   <programme start="20261210120000 +0800" stop="20261210160000 +0800" channel="mod.201">
-    <title lang="zh">LIVE WTT总决赛 混双八强/单打16强(上) 12/10(普)</title>
+    <title lang="zh">LIVE WTT总决赛 林昀儒/郑怡静 混双八强/单打16强(上) 12/10(普)</title>
   </programme>
   <programme start="20261210160000 +0800" stop="20261210170000 +0800" channel="mod.201">
     <title lang="zh">英超精华 第14轮(普)</title>
@@ -79540,7 +79537,7 @@
     <title lang="zh">LIVE 体坛最前线 12/10(普)</title>
   </programme>
   <programme start="20261210223000 +0800" stop="20261211000000 +0800" channel="mod.201">
-    <title lang="zh">WTT总决赛 第二日回顾(普)</title>
+    <title lang="zh">WTT总决赛 第二日回顾 林昀儒/郑怡静(普)</title>
   </programme>
   <programme start="20261211003000 +0800" stop="20261211013000 +0800" channel="mod.201">
     <title lang="zh">2026 Crufts 敏捷障碍赛 青少年组 精华回顾(普)</title>
@@ -79560,11 +79557,11 @@
   <programme start="20261211070000 +0800" stop="20261211073000 +0800" channel="mod.201">
     <title lang="zh">体坛最前线 12/10(普)</title>
   </programme>
-  <programme start="20261211073000 +0800" stop="20261211093000 +0800" channel="mod.201">
-    <title lang="zh">WTT总决赛 第二日回顾(普)</title>
+  <programme start="20261211073000 +0800" stop="20261211083000 +0800" channel="mod.201">
+    <title lang="zh">欧冠精华 第6比赛日 12/10(普)</title>
   </programme>
-  <programme start="20261211093000 +0800" stop="20261211113000 +0800" channel="mod.201">
-    <title lang="zh">WTT总决赛 第二日回顾(普)</title>
+  <programme start="20261211083000 +0800" stop="20261211113000 +0800" channel="mod.201">
+    <title lang="zh">LIVE NBA 骑士 VS 热火 12/11 例行赛(普)</title>
   </programme>
   <programme start="20261211113000 +0800" stop="20261211120000 +0800" channel="mod.201">
     <title lang="zh">体坛最前线 12/10(普)</title>
@@ -79573,7 +79570,7 @@
     <title lang="zh">LIVE WTT总决赛 混双四强/单打16强(上) 12/11(普)</title>
   </programme>
   <programme start="20261211160000 +0800" stop="20261211180000 +0800" channel="mod.201">
-    <title lang="zh">2026 Red Bull BC One 世界决赛(孙振讲评)(普)</title>
+    <title lang="zh">NBA 骑士 VS 热火 12/11 例行赛(普)</title>
   </programme>
   <programme start="20261211180000 +0800" stop="20261211220000 +0800" channel="mod.201">
     <title lang="zh">LIVE WTT总决赛 混双四强/单打16强(下) 12/11(普)</title>
@@ -79701,23 +79698,23 @@
   <programme start="20261214083000 +0800" stop="20261214090000 +0800" channel="mod.201">
     <title lang="zh">体坛最前线 12/13(普)</title>
   </programme>
-  <programme start="20261214090000 +0800" stop="20261214113000 +0800" channel="mod.201">
+  <programme start="20261214090000 +0800" stop="20261214110000 +0800" channel="mod.201">
     <title lang="zh">WTT总决赛 单打决赛 12/13(普)</title>
   </programme>
-  <programme start="20261214113000 +0800" stop="20261214140000 +0800" channel="mod.201">
+  <programme start="20261214110000 +0800" stop="20261214133000 +0800" channel="mod.201">
     <title lang="zh">WBC棒球经典赛 中华 VS 捷克 3/7 C组预赛(普)</title>
   </programme>
-  <programme start="20261214140000 +0800" stop="20261214153000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261214133000 +0800" stop="20261214151000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 南山高中 VS 三重商工 12/14 男生复赛(普)</title>
   </programme>
-  <programme start="20261214153000 +0800" stop="20261214170000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261214151000 +0800" stop="20261214165000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 高苑工商 VS 南湖高中 12/14 男生复赛(普)</title>
   </programme>
-  <programme start="20261214170000 +0800" stop="20261214183000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261214165000 +0800" stop="20261214183000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 北市成功 VS 东泰高中 12/14 男生复赛(普)</title>
   </programme>
   <programme start="20261214183000 +0800" stop="20261214203000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">LIVE HBL 光复高中 VS 彰县成功 12/14 男生复赛(普)</title>
   </programme>
   <programme start="20261214203000 +0800" stop="20261214210000 +0800" channel="mod.201">
     <title lang="zh">NBA动态#7(普)</title>
@@ -79729,10 +79726,10 @@
     <title lang="zh">青年奥运 滑板 男子街头赛决赛 11/4(普)</title>
   </programme>
   <programme start="20261214223000 +0800" stop="20261215000000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 南山高中 VS 三重商工 12/14 男生复赛(普)</title>
   </programme>
   <programme start="20261215000000 +0800" stop="20261215011500 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 高苑工商 VS 南湖高中 12/14 男生复赛(普)</title>
   </programme>
   <programme start="20261215011500 +0800" stop="20261215033500 +0800" channel="mod.201">
     <title lang="zh">LIVE 义甲 亚特兰大 VS 热那亚 第15轮(原音)(普)</title>
@@ -79744,25 +79741,22 @@
     <title lang="zh">亚洲冬季棒球联盟 大学明星队 VS 日职联队 11/18 例行赛(普)</title>
   </programme>
   <programme start="20261215093000 +0800" stop="20261215110000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 光复高中 VS 彰县成功 12/14 男生复赛(普)</title>
   </programme>
-  <programme start="20261215110000 +0800" stop="20261215113000 +0800" channel="mod.201">
-    <title lang="zh">体坛最前线 12/14(普)</title>
-  </programme>
-  <programme start="20261215113000 +0800" stop="20261215140000 +0800" channel="mod.201">
+  <programme start="20261215110000 +0800" stop="20261215133000 +0800" channel="mod.201">
     <title lang="zh">WBC棒球经典赛 中华 VS 南韩 3/8 C组预赛(普)</title>
   </programme>
-  <programme start="20261215140000 +0800" stop="20261215153000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261215133000 +0800" stop="20261215151000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 基隆商工 VS 南山高中 12/15 男生复赛(普)</title>
   </programme>
-  <programme start="20261215153000 +0800" stop="20261215170000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261215151000 +0800" stop="20261215165000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 南湖高中 VS 能仁家商 12/15 男生复赛(普)</title>
   </programme>
-  <programme start="20261215170000 +0800" stop="20261215183000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261215165000 +0800" stop="20261215183000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 东泰高中 VS 锦和高中 12/15 男生复赛(普)</title>
   </programme>
   <programme start="20261215183000 +0800" stop="20261215203000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">LIVE HBL 松山高中 VS 光复高中 12/15 男生复赛(普)</title>
   </programme>
   <programme start="20261215203000 +0800" stop="20261215210000 +0800" channel="mod.201">
     <title lang="zh">NBA动态#6(普)</title>
@@ -79774,10 +79768,10 @@
     <title lang="zh">英超精华 第15轮 (新)(普)</title>
   </programme>
   <programme start="20261215223000 +0800" stop="20261216000000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 基隆商工 VS 南山高中 12/15 男生复赛(普)</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216013000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 南湖高中 VS 能仁家商 12/15 男生复赛(普)</title>
   </programme>
   <programme start="20261216013000 +0800" stop="20261216020000 +0800" channel="mod.201">
     <title lang="zh">体坛最前线 12/15(普)</title>
@@ -79788,29 +79782,26 @@
   <programme start="20261216050000 +0800" stop="20261216080000 +0800" channel="mod.201">
     <title lang="zh">亚洲冬季棒球联盟 日本社会人 VS 大学明星队 11/19 例行赛(普)</title>
   </programme>
-  <programme start="20261216080000 +0800" stop="20261216083000 +0800" channel="mod.201">
-    <title lang="zh">体坛最前线 12/15(普)</title>
+  <programme start="20261216080000 +0800" stop="20261216093000 +0800" channel="mod.201">
+    <title lang="zh">HBL 东泰高中 VS 锦和高中 12/15 男生复赛(普)</title>
   </programme>
-  <programme start="20261216083000 +0800" stop="20261216100000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261216093000 +0800" stop="20261216110000 +0800" channel="mod.201">
+    <title lang="zh">HBL 松山高中 VS 光复高中 12/15 男生复赛(普)</title>
   </programme>
-  <programme start="20261216100000 +0800" stop="20261216113000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
-  </programme>
-  <programme start="20261216113000 +0800" stop="20261216140000 +0800" channel="mod.201">
+  <programme start="20261216110000 +0800" stop="20261216133000 +0800" channel="mod.201">
     <title lang="zh">WBC棒球经典赛 美国 VS 多明尼加 3/16 四强(普)</title>
   </programme>
-  <programme start="20261216140000 +0800" stop="20261216153000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261216133000 +0800" stop="20261216151000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 基隆商工 VS 北市成功 12/16 男生复赛(普)</title>
   </programme>
-  <programme start="20261216153000 +0800" stop="20261216170000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261216151000 +0800" stop="20261216165000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 松山高中 VS 高苑工商 12/16 男生复赛(普)</title>
   </programme>
-  <programme start="20261216170000 +0800" stop="20261216183000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261216165000 +0800" stop="20261216183000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 南山高中 VS 锦和高中 12/16 男生复赛(普)</title>
   </programme>
   <programme start="20261216183000 +0800" stop="20261216203000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">LIVE HBL 光复高中 VS 能仁家商 12/16 男生复赛(普)</title>
   </programme>
   <programme start="20261216203000 +0800" stop="20261216204500 +0800" channel="mod.201">
     <title lang="zh">法甲精华 第13轮(普)</title>
@@ -79825,43 +79816,43 @@
     <title lang="zh">英超精华 第14轮(普)</title>
   </programme>
   <programme start="20261216223000 +0800" stop="20261217000000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 光复高中 VS 能仁家商 12/16 男生复赛(普)</title>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217013000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 基隆商工 VS 北市成功 12/16 男生复赛(普)</title>
   </programme>
   <programme start="20261217013000 +0800" stop="20261217020000 +0800" channel="mod.201">
     <title lang="zh">体坛最前线 12/16(普)</title>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217050000 +0800" channel="mod.201">
+  <programme start="20261217020000 +0800" stop="20261217043000 +0800" channel="mod.201">
     <title lang="zh">亚洲冬季棒球联盟 日本社会人 VS 日职联队 11/20 例行赛(普)</title>
   </programme>
-  <programme start="20261217050000 +0800" stop="20261217080000 +0800" channel="mod.201">
+  <programme start="20261217043000 +0800" stop="20261217073000 +0800" channel="mod.201">
     <title lang="zh">亚洲冬季棒球联盟 台湾海洋 VS 韩职联队 11/20 例行赛(普)</title>
   </programme>
-  <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="mod.201">
+  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="mod.201">
     <title lang="zh">体坛最前线 12/16(普)</title>
   </programme>
-  <programme start="20261217083000 +0800" stop="20261217100000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261217080000 +0800" stop="20261217093000 +0800" channel="mod.201">
+    <title lang="zh">HBL 松山高中 VS 高苑工商 12/16 男生复赛(普)</title>
   </programme>
-  <programme start="20261217100000 +0800" stop="20261217113000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261217093000 +0800" stop="20261217110000 +0800" channel="mod.201">
+    <title lang="zh">HBL 南山高中 VS 锦和高中 12/16 男生复赛(普)</title>
   </programme>
-  <programme start="20261217113000 +0800" stop="20261217140000 +0800" channel="mod.201">
+  <programme start="20261217110000 +0800" stop="20261217133000 +0800" channel="mod.201">
     <title lang="zh">WBC棒球经典赛 美国 VS 多明尼加 3/16 四强(普)</title>
   </programme>
-  <programme start="20261217140000 +0800" stop="20261217153000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261217133000 +0800" stop="20261217151000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 锦和高中 VS 三重商工 12/17 男生复赛(普)</title>
   </programme>
-  <programme start="20261217153000 +0800" stop="20261217170000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261217151000 +0800" stop="20261217165000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 能仁家商 VS 彰县成功 12/17 男生复赛(普)</title>
   </programme>
-  <programme start="20261217170000 +0800" stop="20261217183000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261217165000 +0800" stop="20261217183000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 东泰高中 VS 基隆商工 12/17 男生复赛(普)</title>
   </programme>
   <programme start="20261217183000 +0800" stop="20261217203000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">LIVE HBL 南湖高中 VS 松山高中 12/17 男生复赛(普)</title>
   </programme>
   <programme start="20261217203000 +0800" stop="20261217204500 +0800" channel="mod.201">
     <title lang="zh">德甲精华 第13轮(普)</title>
@@ -79876,10 +79867,10 @@
     <title lang="zh">英超精华 第15轮(普)</title>
   </programme>
   <programme start="20261217223000 +0800" stop="20261218000000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 南湖高中 VS 松山高中 12/17 男生复赛(普)</title>
   </programme>
   <programme start="20261218000000 +0800" stop="20261218013000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 锦和高中 VS 三重商工 12/17 男生复赛(普)</title>
   </programme>
   <programme start="20261218013000 +0800" stop="20261218020000 +0800" channel="mod.201">
     <title lang="zh">体坛最前线 12/17(普)</title>
@@ -79890,29 +79881,26 @@
   <programme start="20261218050000 +0800" stop="20261218080000 +0800" channel="mod.201">
     <title lang="zh">亚洲冬季棒球联盟 韩职联队 VS 日职联队 11/21 例行赛(普)</title>
   </programme>
-  <programme start="20261218080000 +0800" stop="20261218083000 +0800" channel="mod.201">
-    <title lang="zh">体坛最前线 12/17(普)</title>
+  <programme start="20261218080000 +0800" stop="20261218093000 +0800" channel="mod.201">
+    <title lang="zh">HBL 能仁家商 VS 彰县成功 12/17 男生复赛(普)</title>
   </programme>
-  <programme start="20261218083000 +0800" stop="20261218100000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261218093000 +0800" stop="20261218110000 +0800" channel="mod.201">
+    <title lang="zh">HBL 东泰高中 VS 基隆商工 12/17 男生复赛(普)</title>
   </programme>
-  <programme start="20261218100000 +0800" stop="20261218113000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
-  </programme>
-  <programme start="20261218113000 +0800" stop="20261218140000 +0800" channel="mod.201">
+  <programme start="20261218110000 +0800" stop="20261218133000 +0800" channel="mod.201">
     <title lang="zh">WBC棒球经典赛 委内瑞拉 VS 美国 3/18 冠军战(普)</title>
   </programme>
-  <programme start="20261218140000 +0800" stop="20261218153000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261218133000 +0800" stop="20261218151000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 三重商工 VS 基隆商工 12/18 男生复赛(普)</title>
   </programme>
-  <programme start="20261218153000 +0800" stop="20261218170000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261218151000 +0800" stop="20261218165000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 彰县成功 VS 松山高中 12/18 男生复赛(普)</title>
   </programme>
-  <programme start="20261218170000 +0800" stop="20261218183000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+  <programme start="20261218165000 +0800" stop="20261218183000 +0800" channel="mod.201">
+    <title lang="zh">LIVE HBL 南山高中 VS 东泰高中 12/18 男生复赛(普)</title>
   </programme>
   <programme start="20261218183000 +0800" stop="20261218203000 +0800" channel="mod.201">
-    <title lang="zh">LIVE 115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">LIVE HBL 光复高中 VS 南湖高中 12/18 男生复赛(普)</title>
   </programme>
   <programme start="20261218203000 +0800" stop="20261218204500 +0800" channel="mod.201">
     <title lang="zh">义甲精华 第15轮(普)</title>
@@ -79927,10 +79915,10 @@
     <title lang="zh">英超精华 第14轮(普)</title>
   </programme>
   <programme start="20261218223000 +0800" stop="20261219000000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 光复高中 VS 南湖高中 12/18 男生复赛(普)</title>
   </programme>
   <programme start="20261219000000 +0800" stop="20261219013000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 三重商工 VS 基隆商工 12/18 男生复赛(普)</title>
   </programme>
   <programme start="20261219013000 +0800" stop="20261219032000 +0800" channel="mod.201">
     <title lang="zh">亚洲冬季棒球联盟 台湾海洋 VS 日职联队 11/22 例行赛(普)</title>
@@ -79945,10 +79933,10 @@
     <title lang="zh">体坛最前线 12/18(普)</title>
   </programme>
   <programme start="20261219083000 +0800" stop="20261219100000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 彰县成功 VS 松山高中 12/18 男生复赛(普)</title>
   </programme>
   <programme start="20261219100000 +0800" stop="20261219113000 +0800" channel="mod.201">
-    <title lang="zh">115学年度HBL高中篮球联赛(普)</title>
+    <title lang="zh">HBL 南山高中 VS 东泰高中 12/18 男生复赛(普)</title>
   </programme>
   <programme start="20261219113000 +0800" stop="20261219140000 +0800" channel="mod.201">
     <title lang="zh">WBC棒球经典赛 美国 VS 多明尼加 3/16 四强(普)</title>
@@ -80221,19 +80209,19 @@
     <title lang="zh">BWF 年终赛 精彩赛况回顾(普)</title>
   </programme>
   <programme start="20261210170000 +0800" stop="20261210220000 +0800" channel="mod.202">
-    <title lang="zh">LIVE BWF 年终赛 第二日(下) 第1场地 12/10(普)</title>
+    <title lang="zh">LIVE BWF 年终赛 叶宏蔚/詹又蓁 第二日(下) 第1场地 12/10(普)</title>
   </programme>
   <programme start="20261210220000 +0800" stop="20261210221500 +0800" channel="mod.202">
     <title lang="zh">BWF世界羽球周报#40 印度名人赛回顾&amp;年终赛前瞻(普)</title>
   </programme>
   <programme start="20261210221500 +0800" stop="20261211000000 +0800" channel="mod.202">
-    <title lang="zh">BWF 年终赛 第二日回顾(普)</title>
+    <title lang="zh">BWF 年终赛 第二日回顾 中华队(普)</title>
   </programme>
   <programme start="20261211000000 +0800" stop="20261211003000 +0800" channel="mod.202">
     <title lang="zh">体坛最前线 12/10 (新)(普)</title>
   </programme>
   <programme start="20261211003000 +0800" stop="20261211033000 +0800" channel="mod.202">
-    <title lang="zh">BWF 年终赛 第二日回顾(普)</title>
+    <title lang="zh">BWF 年终赛 第二日回顾 中华队(普)</title>
   </programme>
   <programme start="20261211033000 +0800" stop="20261211043000 +0800" channel="mod.202">
     <title lang="zh">2017 Crufts 与狗共舞赛 精华回顾(普)</title>
@@ -80242,7 +80230,7 @@
     <title lang="zh">FIFA女子世界杯™附加赛 巴布亚纽几内亚 VS 中华 12/1(普)</title>
   </programme>
   <programme start="20261211063000 +0800" stop="20261211093000 +0800" channel="mod.202">
-    <title lang="zh">BWF 年终赛 第二日回顾(普)</title>
+    <title lang="zh">BWF 年终赛 第二日回顾 中华队(普)</title>
   </programme>
   <programme start="20261211093000 +0800" stop="20261211143000 +0800" channel="mod.202">
     <title lang="zh">LIVE BWF 年终赛 第三日(上) 第1场地 12/11(普)</title>
@@ -80802,8 +80790,11 @@
   <programme start="20261211130000 +0800" stop="20261211160000 +0800" channel="mod.203">
     <title lang="zh">LIVE 爆米花棒球联盟 桃园市 VS 台中台寿霸龙 12/11(普)</title>
   </programme>
-  <programme start="20261211160000 +0800" stop="20261211170000 +0800" channel="mod.203">
-    <title lang="zh">2026 WEC世界耐久锦标赛特辑#9 - 赛季回顾(原音)(普)</title>
+  <programme start="20261211160000 +0800" stop="20261211163000 +0800" channel="mod.203">
+    <title lang="zh">团长会客室#6 刘君眉 (上)(普)</title>
+  </programme>
+  <programme start="20261211163000 +0800" stop="20261211170000 +0800" channel="mod.203">
+    <title lang="zh">团长会客室#7 刘君眉 (下)(普)</title>
   </programme>
   <programme start="20261211170000 +0800" stop="20261211220000 +0800" channel="mod.203">
     <title lang="zh">LIVE BWF 年终赛 第三日(下) 第2场地 12/11(普)</title>
@@ -80815,67 +80806,73 @@
     <title lang="zh">爆米花棒球联盟 台湾电力 VS 合作金库 12/11(普)</title>
   </programme>
   <programme start="20261212013000 +0800" stop="20261212020000 +0800" channel="mod.203">
-    <title lang="zh">2026 BWF世界羽球杂志#10 陈清晨/贾一凡 独家专访(普)</title>
+    <title lang="zh">欧冠足球志#13(普)</title>
   </programme>
   <programme start="20261212020000 +0800" stop="20261212050000 +0800" channel="mod.203">
     <title lang="zh">WBC棒球经典赛 中华 VS 南韩 3/8 C组预赛(普)</title>
   </programme>
-  <programme start="20261212050000 +0800" stop="20261212053000 +0800" channel="mod.203">
-    <title lang="zh">团长会客室#17 官大元 (上)(普)</title>
+  <programme start="20261212050000 +0800" stop="20261212060000 +0800" channel="mod.203">
+    <title lang="zh">2026 东吴国际超级马拉松(普)</title>
   </programme>
-  <programme start="20261212053000 +0800" stop="20261212083000 +0800" channel="mod.203">
-    <title lang="zh">爆米花棒球联盟 桃园市 VS 台中台寿霸龙 12/11(普)</title>
+  <programme start="20261212060000 +0800" stop="20261212073000 +0800" channel="mod.203">
+    <title lang="zh">桌球混团世界杯 小组赛 中国VS巴西 11/29(普)</title>
   </programme>
-  <programme start="20261212083000 +0800" stop="20261212090000 +0800" channel="mod.203">
-    <title lang="zh">团长会客室#18 官大元 (下)(普)</title>
+  <programme start="20261212073000 +0800" stop="20261212100000 +0800" channel="mod.203">
+    <title lang="zh">桌球混团世界杯 小组赛 香港VS瑞典 11/29(普)</title>
   </programme>
-  <programme start="20261212090000 +0800" stop="20261212110000 +0800" channel="mod.203">
-    <title lang="zh">IFSC世界运动攀登系列赛 速度赛 霞慕尼站 决赛(原音)(普)</title>
+  <programme start="20261212100000 +0800" stop="20261212110000 +0800" channel="mod.203">
+    <title lang="zh">2026 WEC世界耐久锦标赛特辑#9 - 赛季回顾(原音)(普)</title>
   </programme>
   <programme start="20261212110000 +0800" stop="20261212140000 +0800" channel="mod.203">
     <title lang="zh">LIVE 日本职业桌球T.League 静冈玉石 VS 东京木下大师 12/12 例行赛(普)</title>
   </programme>
-  <programme start="20261212140000 +0800" stop="20261212160000 +0800" channel="mod.203">
-    <title lang="zh">桌球混团世界杯 金牌战 中国VS日本 12/6(普)</title>
+  <programme start="20261212140000 +0800" stop="20261212143000 +0800" channel="mod.203">
+    <title lang="zh">团长会客室#2 杜元坤(普)</title>
+  </programme>
+  <programme start="20261212143000 +0800" stop="20261212160000 +0800" channel="mod.203">
+    <title lang="zh">F1 阿布达比站 排位赛(普)</title>
   </programme>
   <programme start="20261212160000 +0800" stop="20261212190000 +0800" channel="mod.203">
     <title lang="zh">LIVE 日本职业桌球T.League 神奈川阿碧艾露 VS 日本涂料 12/12 例行赛(普)</title>
   </programme>
-  <programme start="20261212190000 +0800" stop="20261212193000 +0800" channel="mod.203">
-    <title lang="zh">团长会客室#12 葛吴谚明(普)</title>
+  <programme start="20261212190000 +0800" stop="20261212200000 +0800" channel="mod.203">
+    <title lang="zh">2026 WEC世界耐久锦标赛特辑#9 - 赛季回顾(原音)(普)</title>
   </programme>
-  <programme start="20261212193000 +0800" stop="20261212223000 +0800" channel="mod.203">
+  <programme start="20261212200000 +0800" stop="20261212230000 +0800" channel="mod.203">
     <title lang="zh">日本职业桌球T.League 静冈玉石 VS 东京木下大师 12/12 例行赛(普)</title>
   </programme>
-  <programme start="20261212223000 +0800" stop="20261213000000 +0800" channel="mod.203">
+  <programme start="20261212230000 +0800" stop="20261213000000 +0800" channel="mod.203">
     <title lang="zh">日本职业桌球T.League 神奈川阿碧艾露 VS 日本涂料 12/12 例行赛(普)</title>
   </programme>
-  <programme start="20261213013000 +0800" stop="20261213020000 +0800" channel="mod.203">
-    <title lang="zh">2026 BWF世界羽球杂志#10 陈清晨/贾一凡 独家专访(普)</title>
-  </programme>
-  <programme start="20261213020000 +0800" stop="20261213053000 +0800" channel="mod.203">
+  <programme start="20261213020000 +0800" stop="20261213050000 +0800" channel="mod.203">
     <title lang="zh">WBC棒球经典赛 中华 VS 南韩 3/8 C组预赛(普)</title>
   </programme>
-  <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="mod.203">
-    <title lang="zh">团长会客室#2 杜元坤(普)</title>
+  <programme start="20261213050000 +0800" stop="20261213063000 +0800" channel="mod.203">
+    <title lang="zh">桌球混团世界杯 小组赛 台湾VS美国 11/29(普)</title>
   </programme>
-  <programme start="20261213060000 +0800" stop="20261213080000 +0800" channel="mod.203">
-    <title lang="zh">IFSC世界运动攀登系列赛 先锋赛 霞慕尼站 准决赛(原音)(普)</title>
+  <programme start="20261213063000 +0800" stop="20261213080000 +0800" channel="mod.203">
+    <title lang="zh">桌球混团世界杯 小组赛 中国VS印度 11/29(普)</title>
   </programme>
-  <programme start="20261213080000 +0800" stop="20261213100000 +0800" channel="mod.203">
-    <title lang="zh">IFSC世界运动攀登系列赛 先锋赛 霞慕尼站 决赛(原音)(普)</title>
+  <programme start="20261213080000 +0800" stop="20261213093000 +0800" channel="mod.203">
+    <title lang="zh">F1 阿布达比站 排位赛(普)</title>
+  </programme>
+  <programme start="20261213093000 +0800" stop="20261213100000 +0800" channel="mod.203">
+    <title lang="zh">2026 BWF世界羽球杂志#11 安洗莹 伟大新定义(普)</title>
   </programme>
   <programme start="20261213100000 +0800" stop="20261213130000 +0800" channel="mod.203">
     <title lang="zh">LIVE 日本职业桌球T.League 琉球未来太阳 VS 东京木下大师 12/13 例行赛(普)</title>
   </programme>
-  <programme start="20261213130000 +0800" stop="20261213140000 +0800" channel="mod.203">
-    <title lang="zh">2026 WEC世界耐久锦标赛特辑#9 - 赛季回顾(原音)(普)</title>
+  <programme start="20261213130000 +0800" stop="20261213133000 +0800" channel="mod.203">
+    <title lang="zh">团长会客室#2 杜元坤(普)</title>
+  </programme>
+  <programme start="20261213133000 +0800" stop="20261213140000 +0800" channel="mod.203">
+    <title lang="zh">BWF世界羽球周报#40 印度名人赛回顾&amp;年终赛前瞻(普)</title>
   </programme>
   <programme start="20261213140000 +0800" stop="20261213143000 +0800" channel="mod.203">
-    <title lang="zh">团长会客室#17 官大元 (上)(普)</title>
+    <title lang="zh">欧冠足球志#13(普)</title>
   </programme>
   <programme start="20261213143000 +0800" stop="20261213150000 +0800" channel="mod.203">
-    <title lang="zh">团长会客室#18 官大元 (下)(普)</title>
+    <title lang="zh">英超名人堂 #26 Frank Lampard(普)</title>
   </programme>
   <programme start="20261213150000 +0800" stop="20261213180000 +0800" channel="mod.203">
     <title lang="zh">LIVE 日本职业桌球T.League 神奈川阿碧艾露 VS 日本生命红色妖精 12/13 例行赛(普)</title>
@@ -80883,25 +80880,22 @@
   <programme start="20261213180000 +0800" stop="20261213183000 +0800" channel="mod.203">
     <title lang="zh">团长会客室#12 葛吴谚明(普)</title>
   </programme>
-  <programme start="20261213183000 +0800" stop="20261213213000 +0800" channel="mod.203">
+  <programme start="20261213183000 +0800" stop="20261213190000 +0800" channel="mod.203">
+    <title lang="zh">团长会客室#4 王伟轩&amp;唐兆汉(普)</title>
+  </programme>
+  <programme start="20261213190000 +0800" stop="20261213220000 +0800" channel="mod.203">
     <title lang="zh">日本职业桌球T.League 琉球未来太阳 VS 东京木下大师 12/13 例行赛(普)</title>
   </programme>
-  <programme start="20261213213000 +0800" stop="20261213223000 +0800" channel="mod.203">
-    <title lang="zh">2026 WEC世界耐久锦标赛特辑#9 - 赛季回顾(原音)(普)</title>
-  </programme>
-  <programme start="20261213223000 +0800" stop="20261214000000 +0800" channel="mod.203">
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="mod.203">
     <title lang="zh">日本职业桌球T.League 神奈川阿碧艾露 VS 日本生命红色妖精 12/13 例行赛(普)</title>
   </programme>
-  <programme start="20261214013000 +0800" stop="20261214033000 +0800" channel="mod.203">
-    <title lang="zh">UBA 12/13 北市大学 VS 文化大学 女子预赛(普)</title>
+  <programme start="20261214010000 +0800" stop="20261214020000 +0800" channel="mod.203">
+    <title lang="zh">2026 WEC世界耐久锦标赛特辑#9 - 赛季回顾(原音)(普)</title>
   </programme>
-  <programme start="20261214033000 +0800" stop="20261214040000 +0800" channel="mod.203">
-    <title lang="zh">团长会客室#2 杜元坤(普)</title>
-  </programme>
-  <programme start="20261214040000 +0800" stop="20261214063000 +0800" channel="mod.203">
+  <programme start="20261214020000 +0800" stop="20261214053000 +0800" channel="mod.203">
     <title lang="zh">WBC棒球经典赛 中华 VS 南韩 3/8 C组预赛(普)</title>
   </programme>
-  <programme start="20261214063000 +0800" stop="20261214090000 +0800" channel="mod.203">
+  <programme start="20261214053000 +0800" stop="20261214090000 +0800" channel="mod.203">
     <title lang="zh">爆米花棒球联盟 台湾电力 VS 列特博生技 12/9(普)</title>
   </programme>
   <programme start="20261214090000 +0800" stop="20261214113000 +0800" channel="mod.203">
@@ -84627,8 +84621,11 @@
   <programme start="20261210100000 +0800" stop="20261210110000 +0800" channel="mod.211">
     <title lang="zh">2026 FIBA 3vs3大师赛 香港站 八强赛2(普)</title>
   </programme>
-  <programme start="20261210110000 +0800" stop="20261210120000 +0800" channel="mod.211">
+  <programme start="20261210110000 +0800" stop="20261210114500 +0800" channel="mod.211">
     <title lang="zh">The Announcer：梦想之声 EP4(普)</title>
+  </programme>
+  <programme start="20261210114500 +0800" stop="20261210120000 +0800" channel="mod.211">
+    <title lang="zh">西甲新星报到 EP2 Yassir Zabiri(普)</title>
   </programme>
   <programme start="20261210120000 +0800" stop="20261210150000 +0800" channel="mod.211">
     <title lang="zh">2026日本职棒 巨人 vs 阪神(8/13/26)(普)</title>
@@ -84799,7 +84796,7 @@
     <title lang="zh">2026中信杯黑豹旗 南英商工 vs 三民高中 (11/19/26)(普)</title>
   </programme>
   <programme start="20261214060000 +0800" stop="20261214090000 +0800" channel="mod.211">
-    <title lang="zh">2026中华职棒 台钢 vs 乐天 (9/8/26)(普)</title>
+    <title lang="zh">2026 日本职棒交流赛 巨人 vs 软银 (5/28/26)(普)</title>
   </programme>
   <programme start="20261214090000 +0800" stop="20261214100000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第七季 EP38(护)</title>
@@ -84808,7 +84805,7 @@
     <title lang="zh">西甲 埃尔切 vs 塞维利亚 (12/12/26)(普)</title>
   </programme>
   <programme start="20261214120000 +0800" stop="20261214150000 +0800" channel="mod.211">
-    <title lang="zh">2026日本职棒 西武 vs 火腿(8/25/26)(普)</title>
+    <title lang="zh">2026中华职棒 台钢 vs 乐天 (9/8/26)(普)</title>
   </programme>
   <programme start="20261214150000 +0800" stop="20261214160000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP27(护)</title>
@@ -84841,7 +84838,7 @@
     <title lang="zh">2026中信杯黑豹旗 大溪高中 vs 谷保家商 (11/20/26)(普)</title>
   </programme>
   <programme start="20261215060000 +0800" stop="20261215090000 +0800" channel="mod.211">
-    <title lang="zh">2026中华职棒 台钢 vs 乐天 (9/9/26)(普)</title>
+    <title lang="zh">2026 日本职棒交流赛 中日 vs 软银 (6/2/26)(普)</title>
   </programme>
   <programme start="20261215090000 +0800" stop="20261215100000 +0800" channel="mod.211">
     <title lang="zh">体坛观测站 EP137(普)</title>
@@ -84850,7 +84847,7 @@
     <title lang="zh">西甲 莱万特 vs 阿拉维斯 (12/12/26)(普)</title>
   </programme>
   <programme start="20261215120000 +0800" stop="20261215150000 +0800" channel="mod.211">
-    <title lang="zh">2026日本职棒 欧力士 vs 西武(9/08/26)(普)</title>
+    <title lang="zh">2026中华职棒 台钢 vs 乐天 (9/9/26)(普)</title>
   </programme>
   <programme start="20261215150000 +0800" stop="20261215160000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP28(护)</title>
@@ -84862,7 +84859,7 @@
     <title lang="zh">西甲 马拉加 vs 巴塞隆纳 (12/13/26)(普)</title>
   </programme>
   <programme start="20261215200000 +0800" stop="20261215230000 +0800" channel="mod.211">
-    <title lang="zh">2026日本职棒 罗德 vs 火腿(10/1/26)(普)</title>
+    <title lang="zh">2026中华职棒 中信兄弟 vs 乐天 (4/10/26)(普)</title>
   </programme>
   <programme start="20261215230000 +0800" stop="20261216000000 +0800" channel="mod.211">
     <title lang="zh">2023 Triton Poker 蒙地卡罗邀请赛 EP6(护)</title>
@@ -84877,7 +84874,7 @@
     <title lang="zh">2026中信杯黑豹旗 秀峰高中 vs 高苑工商 (11/20/26)(普)</title>
   </programme>
   <programme start="20261216060000 +0800" stop="20261216090000 +0800" channel="mod.211">
-    <title lang="zh">2026中华职棒 中信兄弟 vs 乐天 (4/10/26)(普)</title>
+    <title lang="zh">2026日本职棒 巨人 vs 阪神 (3/29/26)(普)</title>
   </programme>
   <programme start="20261216090000 +0800" stop="20261216100000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第七季 EP39(护)</title>
@@ -84886,7 +84883,7 @@
     <title lang="zh">西甲 比利亚雷亚尔 vs 巴列卡诺 (12/12/26)(普)</title>
   </programme>
   <programme start="20261216120000 +0800" stop="20261216150000 +0800" channel="mod.211">
-    <title lang="zh">2026 日本职棒交流赛 火腿 vs 横滨 (6/9/26)(普)</title>
+    <title lang="zh">2026中华职棒 中信兄弟 vs 乐天 (4/10/26)(普)</title>
   </programme>
   <programme start="20261216150000 +0800" stop="20261216160000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP29(护)</title>
@@ -84898,7 +84895,7 @@
     <title lang="zh">西甲 马德里竞技 vs 瓦伦西亚 (12/13/26)(普)</title>
   </programme>
   <programme start="20261216200000 +0800" stop="20261216230000 +0800" channel="mod.211">
-    <title lang="zh">2026日本职棒高潮系列赛 西武 vs 火腿 G3 (10/12/26)(普)</title>
+    <title lang="zh">2026中华职棒 富邦 vs 乐天 (5/23/26)(普)</title>
   </programme>
   <programme start="20261216230000 +0800" stop="20261217000000 +0800" channel="mod.211">
     <title lang="zh">2023 Triton Poker 蒙地卡罗邀请赛 EP7(护)</title>
@@ -84913,7 +84910,7 @@
     <title lang="zh">2026中信杯黑豹旗 罗东高工 vs 台南海事 (11/21/26)(普)</title>
   </programme>
   <programme start="20261217060000 +0800" stop="20261217090000 +0800" channel="mod.211">
-    <title lang="zh">2026中华职棒 味全 vs 乐天 (4/26/26)(普)</title>
+    <title lang="zh">2026日本职棒 巨人 vs 阪神 (5/24/26)(普)</title>
   </programme>
   <programme start="20261217090000 +0800" stop="20261217100000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第七季 EP40(护)</title>
@@ -84922,7 +84919,7 @@
     <title lang="zh">西甲 皇家贝提斯 vs 桑坦德 (12/13/26)(普)</title>
   </programme>
   <programme start="20261217120000 +0800" stop="20261217150000 +0800" channel="mod.211">
-    <title lang="zh">2026日本职棒 火腿 vs 软银 (6/19/26)(普)</title>
+    <title lang="zh">2026中华职棒 味全 vs 乐天 (4/26/26)(普)</title>
   </programme>
   <programme start="20261217150000 +0800" stop="20261217160000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP30(护)</title>
@@ -84955,7 +84952,7 @@
     <title lang="zh">2026中信杯黑豹旗 西苑高中 vs 庄敬高职 (11/21/26)(普)</title>
   </programme>
   <programme start="20261218060000 +0800" stop="20261218090000 +0800" channel="mod.211">
-    <title lang="zh">2026中华职棒 统一 vs 乐天 (5/10/26)(普)</title>
+    <title lang="zh">2026日本职棒 巨人 vs 阪神(8/12/26)(普)</title>
   </programme>
   <programme start="20261218090000 +0800" stop="20261218100000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第七季 EP41(护)</title>
@@ -84964,7 +84961,7 @@
     <title lang="zh">西甲 拉科鲁尼亚 vs 毕尔包竞技 (12/13/26)(普)</title>
   </programme>
   <programme start="20261218120000 +0800" stop="20261218150000 +0800" channel="mod.211">
-    <title lang="zh">2026日本职棒 火腿 vs 西武(8/11/26)(普)</title>
+    <title lang="zh">2026中华职棒 统一 vs 乐天 (5/10/26)(普)</title>
   </programme>
   <programme start="20261218150000 +0800" stop="20261218155800 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP31(护)</title>
@@ -84975,14 +84972,14 @@
   <programme start="20261218190000 +0800" stop="20261218191500 +0800" channel="mod.211">
     <title lang="zh">一起DA球啦! 校园棒球故事 EP1 成大南工(普)</title>
   </programme>
-  <programme start="20261218191500 +0800" stop="20261218193000 +0800" channel="mod.211">
-    <title lang="zh">台湾囡仔拼日职 特别报导 孙易磊(普)</title>
-  </programme>
-  <programme start="20261218193000 +0800" stop="20261218200000 +0800" channel="mod.211">
+  <programme start="20261218191500 +0800" stop="20261218194500 +0800" channel="mod.211">
     <title lang="zh">一起DA球啦! 谷保家商(普)</title>
   </programme>
-  <programme start="20261218200000 +0800" stop="20261218203000 +0800" channel="mod.211">
+  <programme start="20261218194500 +0800" stop="20261218201500 +0800" channel="mod.211">
     <title lang="zh">打中看点 刘致荣专访(普)</title>
+  </programme>
+  <programme start="20261218201500 +0800" stop="20261218203000 +0800" channel="mod.211">
+    <title lang="zh">西甲足球小将 EP2(普)</title>
   </programme>
   <programme start="20261218203000 +0800" stop="20261218213000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP32(护)</title>
@@ -85006,7 +85003,7 @@
     <title lang="zh">2026中信杯黑豹旗 和平高中 vs 台北阳明 (11/22/26)(普)</title>
   </programme>
   <programme start="20261219060000 +0800" stop="20261219090000 +0800" channel="mod.211">
-    <title lang="zh">2026中华职棒 富邦 vs 乐天 (5/23/26)(普)</title>
+    <title lang="zh">2026日本职棒 巨人 vs 阪神(8/13/26)(普)</title>
   </programme>
   <programme start="20261219090000 +0800" stop="20261219100000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第七季 EP42(护)</title>
@@ -85015,19 +85012,19 @@
     <title lang="zh">西甲 皇家社会 vs 赫塔菲 (12/14/26)(普)</title>
   </programme>
   <programme start="20261219120000 +0800" stop="20261219150000 +0800" channel="mod.211">
-    <title lang="zh">2026日本职棒 欧力士 vs 火腿(9/26/26)(普)</title>
+    <title lang="zh">2026中华职棒 富邦 vs 乐天 (5/23/26)(普)</title>
   </programme>
   <programme start="20261219150000 +0800" stop="20261219160000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP32(护)</title>
   </programme>
-  <programme start="20261219160000 +0800" stop="20261219163000 +0800" channel="mod.211">
+  <programme start="20261219160000 +0800" stop="20261219161500 +0800" channel="mod.211">
+    <title lang="zh">西甲足球小将 EP2(普)</title>
+  </programme>
+  <programme start="20261219161500 +0800" stop="20261219164500 +0800" channel="mod.211">
     <title lang="zh">一起DA球啦! 谷保家商(普)</title>
   </programme>
-  <programme start="20261219163000 +0800" stop="20261219164500 +0800" channel="mod.211">
-    <title lang="zh">一起DA球啦! 校园棒球故事 EP1 成大南工(普)</title>
-  </programme>
   <programme start="20261219164500 +0800" stop="20261219170000 +0800" channel="mod.211">
-    <title lang="zh">台湾囡仔拼日职 特别报导 古林睿炀(普)</title>
+    <title lang="zh">一起DA球啦! 校园棒球故事 EP1 成大南工(普)</title>
   </programme>
   <programme start="20261219170000 +0800" stop="20261219175800 +0800" channel="mod.211">
     <title lang="zh">(首)台湾囡仔在日本 古林睿炀(普)</title>
@@ -85054,7 +85051,7 @@
     <title lang="zh">LIVE One Last Backhand Stan Wawrinka Farewell(普)</title>
   </programme>
   <programme start="20261220061500 +0800" stop="20261220063000 +0800" channel="mod.211">
-    <title lang="zh">台湾囡仔拼日职 特别报导 孙易磊(普)</title>
+    <title lang="zh">西甲足球小将 EP1(普)</title>
   </programme>
   <programme start="20261220063000 +0800" stop="20261220090000 +0800" channel="mod.211">
     <title lang="zh">2026中信杯黑豹旗 建功高中 vs 北科附工 (11/22/26)(普)</title>
@@ -85066,16 +85063,16 @@
     <title lang="zh">西甲 皇家西班牙人 vs 塞尔塔维戈 (12/15/26)(普)</title>
   </programme>
   <programme start="20261220115800 +0800" stop="20261220150000 +0800" channel="mod.211">
-    <title lang="zh">澳洲职棒 布里斯本侠盗 vs 伯斯热火 (12/20/26)(普)</title>
+    <title lang="zh">LIVE 澳洲职棒 布里斯本侠盗 vs 伯斯热火 (12/20/26)(普)</title>
   </programme>
   <programme start="20261220150000 +0800" stop="20261220160000 +0800" channel="mod.211">
     <title lang="zh">麻将大师 第八季 EP33(护)</title>
   </programme>
-  <programme start="20261220160000 +0800" stop="20261220180000 +0800" channel="mod.211">
-    <title lang="zh">西甲 皇家马德里 vs 奥萨苏纳 (12/14/26)(普)</title>
+  <programme start="20261220160000 +0800" stop="20261220170000 +0800" channel="mod.211">
+    <title lang="zh">台湾囡仔在日本 古林睿炀(普)</title>
   </programme>
-  <programme start="20261220180000 +0800" stop="20261220200000 +0800" channel="mod.211">
-    <title lang="zh">企业排球联赛 云林美津浓 vs 桃园龙迈建设 (12/13/26)(普)</title>
+  <programme start="20261220170000 +0800" stop="20261220200000 +0800" channel="mod.211">
+    <title lang="zh">One Last Backhand Stan Wawrinka Farewell(普)</title>
   </programme>
   <programme start="20261220200000 +0800" stop="20261220210000 +0800" channel="mod.211">
     <title lang="zh">(首)2026 FIBA 3vs3大师赛 里约热内卢站 四强赛(普)</title>
@@ -85383,11 +85380,11 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="mod.212">
     <title lang="zh">2026 高雄羽球大师赛 女双决赛王馨渝/陈韦妏 vs MEI/NAS(普)</title>
   </programme>
-  <programme start="20261214000000 +0800" stop="20261214023000 +0800" channel="mod.212">
-    <title lang="zh">2026美国网球公开赛第一轮MED vs GAS(普)</title>
+  <programme start="20261214000000 +0800" stop="20261214020000 +0800" channel="mod.212">
+    <title lang="zh">LIVE2026-27义大利甲级女子排球联赛第14轮库内奥 vs 科内利亚诺0000-0200(普)</title>
   </programme>
-  <programme start="20261214023000 +0800" stop="20261214030000 +0800" channel="mod.212">
-    <title lang="zh">网球杂志(普)</title>
+  <programme start="20261214020000 +0800" stop="20261214030000 +0800" channel="mod.212">
+    <title lang="zh">2026温网第14天精华(普)</title>
   </programme>
   <programme start="20261214030000 +0800" stop="20261214060000 +0800" channel="mod.212">
     <title lang="zh">2026企业女子垒球联赛第二周新世纪黄蜂vs 中华U18(普)</title>
@@ -85421,6 +85418,222 @@
   </programme>
   <programme start="20261214220000 +0800" stop="20261215000000 +0800" channel="mod.212">
     <title lang="zh">2026-27义大利甲级女子排球联赛第12轮库内奥 vs 布雷西亚(普)</title>
+  </programme>
+  <programme start="20261215000000 +0800" stop="20261215050000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮NAV vs DJO(普)</title>
+  </programme>
+  <programme start="20261215050000 +0800" stop="20261215053000 +0800" channel="mod.212">
+    <title lang="zh">2026 美网第1天精华(普)</title>
+  </programme>
+  <programme start="20261215053000 +0800" stop="20261215083000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第二周福添福嘉南鹰vs 台北台产熊赞(普)</title>
+  </programme>
+  <programme start="20261215083000 +0800" stop="20261215103000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第12轮库内奥 vs 布雷西亚(普)</title>
+  </programme>
+  <programme start="20261215103000 +0800" stop="20261215153000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮NAV vs DJO(普)</title>
+  </programme>
+  <programme start="20261215153000 +0800" stop="20261215160000 +0800" channel="mod.212">
+    <title lang="zh">2026 美网第1天精华(普)</title>
+  </programme>
+  <programme start="20261215160000 +0800" stop="20261215190000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第二周福添福嘉南鹰vs 台北台产熊赞(普)</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215220000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第二周新北凯撒 vs总管家石虎(普)</title>
+  </programme>
+  <programme start="20261215220000 +0800" stop="20261216000000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第12轮圣乔瓦尼马里尼亚诺 vs 塔尔马松斯(普)</title>
+  </programme>
+  <programme start="20261216000000 +0800" stop="20261216020000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮WIL vs KEN(普)</title>
+  </programme>
+  <programme start="20261216020000 +0800" stop="20261216050000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第二周新北凯撒 vs总管家石虎(普)</title>
+  </programme>
+  <programme start="20261216050000 +0800" stop="20261216070000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第12轮圣乔瓦尼马里尼亚诺 vs 塔尔马松斯(普)</title>
+  </programme>
+  <programme start="20261216070000 +0800" stop="20261216090000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮WIL vs KEN(普)</title>
+  </programme>
+  <programme start="20261216090000 +0800" stop="20261216120000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第二周新北凯撒 vs总管家石虎(普)</title>
+  </programme>
+  <programme start="20261216120000 +0800" stop="20261216140000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第12轮圣乔瓦尼马里尼亚诺 vs 塔尔马松斯(普)</title>
+  </programme>
+  <programme start="20261216140000 +0800" stop="20261216160000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮WIL vs KEN(普)</title>
+  </programme>
+  <programme start="20261216160000 +0800" stop="20261216190000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第二周新北凯撒 vs总管家石虎(普)</title>
+  </programme>
+  <programme start="20261216190000 +0800" stop="20261216220000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新北凯撒 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261216220000 +0800" stop="20261217000000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第12轮布斯托阿西齐奥 vs 马切拉塔(普)</title>
+  </programme>
+  <programme start="20261217000000 +0800" stop="20261217020000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮PAO vs ERJ(普)</title>
+  </programme>
+  <programme start="20261217020000 +0800" stop="20261217050000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新北凯撒 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261217050000 +0800" stop="20261217070000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第12轮布斯托阿西齐奥 vs 马切拉塔(普)</title>
+  </programme>
+  <programme start="20261217070000 +0800" stop="20261217090000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮PAO vs ERJ(普)</title>
+  </programme>
+  <programme start="20261217090000 +0800" stop="20261217120000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新北凯撒 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217140000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第12轮布斯托阿西齐奥 vs 马切拉塔(普)</title>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217160000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮PAO vs ERJ(普)</title>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217190000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新北凯撒 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217220000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周中华U18 vs台北台产熊赞(普)</title>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261218000000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺(普)</title>
+  </programme>
+  <programme start="20261218000000 +0800" stop="20261218030000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮TSI vs FIL(普)</title>
+  </programme>
+  <programme start="20261218030000 +0800" stop="20261218060000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周中华U18 vs台北台产熊赞(普)</title>
+  </programme>
+  <programme start="20261218060000 +0800" stop="20261218080000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺(普)</title>
+  </programme>
+  <programme start="20261218080000 +0800" stop="20261218110000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮TSI vs FIL(普)</title>
+  </programme>
+  <programme start="20261218110000 +0800" stop="20261218140000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周中华U18 vs台北台产熊赞(普)</title>
+  </programme>
+  <programme start="20261218140000 +0800" stop="20261218160000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺(普)</title>
+  </programme>
+  <programme start="20261218160000 +0800" stop="20261218190000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮TSI vs FIL(普)</title>
+  </programme>
+  <programme start="20261218190000 +0800" stop="20261218213000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周总管家石虎 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261218213000 +0800" stop="20261218233000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮瓦莱福利亚 vs 米兰(普)</title>
+  </programme>
+  <programme start="20261218233000 +0800" stop="20261219000000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮KRU vs ANI(普)</title>
+  </programme>
+  <programme start="20261219000000 +0800" stop="20261219010000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮KRU vs ANI(普)</title>
+  </programme>
+  <programme start="20261219010000 +0800" stop="20261219033000 +0800" channel="mod.212">
+    <title lang="zh">LIVE2026PNC锦标赛第一天0100-0330(普)</title>
+  </programme>
+  <programme start="20261219033000 +0800" stop="20261219060000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周总管家石虎 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261219060000 +0800" stop="20261219080000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮瓦莱福利亚 vs 米兰(普)</title>
+  </programme>
+  <programme start="20261219080000 +0800" stop="20261219083000 +0800" channel="mod.212">
+    <title lang="zh">2026 美网第1天精华(普)</title>
+  </programme>
+  <programme start="20261219083000 +0800" stop="20261219100000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮KRU vs ANI(普)</title>
+  </programme>
+  <programme start="20261219100000 +0800" stop="20261219123000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周总管家石虎 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261219123000 +0800" stop="20261219143000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮瓦莱福利亚 vs 米兰(普)</title>
+  </programme>
+  <programme start="20261219143000 +0800" stop="20261219150000 +0800" channel="mod.212">
+    <title lang="zh">2026 美网第1天精华(普)</title>
+  </programme>
+  <programme start="20261219150000 +0800" stop="20261219163000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮KRU vs ANI(普)</title>
+  </programme>
+  <programme start="20261219163000 +0800" stop="20261219190000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周总管家石虎 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261219190000 +0800" stop="20261219210000 +0800" channel="mod.212">
+    <title lang="zh">首播2026PNC锦标赛第一天(普)</title>
+  </programme>
+  <programme start="20261219210000 +0800" stop="20261219233000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新世纪黄蜂 vs总管家石虎(普)</title>
+  </programme>
+  <programme start="20261219233000 +0800" stop="20261220000000 +0800" channel="mod.212">
+    <title lang="zh">2026 美网第1天精华(普)</title>
+  </programme>
+  <programme start="20261220000000 +0800" stop="20261220020000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮布斯托阿西齐奥 vs 库内奥(普)</title>
+  </programme>
+  <programme start="20261220020000 +0800" stop="20261220070000 +0800" channel="mod.212">
+    <title lang="zh">LIVE2026PNC锦标赛第二天0200-0700(普)</title>
+  </programme>
+  <programme start="20261220070000 +0800" stop="20261220093000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮SAF vs ALC(普)</title>
+  </programme>
+  <programme start="20261220093000 +0800" stop="20261220120000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新世纪黄蜂 vs总管家石虎(普)</title>
+  </programme>
+  <programme start="20261220120000 +0800" stop="20261220140000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第13轮布斯托阿西齐奥 vs 库内奥(普)</title>
+  </programme>
+  <programme start="20261220140000 +0800" stop="20261220163000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮SAF vs ALC(普)</title>
+  </programme>
+  <programme start="20261220163000 +0800" stop="20261220190000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新世纪黄蜂 vs总管家石虎(普)</title>
+  </programme>
+  <programme start="20261220190000 +0800" stop="20261220233000 +0800" channel="mod.212">
+    <title lang="zh">首播2026PNC锦标赛第二天(普)</title>
+  </programme>
+  <programme start="20261220233000 +0800" stop="20261221000000 +0800" channel="mod.212">
+    <title lang="zh">2026 美网第2天精华(普)</title>
+  </programme>
+  <programme start="20261221000000 +0800" stop="20261221003000 +0800" channel="mod.212">
+    <title lang="zh">美巡焦点(普)</title>
+  </programme>
+  <programme start="20261221003000 +0800" stop="20261221053000 +0800" channel="mod.212">
+    <title lang="zh">LIVE2026PNC锦标赛第三天0030-0530(普)</title>
+  </programme>
+  <programme start="20261221053000 +0800" stop="20261221083000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周中华U18 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261221083000 +0800" stop="20261221103000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第14轮佛罗伦斯 vs 米兰(普)</title>
+  </programme>
+  <programme start="20261221103000 +0800" stop="20261221123000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮FRI vs BLA(普)</title>
+  </programme>
+  <programme start="20261221123000 +0800" stop="20261221153000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周中华U18 vs福添福嘉南鹰(普)</title>
+  </programme>
+  <programme start="20261221153000 +0800" stop="20261221173000 +0800" channel="mod.212">
+    <title lang="zh">2026-27义大利甲级女子排球联赛第14轮佛罗伦斯 vs 米兰(普)</title>
+  </programme>
+  <programme start="20261221173000 +0800" stop="20261221190000 +0800" channel="mod.212">
+    <title lang="zh">2026美国网球公开赛第一轮SON vs GAU(普)</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221233000 +0800" channel="mod.212">
+    <title lang="zh">首播2026PNC锦标赛第三天(普)</title>
+  </programme>
+  <programme start="20261221233000 +0800" stop="20261222000000 +0800" channel="mod.212">
+    <title lang="zh">2026企业女子垒球联赛第三周新北凯撒 vs台北台产熊赞(普)</title>
   </programme>
   <programme start="20261209000000 +0800" stop="20261209020000 +0800" channel="mod.213">
     <title lang="zh">2026-27 TPBL 台湾职业篮球大联盟 G24 台北台新战神 vs 新竹御嵿攻城狮(普)</title>
@@ -85717,7 +85930,7 @@
     <title lang="zh">西甲 奥萨苏纳 vs 埃尔切 (12/6/26)(普)</title>
   </programme>
   <programme start="20261210090000 +0800" stop="20261210120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 火腿 vs 西武(8/11/26)(普)</title>
+    <title lang="zh">2026日本职棒 巨人 vs 阪神 (3/29/26)(普)</title>
   </programme>
   <programme start="20261210120000 +0800" stop="20261210130000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第八季 EP13(护)</title>
@@ -85732,13 +85945,13 @@
     <title lang="zh">键盘球探 EP129 招牌武器的诞生 邓恺威访谈 下(普)</title>
   </programme>
   <programme start="20261210170000 +0800" stop="20261210200000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 软银 vs 乐天 (4/15/26)(普)</title>
+    <title lang="zh">2026中华职棒 中信兄弟 vs 乐天 (4/10/26)(普)</title>
   </programme>
   <programme start="20261210200000 +0800" stop="20261210220000 +0800" channel="mod.214">
     <title lang="zh">企业排球联赛 云林美津浓 vs 新竹可利工程师 (12/06/26)(普)</title>
   </programme>
   <programme start="20261210220000 +0800" stop="20261211000000 +0800" channel="mod.214">
-    <title lang="zh">西甲 巴列卡诺 vs 毕尔包竞技 (12/10/26)(普)</title>
+    <title lang="zh">西甲 巴塞隆纳 vs 塞尔塔维戈 (12/6/26)(普)</title>
   </programme>
   <programme start="20261211000000 +0800" stop="20261211010000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第七季 EP57(护)</title>
@@ -85759,7 +85972,7 @@
     <title lang="zh">西甲 赫塔菲 vs 瓦伦西亚 (12/7/26)(普)</title>
   </programme>
   <programme start="20261211090000 +0800" stop="20261211120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 欧力士 vs 火腿(9/26/26)(普)</title>
+    <title lang="zh">2026日本职棒 巨人 vs 阪神 (5/24/26)(普)</title>
   </programme>
   <programme start="20261211120000 +0800" stop="20261211130000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第八季 EP14(护)</title>
@@ -85777,7 +85990,7 @@
     <title lang="zh">键盘球探 EP131 顶尖中外野手的防守思维 郭天信访谈 下(普)</title>
   </programme>
   <programme start="20261211170000 +0800" stop="20261211200000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 乐天 vs 西武 (4/25/26)(普)</title>
+    <title lang="zh">2026中华职棒 味全 vs 乐天 (4/26/26)(普)</title>
   </programme>
   <programme start="20261211200000 +0800" stop="20261211220000 +0800" channel="mod.214">
     <title lang="zh">企业排球联赛 桃园龙迈建设 vs 三福产业 (12/06/26)(普)</title>
@@ -85921,7 +86134,7 @@
     <title lang="zh">一起DA球啦! 校园棒球故事 EP1 成大南工(普)</title>
   </programme>
   <programme start="20261214170000 +0800" stop="20261214200000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 西武 vs 软银 (5/4/26)(普)</title>
+    <title lang="zh">2026中华职棒 味全 vs 乐天 (4/26/26)(普)</title>
   </programme>
   <programme start="20261214200000 +0800" stop="20261214220000 +0800" channel="mod.214">
     <title lang="zh">企业排球联赛 义力营造 vs 高雄台电 (12/12/26)(普)</title>
@@ -85951,7 +86164,7 @@
     <title lang="zh">西甲 比利亚雷亚尔 vs 巴列卡诺 (12/12/26)(普)</title>
   </programme>
   <programme start="20261215090000 +0800" stop="20261215120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 火腿 vs 欧力士(7/2/26)(普)</title>
+    <title lang="zh">2026 日本职棒交流赛 中日 vs 软银 (6/2/26)(普)</title>
   </programme>
   <programme start="20261215120000 +0800" stop="20261215130000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第八季 EP17(护)</title>
@@ -85966,7 +86179,7 @@
     <title lang="zh">(首)键盘球探 EP132(普)</title>
   </programme>
   <programme start="20261215170000 +0800" stop="20261215200000 +0800" channel="mod.214">
-    <title lang="zh">2026 日本职棒交流赛 软银 vs 广岛 (5/31/26)(普)</title>
+    <title lang="zh">2026中华职棒 统一 vs 乐天 (5/10/26)(普)</title>
   </programme>
   <programme start="20261215200000 +0800" stop="20261215220000 +0800" channel="mod.214">
     <title lang="zh">企业排球联赛 新竹可利工程师 vs 屏东台电 (12/12/26)(普)</title>
@@ -85990,7 +86203,7 @@
     <title lang="zh">西甲 皇家贝提斯 vs 桑坦德 (12/13/26)(普)</title>
   </programme>
   <programme start="20261216090000 +0800" stop="20261216120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 软银 vs 欧力士(7/22/26)(普)</title>
+    <title lang="zh">澳洲职棒 伯斯热火 vs 雪梨蓝袜 (12/3/26)(普)</title>
   </programme>
   <programme start="20261216120000 +0800" stop="20261216130000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第八季 EP18(护)</title>
@@ -86005,7 +86218,7 @@
     <title lang="zh">键盘球探 EP130 顶尖中外野手的防守思维 郭天信访谈 上(普)</title>
   </programme>
   <programme start="20261216170000 +0800" stop="20261216200000 +0800" channel="mod.214">
-    <title lang="zh">2026 日本职棒交流赛 火腿 vs 横滨 (6/11/26)(普)</title>
+    <title lang="zh">2026中华职棒 富邦 vs 乐天 (5/23/26)(普)</title>
   </programme>
   <programme start="20261216200000 +0800" stop="20261216220000 +0800" channel="mod.214">
     <title lang="zh">企业排球联赛 台北凤凰 vs 云林美津浓 (12/12/26)(普)</title>
@@ -86029,7 +86242,7 @@
     <title lang="zh">西甲 拉科鲁尼亚 vs 毕尔包竞技 (12/13/26)(普)</title>
   </programme>
   <programme start="20261217090000 +0800" stop="20261217120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 软银 vs 火腿(8/5/26)(普)</title>
+    <title lang="zh">澳洲职棒 布里斯本侠盗 vs 阿德雷德巨人 (12/4/26)(普)</title>
   </programme>
   <programme start="20261217120000 +0800" stop="20261217130000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第八季 EP19(护)</title>
@@ -86044,7 +86257,7 @@
     <title lang="zh">键盘球探 EP131 顶尖中外野手的防守思维 郭天信访谈 下(普)</title>
   </programme>
   <programme start="20261217170000 +0800" stop="20261217200000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 火腿 vs 西武(7/11/26)(普)</title>
+    <title lang="zh">2026中华职棒 富邦 vs 乐天 (5/24/26)(普)</title>
   </programme>
   <programme start="20261217200000 +0800" stop="20261217220000 +0800" channel="mod.214">
     <title lang="zh">企业排球联赛 高雄台电 vs 义力营造 (12/13/26)(普)</title>
@@ -86068,7 +86281,7 @@
     <title lang="zh">西甲 皇家社会 vs 赫塔菲 (12/14/26)(普)</title>
   </programme>
   <programme start="20261218090000 +0800" stop="20261218120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 乐天 vs 西武(8/21/26)(普)</title>
+    <title lang="zh">澳洲职棒 布里斯本侠盗 vs 阿德雷德巨人 (12/5/26)(普)</title>
   </programme>
   <programme start="20261218120000 +0800" stop="20261218130000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第八季 EP20(护)</title>
@@ -86086,7 +86299,7 @@
     <title lang="zh">键盘球探 EP132(普)</title>
   </programme>
   <programme start="20261218170000 +0800" stop="20261218200000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 火腿 vs 西武(7/12/26)(普)</title>
+    <title lang="zh">2026中华职棒 味全 vs 乐天 (9/2/26)(普)</title>
   </programme>
   <programme start="20261218200000 +0800" stop="20261218220000 +0800" channel="mod.214">
     <title lang="zh">企业排球联赛 云林美津浓 vs 桃园龙迈建设 (12/13/26)(普)</title>
@@ -86110,7 +86323,7 @@
     <title lang="zh">西甲 皇家西班牙人 vs 塞尔塔维戈 (12/15/26)(普)</title>
   </programme>
   <programme start="20261219090000 +0800" stop="20261219120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 罗德 vs 软银(8/26/26)(普)</title>
+    <title lang="zh">澳洲职棒 雪梨蓝袜 vs 布里斯本侠盗 (12/10/26)(普)</title>
   </programme>
   <programme start="20261219120000 +0800" stop="20261219130000 +0800" channel="mod.214">
     <title lang="zh">麻将大师 第八季 EP21(护)</title>
@@ -86158,13 +86371,13 @@
     <title lang="zh">西甲 马德里竞技 vs 瓦伦西亚 (12/13/26)(普)</title>
   </programme>
   <programme start="20261220090000 +0800" stop="20261220120000 +0800" channel="mod.214">
-    <title lang="zh">2026日本职棒 罗德 vs 软银(8/27/26)(普)</title>
+    <title lang="zh">澳洲职棒 伯斯热火 vs 阿德雷德巨人 (12/11/26)(普)</title>
   </programme>
   <programme start="20261220120000 +0800" stop="20261220140000 +0800" channel="mod.214">
-    <title lang="zh">LIVE 企业排球联赛 台北鲸华 vs 新北中纤 (12/20/26)(普)</title>
+    <title lang="zh">LIVE 企业排球联赛 台北凤凰 vs 屏东台电 (12/20/26)(普)</title>
   </programme>
   <programme start="20261220140000 +0800" stop="20261220160000 +0800" channel="mod.214">
-    <title lang="zh">LIVE 企业排球联赛 台北凤凰 vs 屏东台电 (12/20/26)(普)</title>
+    <title lang="zh">LIVE 企业排球联赛 台北鲸华 vs 新北中纤 (12/20/26)(普)</title>
   </programme>
   <programme start="20261220160000 +0800" stop="20261220180000 +0800" channel="mod.214">
     <title lang="zh">LIVE 企业排球联赛 桃园龙迈建设 vs 三福产业 (12/20/26)(普)</title>
@@ -150024,8 +150237,11 @@
   <programme start="20261214200000 +0800" stop="20261214210000 +0800" channel="mod.351">
     <title lang="zh">包青天(113)(普)</title>
   </programme>
-  <programme start="20261214210000 +0800" stop="20261214230000 +0800" channel="mod.351">
+  <programme start="20261214210000 +0800" stop="20261214223000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(34)(护)</title>
+  </programme>
+  <programme start="20261214223000 +0800" stop="20261214230000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(1)(普)</title>
   </programme>
   <programme start="20261214230000 +0800" stop="20261215000000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(21)(护)</title>
@@ -150073,7 +150289,7 @@
     <title lang="zh">新玫瑰瞳铃眼(32)(护)</title>
   </programme>
   <programme start="20261215120000 +0800" stop="20261215140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(35)(普)</title>
+    <title lang="zh">综艺大赢家(1)(普)</title>
   </programme>
   <programme start="20261215140000 +0800" stop="20261215150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(24)(护)</title>
@@ -150102,8 +150318,11 @@
   <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="mod.351">
     <title lang="zh">包青天(115)(普)</title>
   </programme>
-  <programme start="20261215210000 +0800" stop="20261215230000 +0800" channel="mod.351">
+  <programme start="20261215210000 +0800" stop="20261215223000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(35)(护)</title>
+  </programme>
+  <programme start="20261215223000 +0800" stop="20261215230000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(2)(普)</title>
   </programme>
   <programme start="20261215230000 +0800" stop="20261216000000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(23)(护)</title>
@@ -150151,7 +150370,7 @@
     <title lang="zh">新玫瑰瞳铃眼(33)(护)</title>
   </programme>
   <programme start="20261216120000 +0800" stop="20261216140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(36)(普)</title>
+    <title lang="zh">综艺大赢家(2)(普)</title>
   </programme>
   <programme start="20261216140000 +0800" stop="20261216150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(26)(护)</title>
@@ -150180,8 +150399,11 @@
   <programme start="20261216200000 +0800" stop="20261216210000 +0800" channel="mod.351">
     <title lang="zh">包青天(117)(普)</title>
   </programme>
-  <programme start="20261216210000 +0800" stop="20261216230000 +0800" channel="mod.351">
+  <programme start="20261216210000 +0800" stop="20261216223000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(36)(护)</title>
+  </programme>
+  <programme start="20261216223000 +0800" stop="20261216230000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(3)(普)</title>
   </programme>
   <programme start="20261216230000 +0800" stop="20261217000000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(25)(护)</title>
@@ -150225,11 +150447,14 @@
   <programme start="20261217090000 +0800" stop="20261217100000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(27)(护)</title>
   </programme>
-  <programme start="20261217100000 +0800" stop="20261217120000 +0800" channel="mod.351">
+  <programme start="20261217100000 +0800" stop="20261217113000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(34)(护)</title>
   </programme>
+  <programme start="20261217113000 +0800" stop="20261217120000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(4)(普)</title>
+  </programme>
   <programme start="20261217120000 +0800" stop="20261217140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(37)(普)</title>
+    <title lang="zh">综艺大赢家(3)(普)</title>
   </programme>
   <programme start="20261217140000 +0800" stop="20261217150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(28)(护)</title>
@@ -150258,8 +150483,11 @@
   <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="mod.351">
     <title lang="zh">包青天(119)(普)</title>
   </programme>
-  <programme start="20261217210000 +0800" stop="20261217230000 +0800" channel="mod.351">
+  <programme start="20261217210000 +0800" stop="20261217223000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(37)(护)</title>
+  </programme>
+  <programme start="20261217223000 +0800" stop="20261217230000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(4)(普)</title>
   </programme>
   <programme start="20261217230000 +0800" stop="20261218000000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(27)(护)</title>
@@ -150303,11 +150531,14 @@
   <programme start="20261218090000 +0800" stop="20261218100000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(29)(护)</title>
   </programme>
-  <programme start="20261218100000 +0800" stop="20261218120000 +0800" channel="mod.351">
+  <programme start="20261218100000 +0800" stop="20261218113000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(35)(护)</title>
   </programme>
+  <programme start="20261218113000 +0800" stop="20261218120000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(5)(普)</title>
+  </programme>
   <programme start="20261218120000 +0800" stop="20261218140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(38)(普)</title>
+    <title lang="zh">综艺大赢家(4)(普)</title>
   </programme>
   <programme start="20261218140000 +0800" stop="20261218150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(30)(护)</title>
@@ -150336,8 +150567,11 @@
   <programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="mod.351">
     <title lang="zh">包青天(121)(普)</title>
   </programme>
-  <programme start="20261218210000 +0800" stop="20261218230000 +0800" channel="mod.351">
+  <programme start="20261218210000 +0800" stop="20261218223000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(38)(护)</title>
+  </programme>
+  <programme start="20261218223000 +0800" stop="20261218230000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(5)(普)</title>
   </programme>
   <programme start="20261218230000 +0800" stop="20261219000000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(29)(护)</title>
@@ -150355,7 +150589,7 @@
     <title lang="zh">鸟来伯与十三姨(304)(普)</title>
   </programme>
   <programme start="20261219020000 +0800" stop="20261219040000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(15)(普)</title>
+    <title lang="zh">综艺大赢家(34)(普)</title>
   </programme>
   <programme start="20261219040000 +0800" stop="20261219050000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(42)(护)</title>
@@ -150382,7 +150616,7 @@
     <title lang="zh">新玫瑰瞳铃眼(22)(护)</title>
   </programme>
   <programme start="20261219120000 +0800" stop="20261219140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(15)(普)</title>
+    <title lang="zh">综艺大赢家(35)(普)</title>
   </programme>
   <programme start="20261219140000 +0800" stop="20261219150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(15)(护)</title>
@@ -150430,7 +150664,7 @@
     <title lang="zh">鸟来伯与十三姨(308)(普)</title>
   </programme>
   <programme start="20261220020000 +0800" stop="20261220040000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(16)(普)</title>
+    <title lang="zh">综艺大赢家(35)(普)</title>
   </programme>
   <programme start="20261220040000 +0800" stop="20261220050000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(43)(护)</title>
@@ -150457,7 +150691,7 @@
     <title lang="zh">新玫瑰瞳铃眼(23)(护)</title>
   </programme>
   <programme start="20261220120000 +0800" stop="20261220140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(16)(普)</title>
+    <title lang="zh">综艺大赢家(36)(普)</title>
   </programme>
   <programme start="20261220140000 +0800" stop="20261220150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(16)(护)</title>
@@ -150531,11 +150765,14 @@
   <programme start="20261221090000 +0800" stop="20261221100000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(31)(护)</title>
   </programme>
-  <programme start="20261221100000 +0800" stop="20261221120000 +0800" channel="mod.351">
+  <programme start="20261221100000 +0800" stop="20261221113000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(36)(护)</title>
   </programme>
+  <programme start="20261221113000 +0800" stop="20261221120000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(6)(普)</title>
+  </programme>
   <programme start="20261221120000 +0800" stop="20261221140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(39)(普)</title>
+    <title lang="zh">综艺大赢家(5)(普)</title>
   </programme>
   <programme start="20261221140000 +0800" stop="20261221150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(32)(护)</title>
@@ -150564,8 +150801,11 @@
   <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="mod.351">
     <title lang="zh">包青天(123)(普)</title>
   </programme>
-  <programme start="20261221210000 +0800" stop="20261221230000 +0800" channel="mod.351">
+  <programme start="20261221210000 +0800" stop="20261221223000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(39)(护)</title>
+  </programme>
+  <programme start="20261221223000 +0800" stop="20261221230000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(6)(普)</title>
   </programme>
   <programme start="20261221230000 +0800" stop="20261222000000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(31)(护)</title>
@@ -150609,11 +150849,14 @@
   <programme start="20261222090000 +0800" stop="20261222100000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(33)(护)</title>
   </programme>
-  <programme start="20261222100000 +0800" stop="20261222120000 +0800" channel="mod.351">
+  <programme start="20261222100000 +0800" stop="20261222113000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(37)(护)</title>
   </programme>
+  <programme start="20261222113000 +0800" stop="20261222120000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(7)(普)</title>
+  </programme>
   <programme start="20261222120000 +0800" stop="20261222140000 +0800" channel="mod.351">
-    <title lang="zh">综艺大赢家(40)(普)</title>
+    <title lang="zh">综艺大赢家(6)(普)</title>
   </programme>
   <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(34)(护)</title>
@@ -150642,8 +150885,11 @@
   <programme start="20261222200000 +0800" stop="20261222210000 +0800" channel="mod.351">
     <title lang="zh">包青天(125)(普)</title>
   </programme>
-  <programme start="20261222210000 +0800" stop="20261222230000 +0800" channel="mod.351">
+  <programme start="20261222210000 +0800" stop="20261222223000 +0800" channel="mod.351">
     <title lang="zh">新玫瑰瞳铃眼(40)(护)</title>
+  </programme>
+  <programme start="20261222223000 +0800" stop="20261222230000 +0800" channel="mod.351">
+    <title lang="zh">鸟来伯与十三姨(7)(普)</title>
   </programme>
   <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="mod.351">
     <title lang="zh">台湾启示录(33)(护)</title>
@@ -213951,6 +214197,330 @@
   <programme start="20261213231500 +0800" stop="20261214000000 +0800" channel="mod.613">
     <title lang="zh">冥婚(辅12)</title>
   </programme>
+  <programme start="20261214010000 +0800" stop="20261214030000 +0800" channel="mod.613">
+    <title lang="zh">黑帮启示录(辅15)</title>
+  </programme>
+  <programme start="20261214030000 +0800" stop="20261214051000 +0800" channel="mod.613">
+    <title lang="zh">跆拳对决(辅12)</title>
+  </programme>
+  <programme start="20261214051000 +0800" stop="20261214071500 +0800" channel="mod.613">
+    <title lang="zh">战火狂爱(护)</title>
+  </programme>
+  <programme start="20261214071500 +0800" stop="20261214093000 +0800" channel="mod.613">
+    <title lang="zh">爱情不及格(护)</title>
+  </programme>
+  <programme start="20261214093000 +0800" stop="20261214105500 +0800" channel="mod.613">
+    <title lang="zh">黑鸦事务所：最强之战(护)</title>
+  </programme>
+  <programme start="20261214105500 +0800" stop="20261214130000 +0800" channel="mod.613">
+    <title lang="zh">青春全垒打(护)</title>
+  </programme>
+  <programme start="20261214130000 +0800" stop="20261214152000 +0800" channel="mod.613">
+    <title lang="zh">马粥街残酷史(护)</title>
+  </programme>
+  <programme start="20261214152000 +0800" stop="20261214165500 +0800" channel="mod.613">
+    <title lang="zh">女孩们的夏日浮光(普)</title>
+  </programme>
+  <programme start="20261214165500 +0800" stop="20261214191000 +0800" channel="mod.613">
+    <title lang="zh">总统的理发师(普)</title>
+  </programme>
+  <programme start="20261214191000 +0800" stop="20261214210000 +0800" channel="mod.613">
+    <title lang="zh">假冒女团(护)</title>
+  </programme>
+  <programme start="20261214210000 +0800" stop="20261214231500 +0800" channel="mod.613">
+    <title lang="zh">高校功夫女神(辅12)</title>
+  </programme>
+  <programme start="20261214231500 +0800" stop="20261215000000 +0800" channel="mod.613">
+    <title lang="zh">看不见的目击者(辅15)</title>
+  </programme>
+  <programme start="20261215014500 +0800" stop="20261215034000 +0800" channel="mod.613">
+    <title lang="zh">杀出个黄昏(辅12)</title>
+  </programme>
+  <programme start="20261215034000 +0800" stop="20261215051000 +0800" channel="mod.613">
+    <title lang="zh">死亡简讯(辅15)</title>
+  </programme>
+  <programme start="20261215051000 +0800" stop="20261215072500 +0800" channel="mod.613">
+    <title lang="zh">这次我们分手吧(护)</title>
+  </programme>
+  <programme start="20261215072500 +0800" stop="20261215091500 +0800" channel="mod.613">
+    <title lang="zh">双面老爸(护)</title>
+  </programme>
+  <programme start="20261215091500 +0800" stop="20261215111500 +0800" channel="mod.613">
+    <title lang="zh">六十九岁(护)</title>
+  </programme>
+  <programme start="20261215111500 +0800" stop="20261215132000 +0800" channel="mod.613">
+    <title lang="zh">拳力出击(护)</title>
+  </programme>
+  <programme start="20261215132000 +0800" stop="20261215144500 +0800" channel="mod.613">
+    <title lang="zh">移工之城(护)</title>
+  </programme>
+  <programme start="20261215144500 +0800" stop="20261215165000 +0800" channel="mod.613">
+    <title lang="zh">爱情汉堡包(普)</title>
+  </programme>
+  <programme start="20261215165000 +0800" stop="20261215183000 +0800" channel="mod.613">
+    <title lang="zh">跳出舞朵拉的女孩(普)</title>
+  </programme>
+  <programme start="20261215183000 +0800" stop="20261215210000 +0800" channel="mod.613">
+    <title lang="zh">东京贵族女子(普)</title>
+  </programme>
+  <programme start="20261215210000 +0800" stop="20261215230000 +0800" channel="mod.613">
+    <title lang="zh">国度影展 7(普)</title>
+  </programme>
+  <programme start="20261215230000 +0800" stop="20261216000000 +0800" channel="mod.613">
+    <title lang="zh">国际市场：半世纪的诺言(护)</title>
+  </programme>
+  <programme start="20261216013000 +0800" stop="20261216041000 +0800" channel="mod.613">
+    <title lang="zh">神机箭(辅12)</title>
+  </programme>
+  <programme start="20261216041000 +0800" stop="20261216054500 +0800" channel="mod.613">
+    <title lang="zh">绝望的死期(辅15)</title>
+  </programme>
+  <programme start="20261216054500 +0800" stop="20261216080000 +0800" channel="mod.613">
+    <title lang="zh">我死去的那天(护)</title>
+  </programme>
+  <programme start="20261216080000 +0800" stop="20261216094000 +0800" channel="mod.613">
+    <title lang="zh">淘金网美(护)</title>
+  </programme>
+  <programme start="20261216094000 +0800" stop="20261216114500 +0800" channel="mod.613">
+    <title lang="zh">赛柏格之恋(护)</title>
+  </programme>
+  <programme start="20261216114500 +0800" stop="20261216140500 +0800" channel="mod.613">
+    <title lang="zh">恋爱预报(护)</title>
+  </programme>
+  <programme start="20261216140500 +0800" stop="20261216160000 +0800" channel="mod.613">
+    <title lang="zh">蓝色海女传说(护)</title>
+  </programme>
+  <programme start="20261216160000 +0800" stop="20261216180000 +0800" channel="mod.613">
+    <title lang="zh">爱在记忆倒数时(普)</title>
+  </programme>
+  <programme start="20261216180000 +0800" stop="20261216200000 +0800" channel="mod.613">
+    <title lang="zh">抢救动物大作战(普)</title>
+  </programme>
+  <programme start="20261216200000 +0800" stop="20261216210000 +0800" channel="mod.613">
+    <title lang="zh">顺其自然的日子(护)</title>
+  </programme>
+  <programme start="20261216210000 +0800" stop="20261216231500 +0800" channel="mod.613">
+    <title lang="zh">风中浮沉的花蕊(普)</title>
+  </programme>
+  <programme start="20261216231500 +0800" stop="20261217000000 +0800" channel="mod.613">
+    <title lang="zh">危城(辅12)</title>
+  </programme>
+  <programme start="20261217013500 +0800" stop="20261217032500 +0800" channel="mod.613">
+    <title lang="zh">辣妹刺客(辅15)</title>
+  </programme>
+  <programme start="20261217032500 +0800" stop="20261217051500 +0800" channel="mod.613">
+    <title lang="zh">香港兰桂坊(辅12)</title>
+  </programme>
+  <programme start="20261217051500 +0800" stop="20261217073000 +0800" channel="mod.613">
+    <title lang="zh">舞动我心(护)</title>
+  </programme>
+  <programme start="20261217073000 +0800" stop="20261217093500 +0800" channel="mod.613">
+    <title lang="zh">分家风暴(护)</title>
+  </programme>
+  <programme start="20261217093500 +0800" stop="20261217112500 +0800" channel="mod.613">
+    <title lang="zh">喜欢妳是妳(护)</title>
+  </programme>
+  <programme start="20261217112500 +0800" stop="20261217133000 +0800" channel="mod.613">
+    <title lang="zh">国度影展 8(普)</title>
+  </programme>
+  <programme start="20261217133000 +0800" stop="20261217151500 +0800" channel="mod.613">
+    <title lang="zh">我们的6E班(护)</title>
+  </programme>
+  <programme start="20261217151500 +0800" stop="20261217175500 +0800" channel="mod.613">
+    <title lang="zh">恋爱脑内咨商室(普)</title>
+  </programme>
+  <programme start="20261217175500 +0800" stop="20261217192500 +0800" channel="mod.613">
+    <title lang="zh">讨厌我长大(普)</title>
+  </programme>
+  <programme start="20261217192500 +0800" stop="20261217210000 +0800" channel="mod.613">
+    <title lang="zh">圆圆的月亮(护)</title>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217231500 +0800" channel="mod.613">
+    <title lang="zh">野夏天(普)</title>
+  </programme>
+  <programme start="20261217231500 +0800" stop="20261218000000 +0800" channel="mod.613">
+    <title lang="zh">鬼瑜伽(辅15)</title>
+  </programme>
+  <programme start="20261218011000 +0800" stop="20261218030000 +0800" channel="mod.613">
+    <title lang="zh">私刑制裁(辅12)</title>
+  </programme>
+  <programme start="20261218030000 +0800" stop="20261218045500 +0800" channel="mod.613">
+    <title lang="zh">与妳约定(辅12)</title>
+  </programme>
+  <programme start="20261218045500 +0800" stop="20261218064500 +0800" channel="mod.613">
+    <title lang="zh">急急复鸡鸡(护)</title>
+  </programme>
+  <programme start="20261218064500 +0800" stop="20261218082000 +0800" channel="mod.613">
+    <title lang="zh">谁是外星人(护)</title>
+  </programme>
+  <programme start="20261218082000 +0800" stop="20261218103500 +0800" channel="mod.613">
+    <title lang="zh">反正我就废(护)</title>
+  </programme>
+  <programme start="20261218103500 +0800" stop="20261218124500 +0800" channel="mod.613">
+    <title lang="zh">我的黑色迷你裙(护)</title>
+  </programme>
+  <programme start="20261218124500 +0800" stop="20261218145500 +0800" channel="mod.613">
+    <title lang="zh">女影人生(护)</title>
+  </programme>
+  <programme start="20261218145500 +0800" stop="20261218174500 +0800" channel="mod.613">
+    <title lang="zh">棒球之爱(普)</title>
+  </programme>
+  <programme start="20261218174500 +0800" stop="20261218194500 +0800" channel="mod.613">
+    <title lang="zh">大雄的音乐教室(普)</title>
+  </programme>
+  <programme start="20261218194500 +0800" stop="20261218210000 +0800" channel="mod.613">
+    <title lang="zh">引言(普)</title>
+  </programme>
+  <programme start="20261218210000 +0800" stop="20261218232000 +0800" channel="mod.613">
+    <title lang="zh">拆弹专家2(辅12)</title>
+  </programme>
+  <programme start="20261218232000 +0800" stop="20261219000000 +0800" channel="mod.613">
+    <title lang="zh">三角窗外是黑夜(辅15)</title>
+  </programme>
+  <programme start="20261219012000 +0800" stop="20261219032000 +0800" channel="mod.613">
+    <title lang="zh">噬人村(辅15)</title>
+  </programme>
+  <programme start="20261219032000 +0800" stop="20261219052000 +0800" channel="mod.613">
+    <title lang="zh">失速青春(辅12)</title>
+  </programme>
+  <programme start="20261219052000 +0800" stop="20261219072500 +0800" channel="mod.613">
+    <title lang="zh">夏炉冬扇(护)</title>
+  </programme>
+  <programme start="20261219072500 +0800" stop="20261219092500 +0800" channel="mod.613">
+    <title lang="zh">神偶的孩子(护)</title>
+  </programme>
+  <programme start="20261219092500 +0800" stop="20261219113000 +0800" channel="mod.613">
+    <title lang="zh">格斗骄阳(护)</title>
+  </programme>
+  <programme start="20261219113000 +0800" stop="20261219140000 +0800" channel="mod.613">
+    <title lang="zh">天使情缘(护)</title>
+  </programme>
+  <programme start="20261219140000 +0800" stop="20261219154500 +0800" channel="mod.613">
+    <title lang="zh">女人街，再见了(护)</title>
+  </programme>
+  <programme start="20261219154500 +0800" stop="20261219174000 +0800" channel="mod.613">
+    <title lang="zh">爱你在疫起(普)</title>
+  </programme>
+  <programme start="20261219174000 +0800" stop="20261219200000 +0800" channel="mod.613">
+    <title lang="zh">我吃了那男孩一整年的早餐(普)</title>
+  </programme>
+  <programme start="20261219200000 +0800" stop="20261219210000 +0800" channel="mod.613">
+    <title lang="zh">退辅会系列作品 1(普)</title>
+  </programme>
+  <programme start="20261219210000 +0800" stop="20261219231000 +0800" channel="mod.613">
+    <title lang="zh">爱的礼赞(护)</title>
+  </programme>
+  <programme start="20261219231000 +0800" stop="20261220000000 +0800" channel="mod.613">
+    <title lang="zh">恶之画(辅12)</title>
+  </programme>
+  <programme start="20261220004500 +0800" stop="20261220024500 +0800" channel="mod.613">
+    <title lang="zh">天晴有时(辅12)</title>
+  </programme>
+  <programme start="20261220024500 +0800" stop="20261220043000 +0800" channel="mod.613">
+    <title lang="zh">逃出索命岛(辅15)</title>
+  </programme>
+  <programme start="20261220043000 +0800" stop="20261220071500 +0800" channel="mod.613">
+    <title lang="zh">我不要演癞蛤蟆(护)</title>
+  </programme>
+  <programme start="20261220071500 +0800" stop="20261220093000 +0800" channel="mod.613">
+    <title lang="zh">第一街的奇迹(护)</title>
+  </programme>
+  <programme start="20261220093000 +0800" stop="20261220105500 +0800" channel="mod.613">
+    <title lang="zh">黑鸦事务所：最初的信念(护)</title>
+  </programme>
+  <programme start="20261220105500 +0800" stop="20261220124500 +0800" channel="mod.613">
+    <title lang="zh">蚵丰村(护)</title>
+  </programme>
+  <programme start="20261220124500 +0800" stop="20261220144000 +0800" channel="mod.613">
+    <title lang="zh">男孩与骏马(护)</title>
+  </programme>
+  <programme start="20261220144000 +0800" stop="20261220172500 +0800" channel="mod.613">
+    <title lang="zh">想再听见你(普)</title>
+  </programme>
+  <programme start="20261220172500 +0800" stop="20261220191500 +0800" channel="mod.613">
+    <title lang="zh">抢救葡萄大作战(普)</title>
+  </programme>
+  <programme start="20261220191500 +0800" stop="20261220210000 +0800" channel="mod.613">
+    <title lang="zh">我们的6E班(护)</title>
+  </programme>
+  <programme start="20261220210000 +0800" stop="20261220232000 +0800" channel="mod.613">
+    <title lang="zh">金钱男孩MONEYBOYS(辅12)</title>
+  </programme>
+  <programme start="20261220232000 +0800" stop="20261221000000 +0800" channel="mod.613">
+    <title lang="zh">人生二好三坏(护)</title>
+  </programme>
+  <programme start="20261221013000 +0800" stop="20261221030500 +0800" channel="mod.613">
+    <title lang="zh">亡命保镳(辅15)</title>
+  </programme>
+  <programme start="20261221030500 +0800" stop="20261221044000 +0800" channel="mod.613">
+    <title lang="zh">悬命看护(辅12)</title>
+  </programme>
+  <programme start="20261221044000 +0800" stop="20261221064000 +0800" channel="mod.613">
+    <title lang="zh">美味午餐大作战(普)</title>
+  </programme>
+  <programme start="20261221064000 +0800" stop="20261221090000 +0800" channel="mod.613">
+    <title lang="zh">噗通噗通跳动的心(普)</title>
+  </programme>
+  <programme start="20261221090000 +0800" stop="20261221110500 +0800" channel="mod.613">
+    <title lang="zh">青春全垒打(护)</title>
+  </programme>
+  <programme start="20261221110500 +0800" stop="20261221132000 +0800" channel="mod.613">
+    <title lang="zh">我们三姊妹(护)</title>
+  </programme>
+  <programme start="20261221132000 +0800" stop="20261221153500 +0800" channel="mod.613">
+    <title lang="zh">每天上班总是累得要死(普)</title>
+  </programme>
+  <programme start="20261221153500 +0800" stop="20261221171500 +0800" channel="mod.613">
+    <title lang="zh">跳出舞朵拉的女孩(普)</title>
+  </programme>
+  <programme start="20261221171500 +0800" stop="20261221192000 +0800" channel="mod.613">
+    <title lang="zh">女力拳开(普)</title>
+  </programme>
+  <programme start="20261221192000 +0800" stop="20261221210000 +0800" channel="mod.613">
+    <title lang="zh">在你面前(普)</title>
+  </programme>
+  <programme start="20261221210000 +0800" stop="20261221230500 +0800" channel="mod.613">
+    <title lang="zh">生而为人(护)</title>
+  </programme>
+  <programme start="20261221230500 +0800" stop="20261222000000 +0800" channel="mod.613">
+    <title lang="zh">逃出立法院(辅15)</title>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222035000 +0800" channel="mod.613">
+    <title lang="zh">茜色如烧(辅15)</title>
+  </programme>
+  <programme start="20261222035000 +0800" stop="20261222055500 +0800" channel="mod.613">
+    <title lang="zh">遗爱(辅15)</title>
+  </programme>
+  <programme start="20261222055500 +0800" stop="20261222073000 +0800" channel="mod.613">
+    <title lang="zh">谁是外星人(护)</title>
+  </programme>
+  <programme start="20261222073000 +0800" stop="20261222093500 +0800" channel="mod.613">
+    <title lang="zh">国度影展 9(普)</title>
+  </programme>
+  <programme start="20261222093500 +0800" stop="20261222115000 +0800" channel="mod.613">
+    <title lang="zh">反正我就废(护)</title>
+  </programme>
+  <programme start="20261222115000 +0800" stop="20261222141000 +0800" channel="mod.613">
+    <title lang="zh">说唱艺人：希望之声(护)</title>
+  </programme>
+  <programme start="20261222141000 +0800" stop="20261222154500 +0800" channel="mod.613">
+    <title lang="zh">女孩们的夏日浮光(普)</title>
+  </programme>
+  <programme start="20261222154500 +0800" stop="20261222175500 +0800" channel="mod.613">
+    <title lang="zh">我是遗照摄影师(普)</title>
+  </programme>
+  <programme start="20261222175500 +0800" stop="20261222185500 +0800" channel="mod.613">
+    <title lang="zh">退辅会系列作品 2(普)</title>
+  </programme>
+  <programme start="20261222185500 +0800" stop="20261222210000 +0800" channel="mod.613">
+    <title lang="zh">决战星期天(普)</title>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222232000 +0800" channel="mod.613">
+    <title lang="zh">俗女追爱养成记(普)</title>
+  </programme>
+  <programme start="20261222232000 +0800" stop="20261223000000 +0800" channel="mod.613">
+    <title lang="zh">血缘共犯(辅12)</title>
+  </programme>
   <programme start="20261209013500 +0800" stop="20261209033500 +0800" channel="mod.614">
     <title lang="zh">2050人造性爱(辅15)</title>
   </programme>
@@ -221066,6 +221636,438 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="mod.626">
     <title lang="zh">【本月热播】赏金猎人(双语)(护)</title>
+  </programme>
+  <programme start="20261214011500 +0800" stop="20261214034000 +0800" channel="mod.626">
+    <title lang="zh">反恐任务(辅15)</title>
+  </programme>
+  <programme start="20261214034000 +0800" stop="20261214041000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(17)(护)</title>
+  </programme>
+  <programme start="20261214041000 +0800" stop="20261214044000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(18)(护)</title>
+  </programme>
+  <programme start="20261214044000 +0800" stop="20261214051000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(19)(护)</title>
+  </programme>
+  <programme start="20261214051000 +0800" stop="20261214054000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(20)(护)</title>
+  </programme>
+  <programme start="20261214054000 +0800" stop="20261214073000 +0800" channel="mod.626">
+    <title lang="zh">捉刀人(护)</title>
+  </programme>
+  <programme start="20261214073000 +0800" stop="20261214080000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(528)(普)</title>
+  </programme>
+  <programme start="20261214080000 +0800" stop="20261214083000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(529)(普)</title>
+  </programme>
+  <programme start="20261214083000 +0800" stop="20261214104000 +0800" channel="mod.626">
+    <title lang="zh">使徒行者(双语)(护)</title>
+  </programme>
+  <programme start="20261214104000 +0800" stop="20261214130000 +0800" channel="mod.626">
+    <title lang="zh">朋友2：继承者时代(双语)(护)</title>
+  </programme>
+  <programme start="20261214130000 +0800" stop="20261214133000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(528)(普)</title>
+  </programme>
+  <programme start="20261214133000 +0800" stop="20261214140000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(529)(普)</title>
+  </programme>
+  <programme start="20261214140000 +0800" stop="20261214150000 +0800" channel="mod.626">
+    <title lang="zh">天天健康GO(普)</title>
+  </programme>
+  <programme start="20261214150000 +0800" stop="20261214172500 +0800" channel="mod.626">
+    <title lang="zh">单身男女(双语)(普)</title>
+  </programme>
+  <programme start="20261214172500 +0800" stop="20261214193000 +0800" channel="mod.626">
+    <title lang="zh">西游记之仙履奇缘(双语)(普)</title>
+  </programme>
+  <programme start="20261214193000 +0800" stop="20261214200000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(528)(普)</title>
+  </programme>
+  <programme start="20261214200000 +0800" stop="20261214203000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(529)(普)</title>
+  </programme>
+  <programme start="20261214203000 +0800" stop="20261214210000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261214210000 +0800" stop="20261214225500 +0800" channel="mod.626">
+    <title lang="zh">大事件(双语)(辅15)</title>
+  </programme>
+  <programme start="20261214225500 +0800" stop="20261215000000 +0800" channel="mod.626">
+    <title lang="zh">飞砂风中转(双语)(辅15)</title>
+  </programme>
+  <programme start="20261215005500 +0800" stop="20261215034000 +0800" channel="mod.626">
+    <title lang="zh">无双(辅15)</title>
+  </programme>
+  <programme start="20261215034000 +0800" stop="20261215041000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(21)(护)</title>
+  </programme>
+  <programme start="20261215041000 +0800" stop="20261215044000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(22)(护)</title>
+  </programme>
+  <programme start="20261215044000 +0800" stop="20261215051000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(23)(护)</title>
+  </programme>
+  <programme start="20261215051000 +0800" stop="20261215054000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(24)(护)</title>
+  </programme>
+  <programme start="20261215054000 +0800" stop="20261215075000 +0800" channel="mod.626">
+    <title lang="zh">我最爱的笨男人(护)</title>
+  </programme>
+  <programme start="20261215075000 +0800" stop="20261215082000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(529)(普)</title>
+  </programme>
+  <programme start="20261215082000 +0800" stop="20261215085000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261215085000 +0800" stop="20261215110500 +0800" channel="mod.626">
+    <title lang="zh">海关战线(双语)(护)</title>
+  </programme>
+  <programme start="20261215110500 +0800" stop="20261215130000 +0800" channel="mod.626">
+    <title lang="zh">人海孤鸿(双语)(护)</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215133000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(529)(普)</title>
+  </programme>
+  <programme start="20261215133000 +0800" stop="20261215140000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261215140000 +0800" stop="20261215150000 +0800" channel="mod.626">
+    <title lang="zh">天天健康GO(普)</title>
+  </programme>
+  <programme start="20261215150000 +0800" stop="20261215173500 +0800" channel="mod.626">
+    <title lang="zh">新兵正传4(普)</title>
+  </programme>
+  <programme start="20261215173500 +0800" stop="20261215193000 +0800" channel="mod.626">
+    <title lang="zh">雀圣3自摸三百番(双语)(普)</title>
+  </programme>
+  <programme start="20261215193000 +0800" stop="20261215200000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(529)(普)</title>
+  </programme>
+  <programme start="20261215200000 +0800" stop="20261215203000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261215203000 +0800" stop="20261215210000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261215210000 +0800" stop="20261215234000 +0800" channel="mod.626">
+    <title lang="zh">投名状(双语)(辅15)</title>
+  </programme>
+  <programme start="20261215234000 +0800" stop="20261216000000 +0800" channel="mod.626">
+    <title lang="zh">【本台首播】G4特工(双语)(辅15)</title>
+  </programme>
+  <programme start="20261216020000 +0800" stop="20261216040000 +0800" channel="mod.626">
+    <title lang="zh">杀破狼‧贪狼(双语)(辅15)</title>
+  </programme>
+  <programme start="20261216040000 +0800" stop="20261216043000 +0800" channel="mod.626">
+    <title lang="zh">香格里拉・开拓异境~粪作猎手挑战神作~(双语)(25)(护)</title>
+  </programme>
+  <programme start="20261216043000 +0800" stop="20261216050000 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(1)(辅15)</title>
+  </programme>
+  <programme start="20261216050000 +0800" stop="20261216053000 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(2)(辅15)</title>
+  </programme>
+  <programme start="20261216053000 +0800" stop="20261216060000 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(3)(辅15)</title>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216081500 +0800" channel="mod.626">
+    <title lang="zh">伤城(双语)(护)</title>
+  </programme>
+  <programme start="20261216081500 +0800" stop="20261216084500 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261216084500 +0800" stop="20261216091500 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261216091500 +0800" stop="20261216111000 +0800" channel="mod.626">
+    <title lang="zh">撕票风云(双语)(护)</title>
+  </programme>
+  <programme start="20261216111000 +0800" stop="20261216130000 +0800" channel="mod.626">
+    <title lang="zh">驱魔警察(双语)(护)</title>
+  </programme>
+  <programme start="20261216130000 +0800" stop="20261216133000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261216133000 +0800" stop="20261216140000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261216140000 +0800" stop="20261216150000 +0800" channel="mod.626">
+    <title lang="zh">天天健康GO(普)</title>
+  </programme>
+  <programme start="20261216150000 +0800" stop="20261216173500 +0800" channel="mod.626">
+    <title lang="zh">热烈(普)</title>
+  </programme>
+  <programme start="20261216173500 +0800" stop="20261216193000 +0800" channel="mod.626">
+    <title lang="zh">ChaO，我代表人类跟人鱼结婚了(普)</title>
+  </programme>
+  <programme start="20261216193000 +0800" stop="20261216200000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261216200000 +0800" stop="20261216203000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261216203000 +0800" stop="20261216210000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261216210000 +0800" stop="20261216221000 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(1)(辅15)</title>
+  </programme>
+  <programme start="20261216221000 +0800" stop="20261216231500 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(2)(辅15)</title>
+  </programme>
+  <programme start="20261216231500 +0800" stop="20261217000000 +0800" channel="mod.626">
+    <title lang="zh">野兽刑警(双语)(辅15)</title>
+  </programme>
+  <programme start="20261217013000 +0800" stop="20261217024000 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(1)(辅15)</title>
+  </programme>
+  <programme start="20261217024000 +0800" stop="20261217034500 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(2)(辅15)</title>
+  </programme>
+  <programme start="20261217034500 +0800" stop="20261217041500 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(4)(辅15)</title>
+  </programme>
+  <programme start="20261217041500 +0800" stop="20261217044500 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(5)(辅15)</title>
+  </programme>
+  <programme start="20261217044500 +0800" stop="20261217051500 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(6)(辅15)</title>
+  </programme>
+  <programme start="20261217051500 +0800" stop="20261217054500 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(7)(辅15)</title>
+  </programme>
+  <programme start="20261217054500 +0800" stop="20261217061500 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261217061500 +0800" stop="20261217064500 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261217064500 +0800" stop="20261217083000 +0800" channel="mod.626">
+    <title lang="zh">缉盗(护)</title>
+  </programme>
+  <programme start="20261217083000 +0800" stop="20261217110500 +0800" channel="mod.626">
+    <title lang="zh">AI拼才会赢(普)</title>
+  </programme>
+  <programme start="20261217110500 +0800" stop="20261217130000 +0800" channel="mod.626">
+    <title lang="zh">飞虎(双语)(护)</title>
+  </programme>
+  <programme start="20261217130000 +0800" stop="20261217133000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261217133000 +0800" stop="20261217140000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217150000 +0800" channel="mod.626">
+    <title lang="zh">天天健康GO(普)</title>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217171000 +0800" channel="mod.626">
+    <title lang="zh">决战星期天(普)</title>
+  </programme>
+  <programme start="20261217171000 +0800" stop="20261217193000 +0800" channel="mod.626">
+    <title lang="zh">龙凤店(双语)(普)</title>
+  </programme>
+  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261217203000 +0800" stop="20261217210000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(533)(普)</title>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217215000 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(3)(辅15)</title>
+  </programme>
+  <programme start="20261217215000 +0800" stop="20261217224500 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(4)(辅15)</title>
+  </programme>
+  <programme start="20261217224500 +0800" stop="20261218000000 +0800" channel="mod.626">
+    <title lang="zh">剑雨(双语)(护)</title>
+  </programme>
+  <programme start="20261218011500 +0800" stop="20261218020500 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(3)(辅15)</title>
+  </programme>
+  <programme start="20261218020500 +0800" stop="20261218030000 +0800" channel="mod.626">
+    <title lang="zh">都市惧集(4)(辅15)</title>
+  </programme>
+  <programme start="20261218030000 +0800" stop="20261218033000 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(8)(辅15)</title>
+  </programme>
+  <programme start="20261218033000 +0800" stop="20261218040000 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(9)(辅15)</title>
+  </programme>
+  <programme start="20261218040000 +0800" stop="20261218043000 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(10)(辅15)</title>
+  </programme>
+  <programme start="20261218043000 +0800" stop="20261218050000 +0800" channel="mod.626">
+    <title lang="zh">冻牌~地下麻将斗牌录~(双语)(11)(辅15)</title>
+  </programme>
+  <programme start="20261218050000 +0800" stop="20261218053000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261218053000 +0800" stop="20261218060000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(533)(普)</title>
+  </programme>
+  <programme start="20261218060000 +0800" stop="20261218080500 +0800" channel="mod.626">
+    <title lang="zh">五虎将之决裂(双语)(护)</title>
+  </programme>
+  <programme start="20261218080500 +0800" stop="20261218105500 +0800" channel="mod.626">
+    <title lang="zh">智取威虎山(护)</title>
+  </programme>
+  <programme start="20261218105500 +0800" stop="20261218130000 +0800" channel="mod.626">
+    <title lang="zh">运钞大劫案(护)</title>
+  </programme>
+  <programme start="20261218130000 +0800" stop="20261218133000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261218133000 +0800" stop="20261218140000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(533)(普)</title>
+  </programme>
+  <programme start="20261218140000 +0800" stop="20261218150000 +0800" channel="mod.626">
+    <title lang="zh">天天健康GO(普)</title>
+  </programme>
+  <programme start="20261218150000 +0800" stop="20261218173000 +0800" channel="mod.626">
+    <title lang="zh">乒乓少女大逆袭(普)</title>
+  </programme>
+  <programme start="20261218173000 +0800" stop="20261218193000 +0800" channel="mod.626">
+    <title lang="zh">伦文叙老点柳先开(双语)(普)</title>
+  </programme>
+  <programme start="20261218193000 +0800" stop="20261218200000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261218200000 +0800" stop="20261218203000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(533)(普)</title>
+  </programme>
+  <programme start="20261218203000 +0800" stop="20261218210000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(534)(普)</title>
+  </programme>
+  <programme start="20261218210000 +0800" stop="20261218220000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(1)(护)</title>
+  </programme>
+  <programme start="20261218220000 +0800" stop="20261218230000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(2)(护)</title>
+  </programme>
+  <programme start="20261218230000 +0800" stop="20261219000000 +0800" channel="mod.626">
+    <title lang="zh">咖喱辣椒(双语)(护)</title>
+  </programme>
+  <programme start="20261219011000 +0800" stop="20261219032000 +0800" channel="mod.626">
+    <title lang="zh">404宿灵速速逃(双语)(辅15)</title>
+  </programme>
+  <programme start="20261219032000 +0800" stop="20261219053500 +0800" channel="mod.626">
+    <title lang="zh">放·逐(双语)(辅15)</title>
+  </programme>
+  <programme start="20261219053500 +0800" stop="20261219073500 +0800" channel="mod.626">
+    <title lang="zh">大搜查之女(双语)(护)</title>
+  </programme>
+  <programme start="20261219073500 +0800" stop="20261219100000 +0800" channel="mod.626">
+    <title lang="zh">误判(双语)(护)</title>
+  </programme>
+  <programme start="20261219100000 +0800" stop="20261219110000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(1)(护)</title>
+  </programme>
+  <programme start="20261219110000 +0800" stop="20261219120000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(2)(护)</title>
+  </programme>
+  <programme start="20261219120000 +0800" stop="20261219123000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261219123000 +0800" stop="20261219130000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261219130000 +0800" stop="20261219133000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261219133000 +0800" stop="20261219155000 +0800" channel="mod.626">
+    <title lang="zh">再战江湖(双语)(护)</title>
+  </programme>
+  <programme start="20261219155000 +0800" stop="20261219165000 +0800" channel="mod.626">
+    <title lang="zh">天天健康GO(普)</title>
+  </programme>
+  <programme start="20261219165000 +0800" stop="20261219190000 +0800" channel="mod.626">
+    <title lang="zh">射雕英雄传之东成西就(双语)(普)</title>
+  </programme>
+  <programme start="20261219190000 +0800" stop="20261219193000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(530)(普)</title>
+  </programme>
+  <programme start="20261219193000 +0800" stop="20261219200000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261219200000 +0800" stop="20261219203000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261219203000 +0800" stop="20261219210000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(533)(普)</title>
+  </programme>
+  <programme start="20261219210000 +0800" stop="20261219225000 +0800" channel="mod.626">
+    <title lang="zh">【本台首播】三人行(双语)(辅15)</title>
+  </programme>
+  <programme start="20261219225000 +0800" stop="20261219235000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(1)(护)</title>
+  </programme>
+  <programme start="20261219235000 +0800" stop="20261220000000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(2)(护)</title>
+  </programme>
+  <programme start="20261220005000 +0800" stop="20261220024000 +0800" channel="mod.626">
+    <title lang="zh">【本月热播】三人行(双语)(辅15)</title>
+  </programme>
+  <programme start="20261220024000 +0800" stop="20261220044500 +0800" channel="mod.626">
+    <title lang="zh">鲨人魔(辅15)</title>
+  </programme>
+  <programme start="20261220044500 +0800" stop="20261220064000 +0800" channel="mod.626">
+    <title lang="zh">大嫂(护)</title>
+  </programme>
+  <programme start="20261220064000 +0800" stop="20261220082000 +0800" channel="mod.626">
+    <title lang="zh">牧野诡事之寻龙(护)</title>
+  </programme>
+  <programme start="20261220082000 +0800" stop="20261220101000 +0800" channel="mod.626">
+    <title lang="zh">热血燃烧(双语)(护)</title>
+  </programme>
+  <programme start="20261220101000 +0800" stop="20261220120000 +0800" channel="mod.626">
+    <title lang="zh">【本月热播】三人行(双语)(护)</title>
+  </programme>
+  <programme start="20261220120000 +0800" stop="20261220123000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261220123000 +0800" stop="20261220130000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(533)(普)</title>
+  </programme>
+  <programme start="20261220130000 +0800" stop="20261220133000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(534)(普)</title>
+  </programme>
+  <programme start="20261220133000 +0800" stop="20261220143000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(1)(护)</title>
+  </programme>
+  <programme start="20261220143000 +0800" stop="20261220153000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(2)(护)</title>
+  </programme>
+  <programme start="20261220153000 +0800" stop="20261220163000 +0800" channel="mod.626">
+    <title lang="zh">天天健康GO(普)</title>
+  </programme>
+  <programme start="20261220163000 +0800" stop="20261220190000 +0800" channel="mod.626">
+    <title lang="zh">非诚勿扰(双语)(普)</title>
+  </programme>
+  <programme start="20261220190000 +0800" stop="20261220193000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(531)(普)</title>
+  </programme>
+  <programme start="20261220193000 +0800" stop="20261220200000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(532)(普)</title>
+  </programme>
+  <programme start="20261220200000 +0800" stop="20261220203000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(533)(普)</title>
+  </programme>
+  <programme start="20261220203000 +0800" stop="20261220210000 +0800" channel="mod.626">
+    <title lang="zh">航海王(双语)(534)(普)</title>
+  </programme>
+  <programme start="20261220210000 +0800" stop="20261220220000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(3)(护)</title>
+  </programme>
+  <programme start="20261220220000 +0800" stop="20261220231000 +0800" channel="mod.626">
+    <title lang="zh">做工的人(4)(护)</title>
+  </programme>
+  <programme start="20261220231000 +0800" stop="20261221000000 +0800" channel="mod.626">
+    <title lang="zh">【本月热播】S风暴(双语)(辅15)</title>
   </programme>
   <programme start="20261209004000 +0800" stop="20261209020500 +0800" channel="mod.627">
     <title lang="zh">爱情列车长(普)</title>
@@ -230929,16 +231931,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261209170000 +0800" stop="20261209190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261209190000 +0800" stop="20261209210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261209210000 +0800" stop="20261209230000 +0800" channel="mod.731">
+  <programme start="20261209190000 +0800" stop="20261209210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261209210000 +0800" stop="20261209230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261209230000 +0800" stop="20261210000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261210000000 +0800" stop="20261210010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -230968,16 +231970,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261210170000 +0800" stop="20261210190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261210190000 +0800" stop="20261210210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261210210000 +0800" stop="20261210230000 +0800" channel="mod.731">
+  <programme start="20261210190000 +0800" stop="20261210210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261210210000 +0800" stop="20261210230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261210230000 +0800" stop="20261211000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261211000000 +0800" stop="20261211010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231007,16 +232009,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261211170000 +0800" stop="20261211190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261211190000 +0800" stop="20261211210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261211210000 +0800" stop="20261211230000 +0800" channel="mod.731">
+  <programme start="20261211190000 +0800" stop="20261211210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261211210000 +0800" stop="20261211230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261211230000 +0800" stop="20261212000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261212000000 +0800" stop="20261212010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231046,7 +232048,7 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261212170000 +0800" stop="20261212190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">台湾大歌厅(普)</title>
   </programme>
   <programme start="20261212190000 +0800" stop="20261212210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
@@ -231055,7 +232057,7 @@
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
   <programme start="20261212230000 +0800" stop="20261213000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261213000000 +0800" stop="20261213010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231085,16 +232087,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261213170000 +0800" stop="20261213190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261213190000 +0800" stop="20261213210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261213210000 +0800" stop="20261213230000 +0800" channel="mod.731">
+  <programme start="20261213190000 +0800" stop="20261213210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261213210000 +0800" stop="20261213230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261214000000 +0800" stop="20261214010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231124,16 +232126,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261214170000 +0800" stop="20261214190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261214190000 +0800" stop="20261214210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261214210000 +0800" stop="20261214230000 +0800" channel="mod.731">
+  <programme start="20261214190000 +0800" stop="20261214210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261214210000 +0800" stop="20261214230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261214230000 +0800" stop="20261215000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261215000000 +0800" stop="20261215010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231163,16 +232165,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261215170000 +0800" stop="20261215190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261215210000 +0800" stop="20261215230000 +0800" channel="mod.731">
+  <programme start="20261215190000 +0800" stop="20261215210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261215210000 +0800" stop="20261215230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261215230000 +0800" stop="20261216000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231202,16 +232204,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261216170000 +0800" stop="20261216190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261216190000 +0800" stop="20261216210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261216210000 +0800" stop="20261216230000 +0800" channel="mod.731">
+  <programme start="20261216190000 +0800" stop="20261216210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261216210000 +0800" stop="20261216230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261216230000 +0800" stop="20261217000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231241,16 +232243,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261217170000 +0800" stop="20261217190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261217190000 +0800" stop="20261217210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261217210000 +0800" stop="20261217230000 +0800" channel="mod.731">
+  <programme start="20261217190000 +0800" stop="20261217210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261217210000 +0800" stop="20261217230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261217230000 +0800" stop="20261218000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261218000000 +0800" stop="20261218010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231280,16 +232282,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261218170000 +0800" stop="20261218190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261218190000 +0800" stop="20261218210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261218210000 +0800" stop="20261218230000 +0800" channel="mod.731">
+  <programme start="20261218190000 +0800" stop="20261218210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261218210000 +0800" stop="20261218230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261218230000 +0800" stop="20261219000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261219000000 +0800" stop="20261219010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231319,7 +232321,7 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261219170000 +0800" stop="20261219190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">台湾大歌厅(普)</title>
   </programme>
   <programme start="20261219190000 +0800" stop="20261219210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
@@ -231328,7 +232330,7 @@
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
   <programme start="20261219230000 +0800" stop="20261220000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261220000000 +0800" stop="20261220010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231358,16 +232360,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261220170000 +0800" stop="20261220190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261220190000 +0800" stop="20261220210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261220210000 +0800" stop="20261220230000 +0800" channel="mod.731">
+  <programme start="20261220190000 +0800" stop="20261220210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261220210000 +0800" stop="20261220230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261220230000 +0800" stop="20261221000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261221000000 +0800" stop="20261221010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231397,16 +232399,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261221170000 +0800" stop="20261221190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261221190000 +0800" stop="20261221210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261221210000 +0800" stop="20261221230000 +0800" channel="mod.731">
+  <programme start="20261221190000 +0800" stop="20261221210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261221210000 +0800" stop="20261221230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261221230000 +0800" stop="20261222000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261222000000 +0800" stop="20261222010000 +0800" channel="mod.731">
     <title lang="zh">金牌笑瞇瞇(普)</title>
@@ -231436,16 +232438,16 @@
     <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261222170000 +0800" stop="20261222190000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
-  </programme>
-  <programme start="20261222190000 +0800" stop="20261222210000 +0800" channel="mod.731">
     <title lang="zh">台湾大歌厅(普)</title>
   </programme>
-  <programme start="20261222210000 +0800" stop="20261222230000 +0800" channel="mod.731">
+  <programme start="20261222190000 +0800" stop="20261222210000 +0800" channel="mod.731">
     <title lang="zh">康康乡卿秀(普)</title>
   </programme>
+  <programme start="20261222210000 +0800" stop="20261222230000 +0800" channel="mod.731">
+    <title lang="zh">台湾大歌厅(普)</title>
+  </programme>
   <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="mod.731">
-    <title lang="zh">金牌笑瞇瞇(普)</title>
+    <title lang="zh">董董！不下班(普)</title>
   </programme>
   <programme start="20261209000000 +0800" stop="20261209010000 +0800" channel="mod.732">
     <title lang="zh">好歌夜未眠(普)</title>

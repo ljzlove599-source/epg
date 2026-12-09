@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<tv source-info-url="https://www.xjtvs.com.cn" source-info-name="新疆电视台" generator-info-name="xjtvs-epg-crawler">
+<channel id="1">
+    <display-name>新疆卫视</display-name>
+</channel>
+<channel id="3">
+    <display-name>新疆维语新闻</display-name>
+</channel>
+<channel id="4">
+    <display-name>新疆哈语新闻</display-name>
+</channel>
+<channel id="16">
+    <display-name>新疆汉语综艺</display-name>
+</channel>
+<channel id="17">
+    <display-name>新疆维语影视</display-name>
+</channel>
+<channel id="21">
+    <display-name>新疆体育健康</display-name>
+</channel>
+<channel id="23">
+    <display-name>新疆少儿</display-name>
+</channel>
+</tv>
