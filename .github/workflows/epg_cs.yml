@@ -197,6 +197,7 @@ jobs:
             "rthk.php" "tdm_epg.php" "zhongtianam.php" "epg_gangtai.php" "epg_guangdong.php" "epg_guangxi.php"
             "epg_hainan.php" "epg_hebei.php" "epg_henan.php" "epg_hoy.php" "epg_jiangsu.php" "epg_jiangxi.php"
             "epg_gitv.php" "epg_mianyang.php" "epg_migu.php" "epg_qingdao.php" "epg_shaanxi.php" "epg_shandong.php"
+            "epg_shanghai.php"
           )
           existing_scripts=()
           for script in "${scripts[@]}"; do
@@ -296,7 +297,7 @@ jobs:
             "ofiii.xml" "epg_hainan_tv.xml" "epg_hebei.xml.gz" "epg_henan_tv.xml"
             "epg_rthk_tv.xml" "epg_jiangsu.xml" "epg_jiangxi.xml" "epg_gitv.xml.gz"
             "kbro_epg.xml" "epg_mianyang.xml" "epg_migu.xml" "epg_qingdao.xml"
-            "mod_epg.xml" "epg_shaanxi_tv.xml" "epg_iqilu.xml"
+            "mod_epg.xml" "epg_shaanxi_tv.xml" "epg_iqilu.xml" "epg_shanghai.xml.gz"
             "tdm_epg.xml"
           )
 
