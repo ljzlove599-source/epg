@@ -2,9 +2,9 @@
 =====================================
 正在采集：山西卫视 [SXTV1]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV1.json
-HTTP状态码: 410 
-JSON解析失败！
-【失败】山西卫视 获取数据异常
+HTTP状态码: 200 
+接口原始节目总数：492
+筛选后保留节目：127 条
 
 =====================================
 正在采集：黄河电视台 [SXTV2]
@@ -65,5 +65,5 @@ JSON解析失败！
 =====================================
 准备生成文件：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
 文件输出完成：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
-最终有效写入节目：0 条
+最终有效写入节目：127 条
 任务执行完毕！

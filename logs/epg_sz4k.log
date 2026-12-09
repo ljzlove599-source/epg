@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 2026-12-10 03:40:13 开始采集苏州4K EPG
 2026-12-10 03:40:13 [DEBUG] 准备请求地址：https://kszapi1.kan0512.com/api/app/channel/live4kprogramlist
 2026-12-10 03:40:15 [DEBUG] 尝试0：errno=0, http_code=200
@@ -5,3 +6,12 @@
 2026-12-10 03:40:15 接口数据拉取成功
 2026-12-10 03:40:15 解析节目数量：255
 2026-12-10 03:40:15 ✅ XMLTV已保存至：/home/runner/work/epg/epg/php/epg_sources/epg_sz4k.xml
+=======
+2026-12-10 04:09:58 开始采集苏州4K EPG
+2026-12-10 04:09:58 [DEBUG] 准备请求地址：https://kszapi1.kan0512.com/api/app/channel/live4kprogramlist
+2026-12-10 04:10:01 [DEBUG] 尝试0：errno=0, http_code=200
+2026-12-10 04:10:01 [DEBUG] 请求成功，返回长度：196787
+2026-12-10 04:10:01 接口数据拉取成功
+2026-12-10 04:10:01 解析节目数量：255
+2026-12-10 04:10:01 ✅ XMLTV已保存至：/home/runner/work/epg/epg/php/epg_sources/epg_sz4k.xml
+>>>>>>> Stashed changes
