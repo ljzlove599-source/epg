@@ -372,26 +372,6 @@
     <display-name lang="zh">寰宇财经台</display-name>
     <icon src="https://p-cdnstatic.svc.litv.tv/pics/logo_litv_4gtv-4gtv158_mobile.png"/>
   </channel>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv040">
-    <title lang="zh">中视早安新闻</title>
-    <desc lang="zh">「中视早安新闻」每天早上以最客观的角度，最专业的主播，为观众报导充分且详实的新闻、气象和交通路况资讯。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv040">
-    <title lang="zh">财经早点名</title>
-    <desc lang="zh">中视新闻播报的最早、最专业的国际重大财经和台股盘前解析。</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv040">
-    <title lang="zh">股市贵公子</title>
-    <desc lang="zh">由最专业的分析师带来的最新股市分析资讯。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv040">
-    <title lang="zh">绕著幸福转</title>
-    <desc lang="zh">健康资讯节目。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv040">
-    <title lang="zh">生日快乐</title>
-    <desc lang="zh">描述花莲县首间安宁病房「心莲病房」职场里所发生的各种真实故事，由护理师陈美慧（蔡亘晏）、主任医师王英伟（张翰）、护理长赖惠云（许乃涵）与志工石世明（宋伟恩）等一群20几岁出头的医护新人，从救人者变为送行者的人生故事。</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209115800 +0800" channel="4gtv-4gtv040">
     <title lang="zh">绕著幸福转</title>
     <desc lang="zh">健康资讯节目。</desc>
@@ -824,18 +804,6 @@
     <title lang="zh">达人总动员</title>
     <desc lang="zh">「达人总动员」由欧汉声、吴怡霈主持，带领模王军团林俊逸、恺弟、大恺、 ECHO 、张立东、杨升达、大飞、黄豪平等人，把表演舞台带到您家门口，全台达人站出来吧 !</desc>
   </programme>
-  <programme start="20261209063100 +0800" stop="20261209074000 +0800" channel="4gtv-4gtv006">
-    <title lang="zh">猪哥会社-第100集</title>
-  </programme>
-  <programme start="20261209074000 +0800" stop="20261209084800 +0800" channel="4gtv-4gtv006">
-    <title lang="zh">猪哥会社-第123集</title>
-  </programme>
-  <programme start="20261209084800 +0800" stop="20261209095700 +0800" channel="4gtv-4gtv006">
-    <title lang="zh">猪哥会社-第117集</title>
-  </programme>
-  <programme start="20261209095700 +0800" stop="20261209110400 +0800" channel="4gtv-4gtv006">
-    <title lang="zh">猪哥会社-第105集</title>
-  </programme>
   <programme start="20261209110400 +0800" stop="20261209121400 +0800" channel="4gtv-4gtv006">
     <title lang="zh">猪哥会社-第104集</title>
   </programme>
@@ -1130,9 +1098,6 @@
   <programme start="20261213223300 +0800" stop="20261213233900 +0800" channel="4gtv-4gtv006">
     <title lang="zh">猪哥会社-第81集</title>
   </programme>
-  <programme start="20261209080000 +0800" stop="20261209103000 +0800" channel="litv-fast1225">
-    <title lang="zh">春花望露 #214</title>
-  </programme>
   <programme start="20261209103000 +0800" stop="20261209120000 +0800" channel="litv-fast1225">
     <title lang="zh">新兵日记之特战英雄 #19</title>
   </programme>
@@ -1351,22 +1316,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="litv-fast1225">
     <title lang="zh">飞龙在天 #215</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv041">
-    <title lang="zh">GOOD Morning台湾</title>
-    <desc lang="zh">每天早上七点、八点，为观众报导最新国内外大事件。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv041">
-    <title lang="zh">施公奇案</title>
-    <desc lang="zh">奇人、奇事、奇案、案案玄奇！清官、昏官、贪官、好戏不断！正宗古典大戏，看施不全办奇案、看施公带您笑审公案！</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv041">
-    <title lang="zh">施公奇案</title>
-    <desc lang="zh">奇人、奇事、奇案、案案玄奇！清官、昏官、贪官、好戏不断！正宗古典大戏，看施不全办奇案、看施公带您笑审公案！</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209105800 +0800" channel="4gtv-4gtv041">
-    <title lang="zh">包青天</title>
-    <desc lang="zh">北宋仁宗年间，开封府尹包拯，人称包青天，为官清廉，为民伸冤，不畏强权，除恶务尽，较脍炙人口的单元有「秦香莲」、「真假状元」、「狸猫换太子」等。</desc>
   </programme>
   <programme start="20261209105800 +0800" stop="20261209115800 +0800" channel="4gtv-4gtv041">
     <title lang="zh">包青天</title>
@@ -1763,24 +1712,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv041">
     <title lang="zh">华视夜间新闻</title>
     <desc lang="zh">提供观众朋友重要的国内外大事。</desc>
-  </programme>
-  <programme start="20261209064000 +0800" stop="20261209072000 +0800" channel="litv-etm3">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209072000 +0800" stop="20261209080000 +0800" channel="litv-etm3">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209084000 +0800" channel="litv-etm3">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209084000 +0800" stop="20261209092000 +0800" channel="litv-etm3">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
-  </programme>
-  <programme start="20261209092000 +0800" stop="20261209100000 +0800" channel="litv-etm3">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209104000 +0800" channel="litv-etm3">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
   </programme>
   <programme start="20261209104000 +0800" stop="20261209112000 +0800" channel="litv-etm3">
     <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
@@ -2271,18 +2202,6 @@
   <programme start="20261213224000 +0800" stop="20261213232000 +0800" channel="litv-etm3">
     <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
   </programme>
-  <programme start="20261209070400 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv042">
-    <title lang="zh">阿嬷上街头</title>
-    <desc lang="zh">2012 年4 月，「文林苑」的抗争，兴起了台湾民众对「土地征收条例」的认知，这其中，女性因「消费」与「环保」两个与家庭切身相关的议题，提供了她们突破家庭束缚参与社会运动的一个合理而充分的管道。</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv042">
-    <title lang="zh">看见0.04的幸福</title>
-    <desc lang="zh">腾远自从父母离异后，与爸爸、哥哥三人相依为命，虽然很穷却很快乐，直到腾远被妈妈硬从学校带走。相隔二十年，腾远只凭著当初小学二年级匆匆离开时，书包里的一篇还没交出去的作文「我的爸爸」开始按图索骥，寻找他八岁以前生命中的回忆…</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103800 +0800" channel="4gtv-4gtv042">
-    <title lang="zh">公视学生剧展</title>
-    <desc lang="zh">本系列精选人生剧展中的精采短片，带你看看台湾新锐导演惊人的创造力与生命力。</desc>
-  </programme>
   <programme start="20261209103800 +0800" stop="20261209111900 +0800" channel="4gtv-4gtv042">
     <title lang="zh">公视学生剧展</title>
     <desc lang="zh">本系列精选人生剧展中的精采短片，带你看看台湾新锐导演惊人的创造力与生命力。</desc>
@@ -2628,22 +2547,6 @@
   <programme start="20261213224100 +0800" stop="20261213231800 +0800" channel="4gtv-4gtv042">
     <title lang="zh">公视学生剧展</title>
     <desc lang="zh">本系列精选人生剧展中的精采短片，带你看看台湾新锐导演惊人的创造力与生命力。</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="litv-xinchuang22">
-    <title lang="zh">鸟来伯与十三姨</title>
-    <desc lang="zh">鸟来伯，个性平和，杂货店老板。观念保守念旧，期望子女们都能出人头地，因自尊心强常委屈自己；淑女，鸟来伯之妻，大事小事琐事一手包办，是一位坚忍爱家的标准台湾女性；鸟来嬷，家中的首席长者，个性强悍，死爱面子。看鸟家人如何努力经营著老旧的杂货店以维持生计，同时也维持著家庭的团结与和谐…</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-xinchuang22">
-    <title lang="zh">冰火五重天</title>
-    <desc lang="zh">主持人白冰冰藉著每位来宾的小故事，带领大家发现、了解及解读社会的各种现象，并延伸至与观众切身相关的话题。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang22">
-    <title lang="zh">冰火五重天</title>
-    <desc lang="zh">主持人白冰冰藉著每位来宾的小故事，带领大家发现、了解及解读社会的各种现象，并延伸至与观众切身相关的话题。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209103000 +0800" channel="litv-xinchuang22">
-    <title lang="zh">蓝色水玲珑</title>
-    <desc lang="zh">推出全新三大系列，分别为阴阳有情天、夜迷离及神秘记事簿，剧情有动人的人世间的亲情，至死不渝的男女情爱，天理报应的因果事件等，这些充斥在社会上的爱恨情仇，令人匪夷所思的事件，带来另一种不同的诠释角度。</desc>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang22">
     <title lang="zh">蓝色水玲珑</title>
@@ -3117,22 +3020,6 @@
     <title lang="zh">台湾启示录</title>
     <desc lang="zh">为您统整介绍台湾社会近年来重大案件与名人轶事的始末，以及相关的新闻分析与报导。</desc>
   </programme>
-  <programme start="20261209074000 +0800" stop="20261209081000 +0800" channel="4gtv-4gtv013">
-    <title lang="zh">抢救迁台历史记忆库 EP06：林达文 - 台籍兵的战地启示／卢雪芳 - 烽烟荳蔻 战火回忆录</title>
-  </programme>
-  <programme start="20261209081000 +0800" stop="20261209084000 +0800" channel="4gtv-4gtv013">
-    <title lang="zh">食品迷思：酱油篇+微波篇</title>
-  </programme>
-  <programme start="20261209084000 +0800" stop="20261209091000 +0800" channel="4gtv-4gtv013">
-    <title lang="zh">传承之路：江清露与郑盛宏</title>
-  </programme>
-  <programme start="20261209091000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv013">
-    <title lang="zh">抢救石虎</title>
-    <desc lang="zh">生活在海拔500公尺以下浅山生态系的石虎，是台湾一级濒临绝种保育类动物，也是台湾仅有的两种猫科动物其中的一种。大大的眼睛、圆形的斑点和眼睛内侧明显的白色线条，是石虎外型最独特之处。由于栖息地和人类活动范围严重重叠，农地开发不断威胁石虎的生存，导致牠们的数量越来越少。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv013">
-    <title lang="zh">1819</title>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv013">
     <title lang="zh">他们总是这样笑著 第二集 - 不让你孤单</title>
   </programme>
@@ -3513,18 +3400,6 @@
   <programme start="20261213225000 +0800" stop="20261213232500 +0800" channel="4gtv-4gtv013">
     <title lang="zh">盖大厝ㄟ人生</title>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-ftv15">
-    <title lang="zh">欧洲菜市场大巡礼：卑尔根篇</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-ftv15">
-    <title lang="zh">二战传奇E连</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-ftv15">
-    <title lang="zh">结果了 第2集</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="litv-ftv15">
-    <title lang="zh">拉丁美洲：巴塔哥尼亚</title>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="litv-ftv15">
     <title lang="zh">农夫与他的田 第251集</title>
   </programme>
@@ -3863,21 +3738,6 @@
   </programme>
   <programme start="20261213223000 +0800" stop="20261214000000 +0800" channel="litv-ftv15">
     <title lang="zh">神之器 砻之旅</title>
-  </programme>
-  <programme start="20261209064000 +0800" stop="20261209072800 +0800" channel="4gtv-4gtv034">
-    <title lang="zh">我家是战国-EP25</title>
-  </programme>
-  <programme start="20261209072800 +0800" stop="20261209081600 +0800" channel="4gtv-4gtv034">
-    <title lang="zh">我家是战国-EP26</title>
-  </programme>
-  <programme start="20261209081600 +0800" stop="20261209090400 +0800" channel="4gtv-4gtv034">
-    <title lang="zh">我家是战国-EP27</title>
-  </programme>
-  <programme start="20261209090400 +0800" stop="20261209095200 +0800" channel="4gtv-4gtv034">
-    <title lang="zh">我家是战国-EP28</title>
-  </programme>
-  <programme start="20261209095200 +0800" stop="20261209104200 +0800" channel="4gtv-4gtv034">
-    <title lang="zh">芈月传-EP66</title>
   </programme>
   <programme start="20261209104200 +0800" stop="20261209113100 +0800" channel="4gtv-4gtv034">
     <title lang="zh">芈月传-EP67</title>
@@ -4293,14 +4153,6 @@
   <programme start="20261213222400 +0800" stop="20261213231000 +0800" channel="4gtv-4gtv034">
     <title lang="zh">斗鱼II-EP17_G_U_1080P</title>
   </programme>
-  <programme start="20261209080000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv049">
-    <title lang="zh">承诺大海的老师</title>
-    <desc lang="zh">1935年，热血教师安东尼奥来到一处偏僻小镇，透过创新方式教导孩子们。不过，并不是所有人都能认同他的教学方式，让他原本要带孩子们去看大海的承诺，变得难以实现。75年过去，亚莉安娜（蕾雅柯丝塔）为了替祖父寻找父亲遗骸，也来到小镇附近，更意外发现祖父和安东尼奥一段令人动容的缘分…</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv049">
-    <title lang="zh">与妳的第100次爱恋</title>
-    <desc lang="zh">某日，葵海（miwa）从演唱会返家途中发生车祸。惊醒之后，她却发现自己身在课堂之中，时间竟回到出车祸前一周。似曾相似的人事物，都如还原般再度发生在她眼前。就当葵海感到困惑之时，从小跟她一起长大的青梅竹马小陆（坂口健太郎）告诉她一个秘密：「我可以回到过去…。」</desc>
-  </programme>
   <programme start="20261209120000 +0800" stop="20261209130000 +0800" channel="4gtv-4gtv049">
     <title lang="zh">梦幻超跑</title>
     <desc lang="zh">对欧洲顶级车厂而言，这些动辄数百万、甚至上千万等级的梦幻超跑，不只是交通工具，而是性能艺术品。从第一道焊接到最后的抛光测试，完整揭露每一辆梦幻超跑背后，工程师与工匠如何在精准与创新之间，不断挑战制造极限。布加迪，超跑世界中的传奇之名。</desc>
@@ -4604,21 +4456,6 @@
   <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv049">
     <title lang="zh">树大招风</title>
     <desc lang="zh">1997年初，卓子强、叶国欢、季正雄互不相识，却恰巧在同一家酒楼出现。此后，江湖上便风声四起：香港犯罪史上最恶名昭彰的三大贼王，正密谋合作，做一件惊天大案！众人都以为他们要趁回归前，成就犯罪界的最后辉煌。殊不知，身为主角的三人却懵然不知…</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv058">
-    <title lang="zh">风水世家</title>
-    <desc lang="zh">风水之于人或家庭的影响有多大呢？因祖先的风水问题而使得两兄弟反目，中间又能牵扯出多少恩怨情仇？一门好风水 到底会带给家族和子孙多大的影响？台湾第一部以风水为主轴的连续剧，带你看清风水后的情爱纠葛。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv058">
-    <title lang="zh">意难忘</title>
-    <desc lang="zh">华视经典戏剧。二十年前一段三男爱上一女的故事，牵引出下一代的爱恨纠葛。朱容高（俞小凡）与父亲结拜兄弟之子张大冠（任贤齐）相爱，后得知自己的身世，不肯原谅生父。养父朱世强（张复建）在容高之母死后再娶杨美玉（朱慧珍），不料美玉竟与人私奔…</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv058">
-    <title lang="zh">庭外的一角(护)</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv058">
-    <title lang="zh">风水世家</title>
-    <desc lang="zh">风水之于人或家庭的影响有多大呢？因祖先的风水问题而使得两兄弟反目，中间又能牵扯出多少恩怨情仇？一门好风水 到底会带给家族和子孙多大的影响？台湾第一部以风水为主轴的连续剧，带你看清风水后的情爱纠葛。</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv058">
     <title lang="zh">戏剧岛屿(普)</title>
@@ -5054,30 +4891,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv058">
     <title lang="zh">恶灵世界</title>
     <desc lang="zh">这个世界其实是充满了恶灵的，政府怕人民失控、恐慌，所以一直在用各种方法隐瞒，虽然政客有不同的政治立场，可是基本上多半还是会遵守世界的隐藏性规定。而国安局的第九处正是专门处理这些恶灵的单位，与恶灵的对抗即将开始…</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">广岛美女街头探奇</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">闯吧！日本探奇</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">闯吧！日本探奇</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">突击食堂Hey taxi</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">突击食堂Hey taxi</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">山阴漫游日常</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">山阴漫游日常</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv047">
-    <title lang="zh">广岛美女街头探奇</title>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv047">
     <title lang="zh">广岛美女街头探奇</title>
@@ -5572,28 +5385,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv047">
     <title lang="zh">富山县美食大进击</title>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv062">
-    <title lang="zh">美凤有约</title>
-    <desc lang="zh">由『台湾最美丽的欧巴桑』陈美凤主持，邀请艺人上节目秀出自己的拿手料理，其中「美凤吃透透」的单元，走访各乡村小镇，吃遍各地有名的美食小吃，道地的口味，民众的热情，呈现给观众最有人情味的节目品质。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv062">
-    <title lang="zh">大陆寻奇</title>
-    <desc lang="zh">您不必跋山涉水就可以将奇峰峻岭壮阔山河尽收眼底，「大陆寻奇」不惜巨资的大制作足迹踏遍各现代城市，穷乡僻壤，深入各民族村落，记录了外人难得一见的生活情况，以准确的地理、历史定位、用现代化思维，把中华文化忠实的呈现。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv062">
-    <title lang="zh">北海道深度之旅</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv062">
-    <title lang="zh">北海道深度之旅</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv062">
-    <title lang="zh">MIT台湾志</title>
-    <desc lang="zh">《MIT台湾志》以发现台湾、写真台湾、纪录台湾为主旨，走遍台湾的每寸土地，介绍台湾的人文环境、大自然地理等…</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv062">
-    <title lang="zh">美凤有约</title>
-    <desc lang="zh">由『台湾最美丽的欧巴桑』陈美凤主持，邀请艺人上节目秀出自己的拿手料理，其中「美凤吃透透」的单元，走访各乡村小镇，吃遍各地有名的美食小吃，道地的口味，民众的热情，呈现给观众最有人情味的节目品质。</desc>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv062">
     <title lang="zh">美凤有约</title>
@@ -6098,42 +5889,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv062">
     <title lang="zh">全民星攻略</title>
     <desc lang="zh">东森综合台全新益智实境节目，「全民星攻略」，由馆长曾国城担任把关者，考验著每个来挑战九宫格益智游戏艺人明星。想要攻略九宫格关卡，透过创意联想、逻辑推理、理想分析，才有机会获取智慧星币，带走梦幻大奖。</desc>
-  </programme>
-  <programme start="20261209062500 +0800" stop="20261209063000 +0800" channel="litv-ftv16">
-    <title lang="zh">恩典365</title>
-    <desc lang="zh">跟著寇绍恩牧师，每天五分钟，领受上帝的话语，在实际生活中行出来，让我们天天浸泡在上帝的爱和恩典里面。</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="litv-ftv16">
-    <title lang="zh">生命转折点</title>
-    <desc lang="zh">大卫耶利米牧师以其精辟、严谨、深入浅出的证道内容为基础，传递上帝永不改变的真理。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="litv-ftv16">
-    <title lang="zh">祷告大军迎接复兴</title>
-    <desc lang="zh">好消息电视台为全球信徒提供一个大家共同祷告的园地，由来自各地的牧师带领观众进行祷告，节选圣经中切合人生际遇的章节，为各位教友传达神的旨意，灌溉心灵园地。</desc>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="litv-ftv16">
-    <title lang="zh">空中主日学</title>
-    <desc lang="zh">系统性研读新约真理，明白耶稣基督的救赎与门徒使命。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="litv-ftv16">
-    <title lang="zh">祷告大军迎接复兴</title>
-    <desc lang="zh">好消息电视台为全球信徒提供一个大家共同祷告的园地，由来自各地的牧师带领观众进行祷告，节选圣经中切合人生际遇的章节，为各位教友传达神的旨意，灌溉心灵园地。</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="litv-ftv16">
-    <title lang="zh">生命的触动</title>
-    <desc lang="zh">在像是查尔斯史丹利牧师等知名事工或牧师引领下，带领教友导读圣经，以深入浅出的话语，引用圣经中的智慧，宣扬上帝启示。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209090500 +0800" channel="litv-ftv16">
-    <title lang="zh">遇见祝福</title>
-    <desc lang="zh">由寇绍恩、宋达民、洪百榕等讲员分享基督信仰的信息与经历，旨在鼓励人心、带来生命转换的温暖力量。</desc>
-  </programme>
-  <programme start="20261209090500 +0800" stop="20261209100000 +0800" channel="litv-ftv16">
-    <title lang="zh">真情部落格</title>
-    <desc lang="zh">广受海内外观众欢迎的真情部落格，由知名主播夏嘉璐主持，庄信德牧师回应，透过每位来宾的生命见证帮助许多人走出低谷。相信神继续透过真情部落格祝福这世代的华人。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209105000 +0800" channel="litv-ftv16">
-    <title lang="zh">家庭８点档转转发现爱</title>
-    <desc lang="zh">专注于婚姻、亲子、家庭及生活议题。节目内容涵盖教养实战、恋爱交友、理财观念与职场甘苦，透过专家多面向剖析、人生故事分享与小游戏，强调「换个思维就能找回爱」。</desc>
   </programme>
   <programme start="20261209105000 +0800" stop="20261209110000 +0800" channel="litv-ftv16">
     <title lang="zh">机智青年生活</title>
@@ -6942,31 +6697,6 @@
     <title lang="zh">奔向标竿</title>
     <desc lang="zh">美国最具影响力的属灵领袖之一，华理克(Rick Warren)牧师与马鞍峰教会牧者团队，与您一起携手直奔属天标竿，得著属天奖赏！</desc>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">揾食饭团  (普)</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">退休地图 (普)</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">DM旅导游 (普)</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">肥妈李鼎打大佬  (普)</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">肥妈李鼎打大佬  (普)</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">周游人生    (普)</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">周游人生    (普)</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv063">
-    <title lang="zh">最佳拍档</title>
-    <desc lang="zh">系列第一集。飞天大盗King Kong(许冠杰)与拍档口水泉(石天)趁著黑帮进行秘密买卖时，劫走一批钻石，警方致电纽约要求派出美国光头神探区瑞强(麦嘉)来港，并由差婆贺东施(张艾嘉)协助，光头神探甫抵港，差婆竟错把神探拘捕，二人未合作已先来冲突！</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209113000 +0800" channel="4gtv-4gtv063">
     <title lang="zh">揾食饭团  (普)</title>
   </programme>
@@ -7562,18 +7292,6 @@
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv063">
     <title lang="zh">与天地对话  (普)</title>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv045">
-    <title lang="zh">侠医(护)</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv045">
-    <title lang="zh">孽吻(护)</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv045">
-    <title lang="zh">玫瑰战争(护)</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv045">
-    <title lang="zh">夺命提示(护)</title>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv045">
     <title lang="zh">【经典系列】神雕侠侣(1983年)(普)</title>
   </programme>
@@ -7920,21 +7638,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv045">
     <title lang="zh">金式森林(护)</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv046">
-    <title lang="zh">台湾启示录</title>
-    <desc lang="zh">为您统整介绍台湾社会近年来重大案件与名人轶事的始末，以及相关的新闻分析与报导。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv046">
-    <title lang="zh">型男大主厨</title>
-    <desc lang="zh">节目中御用评审阿基师与詹姆士，展现精湛料理手艺。另外也邀请艺人到节目中表现厨艺，由阿基师与詹姆士出题评审考验参赛者下厨的基本功，最后请参赛者依主题做出色香味具全的菜色，并由观众上网投票评分。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv046">
-    <title lang="zh">进击的台湾</title>
-    <desc lang="zh">东森财经新闻台制播的优质新闻深度报导节目，要为观众介绍台湾这片土地上各种平凡人的不平凡人生，制作单位踏遍宝岛各个角落，为您诉说台湾在地的好故事！</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv046">
-    <title lang="zh">保健抢先报</title>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv046">
     <title lang="zh">就是这味</title>
@@ -8375,22 +8078,6 @@
     <title lang="zh">MIT台湾志</title>
     <desc lang="zh">《MIT台湾志》以发现台湾、写真台湾、纪录台湾为主旨，走遍台湾的每寸土地，介绍台湾的人文环境、大自然地理等…</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv054">
-    <title lang="zh">大陆寻奇</title>
-    <desc lang="zh">您不必跋山涉水就可以将奇峰峻岭壮阔山河尽收眼底，「大陆寻奇」不惜巨资的大制作足迹踏遍各现代城市，穷乡僻壤，深入各民族村落，记录了外人难得一见的生活情况，以准确的地理、历史定位、用现代化思维，把中华文化忠实的呈现。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv054">
-    <title lang="zh">铜板美食呷透透</title>
-    <desc lang="zh">东森新闻制播的美食特辑，记者深入台湾各地，寻找令人回味无穷的美食记忆，介绍各种好吃又便宜的店家。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv054">
-    <title lang="zh">进击的台湾</title>
-    <desc lang="zh">东森财经新闻台制播的优质新闻深度报导节目，要为观众介绍台湾这片土地上各种平凡人的不平凡人生，制作单位踏遍宝岛各个角落，为您诉说台湾在地的好故事！</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv054">
-    <title lang="zh">台湾大代志</title>
-    <desc lang="zh">时间播回1996年，当时爆发了两国论台海危机，李登辉总统抛出了两国论，大陆方面做出对台导弹试射进行威胁，不过李登辉总统说出了一句话：「他说不用怕啦！他们射出的都是哑巴弹空包弹，根本就是在作秀」大陆查到底是谁掀底牌的，分别是刘连昆、邵正宗，谁为他们牵线布下整个情报脉络的呢？</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv054">
     <title lang="zh">大陆寻奇</title>
     <desc lang="zh">您不必跋山涉水就可以将奇峰峻岭壮阔山河尽收眼底，「大陆寻奇」不惜巨资的大制作足迹踏遍各现代城市，穷乡僻壤，深入各民族村落，记录了外人难得一见的生活情况，以准确的地理、历史定位、用现代化思维，把中华文化忠实的呈现。</desc>
@@ -8813,21 +8500,6 @@
     <title lang="zh">台湾大代志</title>
     <desc lang="zh">时间播回1996年，当时爆发了两国论台海危机，李登辉总统抛出了两国论，大陆方面做出对台导弹试射进行威胁，不过李登辉总统说出了一句话：「他说不用怕啦！他们射出的都是哑巴弹空包弹，根本就是在作秀」大陆查到底是谁掀底牌的，分别是刘连昆、邵正宗，谁为他们牵线布下整个情报脉络的呢？</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv065">
-    <title lang="zh">台湾启示录</title>
-    <desc lang="zh">为您统整介绍台湾社会近年来重大案件与名人轶事的始末，以及相关的新闻分析与报导。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv065">
-    <title lang="zh">铜板美食呷透透</title>
-    <desc lang="zh">东森新闻制播的美食特辑，记者深入台湾各地，寻找令人回味无穷的美食记忆，介绍各种好吃又便宜的店家。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv065">
-    <title lang="zh">保健抢先报</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv065">
-    <title lang="zh">靖天新闻报</title>
-    <desc lang="zh">靖天新闻报</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv065">
     <title lang="zh">型男大主厨</title>
     <desc lang="zh">节目中御用评审阿基师与詹姆士，展现精湛料理手艺。另外也邀请艺人到节目中表现厨艺，由阿基师与詹姆士出题评审考验参赛者下厨的基本功，最后请参赛者依主题做出色香味具全的菜色，并由观众上网投票评分。</desc>
@@ -9237,27 +8909,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv065">
     <title lang="zh">台湾1001个故事(普)</title>
-  </programme>
-  <programme start="20261209061700 +0800" stop="20261209070200 +0800" channel="litv-ftv07">
-    <title lang="zh">哈旅游-第39集</title>
-  </programme>
-  <programme start="20261209070200 +0800" stop="20261209072400 +0800" channel="litv-ftv07">
-    <title lang="zh">美凤有约-第5369集</title>
-  </programme>
-  <programme start="20261209072400 +0800" stop="20261209080900 +0800" channel="litv-ftv07">
-    <title lang="zh">GOGOTaiwan-第663集</title>
-  </programme>
-  <programme start="20261209080900 +0800" stop="20261209083100 +0800" channel="litv-ftv07">
-    <title lang="zh">美凤有约-第5363集</title>
-  </programme>
-  <programme start="20261209083100 +0800" stop="20261209091500 +0800" channel="litv-ftv07">
-    <title lang="zh">GOGOTaiwan-第662集</title>
-  </programme>
-  <programme start="20261209091500 +0800" stop="20261209095700 +0800" channel="litv-ftv07">
-    <title lang="zh">GOGOTaiwan-第664集</title>
-  </programme>
-  <programme start="20261209095700 +0800" stop="20261209104300 +0800" channel="litv-ftv07">
-    <title lang="zh">哈旅游-第39集</title>
   </programme>
   <programme start="20261209104300 +0800" stop="20261209110500 +0800" channel="litv-ftv07">
     <title lang="zh">美凤有约-第5369集</title>
@@ -9871,22 +9522,6 @@
   <programme start="20261213225100 +0800" stop="20261213233600 +0800" channel="litv-ftv07">
     <title lang="zh">GOGOTaiwan-第663集</title>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-xinchuang19">
-    <title lang="zh">全民星攻略</title>
-    <desc lang="zh">东森综合台全新益智实境节目，「全民星攻略」，由馆长曾国城担任把关者，考验著每个来挑战九宫格益智游戏艺人明星。想要攻略九宫格关卡，透过创意联想、逻辑推理、理想分析，才有机会获取智慧星币，带走梦幻大奖。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang19">
-    <title lang="zh">健康2.0</title>
-    <desc lang="zh">在节目中，将以各种深入浅出的方式，检测时下流行的健康产品的效用，示范健康烹调与运动方法，并与观众分享照顾家人的健康资讯与心得。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-xinchuang19">
-    <title lang="zh">全民星攻略</title>
-    <desc lang="zh">东森综合台全新益智实境节目，「全民星攻略」，由馆长曾国城担任把关者，考验著每个来挑战九宫格益智游戏艺人明星。想要攻略九宫格关卡，透过创意联想、逻辑推理、理想分析，才有机会获取智慧星币，带走梦幻大奖。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="litv-xinchuang19">
-    <title lang="zh">健康2.0</title>
-    <desc lang="zh">在节目中，将以各种深入浅出的方式，检测时下流行的健康产品的效用，示范健康烹调与运动方法，并与观众分享照顾家人的健康资讯与心得。</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang19">
     <title lang="zh">全民星攻略</title>
     <desc lang="zh">东森综合台全新益智实境节目，「全民星攻略」，由馆长曾国城担任把关者，考验著每个来挑战九宫格益智游戏艺人明星。想要攻略九宫格关卡，透过创意联想、逻辑推理、理想分析，才有机会获取智慧星币，带走梦幻大奖。</desc>
@@ -10269,18 +9904,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="litv-xinchuang19">
     <title lang="zh">全民星攻略</title>
     <desc lang="zh">东森综合台全新益智实境节目，「全民星攻略」，由馆长曾国城担任把关者，考验著每个来挑战九宫格益智游戏艺人明星。想要攻略九宫格关卡，透过创意联想、逻辑推理、理想分析，才有机会获取智慧星币，带走梦幻大奖。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv039">
-    <title lang="zh">健康NO1-156</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv039">
-    <title lang="zh">WTO姐妹会-202601013</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv039">
-    <title lang="zh">同学搞什么鬼-255</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv039">
-    <title lang="zh">故乡好滋味-75</title>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv039">
     <title lang="zh">健康NO1-157</title>
@@ -10705,19 +10328,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv039">
     <title lang="zh">健康NO1-167</title>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv110">
-    <title lang="zh">英伦狗狗秀</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv110">
-    <title lang="zh">宠物大集合</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv110">
-    <title lang="zh">萌宠攻略</title>
-    <desc lang="zh">萌宠攻略是一个介绍宠物大小事、充满爱与欢笑的台湾本土自制动物节目除了超萌动物吸睛外，节目中更有不同类型单元，包括:萌宠御膳房-- 制作及挑选毛宝贝饮食、萌宠玩乐通全台各地宠物友善溜达好去处...</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv110">
-    <title lang="zh">动物园兽医趴趴走</title>
-  </programme>
   <programme start="20261209103000 +0800" stop="20261209113000 +0800" channel="4gtv-4gtv110">
     <title lang="zh">狗狗搜救队</title>
   </programme>
@@ -11116,24 +10726,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv110">
     <title lang="zh">萌宠攻略</title>
     <desc lang="zh">萌宠攻略是一个介绍宠物大小事、充满爱与欢笑的台湾本土自制动物节目除了超萌动物吸睛外，节目中更有不同类型单元，包括:萌宠御膳房-- 制作及挑选毛宝贝饮食、萌宠玩乐通全台各地宠物友善溜达好去处...</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv043">
-    <title lang="zh">奥林P客第 1648 集</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv043">
-    <title lang="zh">恐龙大牧场 III第 12 集</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv043">
-    <title lang="zh">客家戏曲第 1157 集</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv043">
-    <title lang="zh">村民大会-过家尞聊正事第 121 集</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv043">
-    <title lang="zh">福气来了第 86 集</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209105500 +0800" channel="4gtv-4gtv043">
-    <title lang="zh">一家之煮第 485 集</title>
   </programme>
   <programme start="20261209105500 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv043">
     <title lang="zh">学学嘴学学鼻MV时间第 5 集</title>
@@ -11638,24 +11230,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv043">
     <title lang="zh">国际新闻-客观世界第 339 集</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="daystar">
-    <title lang="zh">Reflections</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="daystar">
-    <title lang="zh">Jesus the Healer with Nancy Dufresne</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="daystar">
-    <title lang="zh">Reflections</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="daystar">
-    <title lang="zh">Reflections</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="daystar">
-    <title lang="zh">Reflections</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209103000 +0800" channel="daystar">
-    <title lang="zh">Reflections</title>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="daystar">
     <title lang="zh">Reflections</title>
@@ -12269,27 +11843,6 @@
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="daystar">
     <title lang="zh">Bridging the Gap</title>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv104">
-    <title lang="zh">股市获利王-顾德投顾-何文高分析师</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv104">
-    <title lang="zh">阪田战法-宝得富-顾奎国分析师</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv104">
-    <title lang="zh">股市全攻略-丰银投顾-龚鸿彬分析师</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv104">
-    <title lang="zh">财经资讯</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv104">
-    <title lang="zh">财经资讯</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv104">
-    <title lang="zh">财经资讯</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv104">
-    <title lang="zh">财经资讯</title>
-  </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv104">
     <title lang="zh">财经资讯</title>
   </programme>
@@ -12887,12 +12440,6 @@
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv104">
     <title lang="zh">阪田战法-宝得富-顾奎国分析师</title>
   </programme>
-  <programme start="20261209084700 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv084">
-    <title lang="zh">周三会议预报</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209180000 +0800" channel="4gtv-4gtv084">
-    <title lang="zh">立法院会议直播</title>
-  </programme>
   <programme start="20261209180000 +0800" stop="20261210000000 +0800" channel="4gtv-4gtv084">
     <title lang="zh">当日立法院会议转播</title>
   </programme>
@@ -12962,12 +12509,6 @@
   <programme start="20261213210000 +0800" stop="20261214010000 +0800" channel="4gtv-4gtv084">
     <title lang="zh">本周立法院会议转播</title>
   </programme>
-  <programme start="20261209084700 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv085">
-    <title lang="zh">周三会议预报</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209180000 +0800" channel="4gtv-4gtv085">
-    <title lang="zh">立法院会议直播</title>
-  </programme>
   <programme start="20261209180000 +0800" stop="20261210000000 +0800" channel="4gtv-4gtv085">
     <title lang="zh">当日立法院会议转播</title>
   </programme>
@@ -13036,12 +12577,6 @@
   </programme>
   <programme start="20261213210000 +0800" stop="20261214010000 +0800" channel="4gtv-4gtv085">
     <title lang="zh">本周立法院会议转播</title>
-  </programme>
-  <programme start="20261209072000 +0800" stop="20261209084000 +0800" channel="litv-ftv10">
-    <title lang="zh">少年猎手:贝文顿的野兽(普)</title>
-  </programme>
-  <programme start="20261209084000 +0800" stop="20261209102500 +0800" channel="litv-ftv10">
-    <title lang="zh">逐梦原野(普)</title>
   </programme>
   <programme start="20261209102500 +0800" stop="20261209120000 +0800" channel="litv-ftv10">
     <title lang="zh">迷失在福塞塔(第一集)(普)</title>
@@ -13246,30 +12781,6 @@
   </programme>
   <programme start="20261213215500 +0800" stop="20261213230500 +0800" channel="litv-ftv10">
     <title lang="zh">斯大林格勒战役(辅15)</title>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">Only Live Once</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">The Short List</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">足球明星</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">Chill意生活</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">Only Live Once</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">The Short List</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">足球明星</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv077">
-    <title lang="zh">标志时刻</title>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv077">
     <title lang="zh">Top 20</title>
@@ -13925,9 +13436,6 @@
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv077">
     <title lang="zh">Only Live Once</title>
   </programme>
-  <programme start="20261209072000 +0800" stop="20261209113700 +0800" channel="4gtv-4gtv101">
-    <title lang="zh">115年少年跆拳道 第一场地 6/11赛程(普)</title>
-  </programme>
   <programme start="20261209113700 +0800" stop="20261209130000 +0800" channel="4gtv-4gtv101">
     <title lang="zh">114学年国小软式 季军战 台南归南 vs 竹县中山(普)</title>
   </programme>
@@ -14044,54 +13552,6 @@
   </programme>
   <programme start="20261213214500 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv101">
     <title lang="zh">追日润菁英邀请赛 第三、四回合(普)</title>
-  </programme>
-  <programme start="20261209062700 +0800" stop="20261209063100 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">04005 Photographers Fashion Exposed PHOTOGRAPHER JESUS CORDERO The Making of Fashion Editorial Magazine FallWinter 2016 151125 PMNB NS</title>
-  </programme>
-  <programme start="20261209063100 +0800" stop="20261209065700 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K-POP Dance Sketch 2 02</title>
-  </programme>
-  <programme start="20261209065700 +0800" stop="20261209070100 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">00384 Hair and Make-up Fashion Exposed ELAINE SHOBANJO Exclusive Interview for ShoMya 150817 PMNB</title>
-  </programme>
-  <programme start="20261209070100 +0800" stop="20261209072600 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K-POP Dance Sketch 2 03</title>
-  </programme>
-  <programme start="20261209072600 +0800" stop="20261209072800 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">00631 Swimwear Fashion Exposed WELCOME TO MIAMI Ohini Swim Debut Collection 2016 PMNB</title>
-  </programme>
-  <programme start="20261209072800 +0800" stop="20261209075300 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K-POP Dance Sketch 2 04</title>
-  </programme>
-  <programme start="20261209075300 +0800" stop="20261209075600 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">00948 Swimwear Fashion Exposed INDAH SwimMiami Collections 2016 150904 PMNB</title>
-  </programme>
-  <programme start="20261209075600 +0800" stop="20261209082100 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K-POP Dance Sketch 2 05</title>
-  </programme>
-  <programme start="20261209082100 +0800" stop="20261209082400 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">00249 Lingerie Fashion Exposed AMULLETTE New Lingerie Collection 2015 150826 Rev PMNB for midnight only</title>
-  </programme>
-  <programme start="20261209082400 +0800" stop="20261209084700 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K POP DANCE ACADEMY 01</title>
-  </programme>
-  <programme start="20261209084700 +0800" stop="20261209085000 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">04455 Lingerie Fashion Exposed TRIUMPH Singapore JewelFest 2015 151204 PMNB</title>
-  </programme>
-  <programme start="20261209085000 +0800" stop="20261209091300 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K POP DANCE ACADEMY 02</title>
-  </programme>
-  <programme start="20261209091300 +0800" stop="20261209091600 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">00942 Swimwear Fashion Exposed FRANKIES BIKINIS SwimMiami 2016 Collections 150904 PMNB</title>
-  </programme>
-  <programme start="20261209091600 +0800" stop="20261209093900 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K POP DANCE ACADEMY 03</title>
-  </programme>
-  <programme start="20261209093900 +0800" stop="20261209094200 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">01929 Models Fashion Exposed Jesica Motes Exclusive Interview 151001 PMNB</title>
-  </programme>
-  <programme start="20261209094200 +0800" stop="20261209100500 +0800" channel="4gtv-4gtv014">
-    <title lang="zh">K POP DANCE ACADEMY 04</title>
   </programme>
   <programme start="20261209100500 +0800" stop="20261209100700 +0800" channel="4gtv-4gtv014">
     <title lang="zh">00388 Swimwear Fashion Exposed FILTHY HAANZ Swimmiami 2016 Collections 150827 Rev PMNB</title>
@@ -15467,22 +14927,6 @@
   <programme start="20261213224500 +0800" stop="20261213230700 +0800" channel="4gtv-4gtv014">
     <title lang="zh">K POP DANCE ACADEMY 06</title>
   </programme>
-  <programme start="20261209073000 +0800" stop="20261209074500 +0800" channel="4gtv-4gtv053">
-    <title lang="zh">超级玩家：TotalBiscuit</title>
-  </programme>
-  <programme start="20261209074500 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv053">
-    <title lang="zh">超级玩家</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv053">
-    <title lang="zh">话不多说，玩游戏：玛利欧 路易吉RPG 兄弟齐航</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv053">
-    <title lang="zh">游戏源起</title>
-    <desc lang="zh">游戏源起透过深入介绍，带您了解不同的游戏由来与渊源。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv053">
-    <title lang="zh">电玩之初：双影奇境</title>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209123000 +0800" channel="4gtv-4gtv053">
     <title lang="zh">话不多说，玩游戏：AI LIMIT 无限机兵</title>
   </programme>
@@ -15886,18 +15330,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv053">
     <title lang="zh">骰子时代：回到过去</title>
-  </programme>
-  <programme start="20261209064800 +0800" stop="20261209074300 +0800" channel="4gtv-4gtv070">
-    <title lang="zh">大脑的奥秘</title>
-  </programme>
-  <programme start="20261209074300 +0800" stop="20261209084200 +0800" channel="4gtv-4gtv070">
-    <title lang="zh">马雷马：义大利的野性之地</title>
-  </programme>
-  <programme start="20261209084200 +0800" stop="20261209094100 +0800" channel="4gtv-4gtv070">
-    <title lang="zh">马雷马：义大利的野性之地</title>
-  </programme>
-  <programme start="20261209094100 +0800" stop="20261209103600 +0800" channel="4gtv-4gtv070">
-    <title lang="zh">Destination Wild：荒野极地</title>
   </programme>
   <programme start="20261209103600 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv070">
     <title lang="zh">潮服交易员</title>
@@ -16440,12 +15872,6 @@
   <programme start="20261213225000 +0800" stop="20261213231700 +0800" channel="4gtv-4gtv070">
     <title lang="zh">未知路途-印度</title>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv082">
-    <title lang="zh">新鲜发行</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209140000 +0800" channel="4gtv-4gtv082">
-    <title lang="zh">TRACE之声</title>
-  </programme>
   <programme start="20261209140000 +0800" stop="20261209200000 +0800" channel="4gtv-4gtv082">
     <title lang="zh">都会情调</title>
   </programme>
@@ -16595,15 +16021,6 @@
   </programme>
   <programme start="20261213220000 +0800" stop="20261214020000 +0800" channel="4gtv-4gtv082">
     <title lang="zh">周末情调</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209081900 +0800" channel="4gtv-4gtv083">
-    <title lang="zh">音乐会/拜鲁特音乐节:男高音Daniel Behle和科隆协奏团</title>
-  </programme>
-  <programme start="20261209081900 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv083">
-    <title lang="zh">InterMezzo 爱乐间奏</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209103500 +0800" channel="4gtv-4gtv083">
-    <title lang="zh">艺术舞蹈/英格兰国家芭蕾舞团:《吉赛儿》Akram Kahn编舞</title>
   </programme>
   <programme start="20261209103500 +0800" stop="20261209121300 +0800" channel="4gtv-4gtv083">
     <title lang="zh">艺术舞蹈/英格兰国家芭蕾舞团:《胡桃钳》</title>
@@ -16841,19 +16258,6 @@
   </programme>
   <programme start="20261213224400 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv083">
     <title lang="zh">音乐会/Christoph Eschenbach指挥柏林音乐厅管弦乐团:赛依第2号小提琴管弦乐协奏曲与巴尔托克管弦乐协奏曲</title>
-  </programme>
-  <programme start="20261209073900 +0800" stop="20261209080700 +0800" channel="4gtv-4gtv059">
-    <title lang="zh">魏拉-罗伯士：第一号弦乐四重奏</title>
-  </programme>
-  <programme start="20261209080700 +0800" stop="20261209084400 +0800" channel="4gtv-4gtv059">
-    <title lang="zh">孟德尔颂：小提琴协奏曲</title>
-    <desc lang="zh">韩国小提琴天后郑京和与萧提爵士指挥芝加哥交响乐团合作。录制于1979年的芝加哥音乐厅。1970~80年代，郑京和是当时叱咤风云的小提琴家。萧提爵士在1969年获聘担任芝加哥交响乐团的音乐总监，在位长达22年。对于提升乐团的国际知名度与地位，贡献卓著。</desc>
-  </programme>
-  <programme start="20261209084400 +0800" stop="20261209094600 +0800" channel="4gtv-4gtv059">
-    <title lang="zh">柯林‧戴维斯爵士─其人与其音</title>
-  </programme>
-  <programme start="20261209094600 +0800" stop="20261209105300 +0800" channel="4gtv-4gtv059">
-    <title lang="zh">达‧卡瑟尔塔与菲利波托─精致与甜美</title>
   </programme>
   <programme start="20261209105300 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv059">
     <title lang="zh">贝多芬：第一、十四与卅二号钢琴奏鸣曲</title>
@@ -17197,37 +16601,6 @@
   </programme>
   <programme start="20261213220300 +0800" stop="20261213233300 +0800" channel="4gtv-4gtv059">
     <title lang="zh">图鲁斯-罗特列克</title>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209065000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">K-ARTS ARTISTS(普)</title>
-  </programme>
-  <programme start="20261209065000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">HERITAGE WALKS WITH LITTLE FRIEND(普)</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">MOO NO PLAN(普)</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209075000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">K-CULTURE MINUTES: K-MARKET(普)</title>
-  </programme>
-  <programme start="20261209075000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">HELLO, K-HERITAGE(普)</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">Arirang Special</title>
-    <desc lang="zh">The center of inland Korea that is becoming the leading tourist destination for its outstanding scenery and various cultural events - North Chungcheong Province!</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">COUNTRYSIDE ESCAPE(普)</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">NEW DAY AT ARIRANG(普)</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">NEWS GENERATION [L](普)</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv079">
-    <title lang="zh">CULTURE CRUNCH [L](普)</title>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209113000 +0800" channel="4gtv-4gtv079">
     <title lang="zh">ARIRANG NEWS 12:00(普)</title>
@@ -17953,24 +17326,6 @@
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv079">
     <title lang="zh">COUNTRYSIDE ESCAPE(普)</title>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv016">
-    <title lang="zh">K-POP 舞步大揭密  (5)(普)-5</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv016">
-    <title lang="zh">K-POP 舞步大揭密  (6)(普)-6</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209085000 +0800" channel="4gtv-4gtv016">
-    <title lang="zh">韩国综艺精选(普)</title>
-  </programme>
-  <programme start="20261209085000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv016">
-    <title lang="zh">哈烧艺人  (Park Bogum)(普)-Park Bogum</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv016">
-    <title lang="zh">美食之路  (21)(普)-21</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209113500 +0800" channel="4gtv-4gtv016">
-    <title lang="zh">超人回来了  (36_Xmas)(普)-36_Xmas</title>
-  </programme>
   <programme start="20261209113500 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv016">
     <title lang="zh">K-POP 传奇歌王争霸战  (3)(普)-3</title>
   </programme>
@@ -18472,22 +17827,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv016">
     <title lang="zh">全民星攻略  (18)(普)-18</title>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv080">
-    <title lang="zh">pito pitju mpitu’7个为什么?(普)</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv080">
-    <title lang="zh">Ita看世界(普)</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv080">
-    <title lang="zh">族语新闻</title>
-    <desc lang="zh">由各族语主播将当天属于各族群的新闻内容、重大新闻事件重制，并在编定固定时段播出，养成各族群阅听众固定收视的习惯。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv080">
-    <title lang="zh">Kari Snruwan纪时光新春特辑【首】(普)</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv080">
-    <title lang="zh">zalan‧见识南岛(普)</title>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv080">
     <title lang="zh">族语新闻【首】(普)</title>
   </programme>
@@ -18928,72 +18267,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv080">
     <title lang="zh">原视晚安报新闻(普)</title>
-  </programme>
-  <programme start="20261209062400 +0800" stop="20261209063300 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">小小爱因斯坦：新经典第2季－手语初体验：家庭篇(普)</title>
-  </programme>
-  <programme start="20261209063300 +0800" stop="20261209064800 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">平博士密码－人类同胞，第1部(普)</title>
-  </programme>
-  <programme start="20261209064800 +0800" stop="20261209065100 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">那天亨利遇到…－那天亨利遇到…萨克斯风(普)</title>
-  </programme>
-  <programme start="20261209065100 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">那天亨利遇到…－那天亨利遇到…战车(普)</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209072100 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">动物大使馆－国王企鹅(普)</title>
-  </programme>
-  <programme start="20261209072100 +0800" stop="20261209074500 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">动物大使馆－乌龟菲德莉卡(普)</title>
-  </programme>
-  <programme start="20261209074500 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">留校察看大冒险－旧道路(普)</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209080900 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">动物电视台－大西洋鲑(普)</title>
-  </programme>
-  <programme start="20261209080900 +0800" stop="20261209082100 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">动物电视台－狐狸(普)</title>
-  </programme>
-  <programme start="20261209082100 +0800" stop="20261209082400 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">神奇小百科－太空的声因为何？(普)</title>
-  </programme>
-  <programme start="20261209082400 +0800" stop="20261209083300 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">小小爱因斯坦：小沙坑－召唤冰雹(普)</title>
-  </programme>
-  <programme start="20261209083300 +0800" stop="20261209084500 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">小小爱因斯坦：新经典第2季－小小爱因斯坦：一起上学去(普)</title>
-  </programme>
-  <programme start="20261209084500 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">优可－优可公园里的牛仔(普)</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209090900 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">小小爱因斯坦：海洋探险家第2季－一起来探索：跟箱鲀一起辨认形状(普)</title>
-  </programme>
-  <programme start="20261209090900 +0800" stop="20261209091500 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">宇宙探险趣－鱼塘(普)</title>
-  </programme>
-  <programme start="20261209091500 +0800" stop="20261209092100 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">宇宙探险趣－水坝(普)</title>
-  </programme>
-  <programme start="20261209092100 +0800" stop="20261209092400 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">达文西科技学习中心－排序(普)</title>
-  </programme>
-  <programme start="20261209092400 +0800" stop="20261209093300 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">柔伊与麦洛的世界之旅－摩洛哥之旅(普)</title>
-  </programme>
-  <programme start="20261209093300 +0800" stop="20261209093900 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">柔伊与麦洛的世界之旅－奈及利亚之旅(普)</title>
-  </programme>
-  <programme start="20261209093900 +0800" stop="20261209095400 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">柔伊与麦洛的世界之旅－中国之旅(普)</title>
-  </programme>
-  <programme start="20261209095400 +0800" stop="20261209095700 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">小猫头鹰奥利－羽毛(普)</title>
-  </programme>
-  <programme start="20261209095700 +0800" stop="20261209100300 +0800" channel="4gtv-4gtv018">
-    <title lang="zh">梵狗－香蕉小鸭(普)</title>
   </programme>
   <programme start="20261209100300 +0800" stop="20261209100900 +0800" channel="4gtv-4gtv018">
     <title lang="zh">梵狗－大海上的香蕉马(普)</title>
@@ -20198,38 +19471,6 @@
   <programme start="20261213223900 +0800" stop="20261213230900 +0800" channel="4gtv-4gtv018">
     <title lang="zh">小小兽医－艰难的挑战(普)</title>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">猫头鹰探险队</title>
-    <desc lang="zh">猫头鹰探险队出发了，三只可爱的猫头鹰，每天要面对各种挑战。但是友谊和团队合作，就能战胜一切。全英语发音卡通，小朋友学习英语的好伙伴！</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">大眼萌娃</title>
-    <desc lang="zh">在这个系列影片中，你会发现许多寓教于乐的儿童活动。孩子们将和一群你见过的最可爱的小伙伴一起学习形状、颜色、字母、数字和动物。</desc>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">大眼萌娃</title>
-    <desc lang="zh">在这个系列影片中，你会发现许多寓教于乐的儿童活动。孩子们将和一群你见过的最可爱的小伙伴一起学习形状、颜色、字母、数字和动物。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">可爱琪琪</title>
-    <desc lang="zh">一部寓教于乐的优质韩国卡通。小琪是一位好奇心强、喜爱冒险的活泼小女孩，平时爱到处走动发觉新事务，遇到艰难的任务，决不逃避积极承担，并热爱帮助朋友，如此可爱的小琪是如何解决大家的问题呢?</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">可爱琪琪</title>
-    <desc lang="zh">一部寓教于乐的优质韩国卡通。小琪是一位好奇心强、喜爱冒险的活泼小女孩，平时爱到处走动发觉新事务，遇到艰难的任务，决不逃避积极承担，并热爱帮助朋友，如此可爱的小琪是如何解决大家的问题呢?</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">PORORO</title>
-    <desc lang="zh">一只充满好奇心的小企鹅-Pororo，因为喜欢尝试新的事物，且用尽方法了解它们，进而惹来许多小麻烦，但在尝试新事物的过程中也为大家带来无限欢乐。</desc>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">PORORO</title>
-    <desc lang="zh">一只充满好奇心的小企鹅-Pororo，因为喜欢尝试新的事物，且用尽方法了解它们，进而惹来许多小麻烦，但在尝试新事物的过程中也为大家带来无限欢乐。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="litv-xinchuang20">
-    <title lang="zh">可可蒙</title>
-    <desc lang="zh">可可蒙是一只由香肠变成的猴子。故事背景设定在神奇的冰箱世界中，透过欢乐的探险与互动，教导孩子社交技巧与生活常识。</desc>
-  </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="litv-xinchuang20">
     <title lang="zh">可可蒙</title>
     <desc lang="zh">可可蒙是一只由香肠变成的猴子。故事背景设定在神奇的冰箱世界中，透过欢乐的探险与互动，教导孩子社交技巧与生活常识。</desc>
@@ -21077,31 +20318,6 @@
     <title lang="zh">桌游新乐园</title>
     <desc lang="zh">「桌游新乐园，一起去探险」，各位小朋友们，准备好跟著探险队长小龙哥哥、乐园精灵小华姐姐，一起玩桌游找宝藏了吗？！各种新奇古怪的桌游关卡，不仅有趣好玩，还能提升自我能力喔！事不宜迟，快跟著龙华探险队一起来「玩桌游，练技能」啰！</desc>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">保龄球少女！(普)</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">机甲战龙2(普)</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">机甲战龙2(普)</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">黏土变变乐(普)</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">黏土变变乐(普)</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">哞哞橘牛家族(普)</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">顽皮豹</title>
-    <desc lang="zh">聪明、机智、幽默又调皮的粉红顽皮豹来啰！有著绅士风度的顽皮豹，身体活像一条腊肠，弯弯曲曲、细细长长，脑袋里却不时盘算著雕虫小技。粉红豹在片中近似默剧的演出，与朗朗上口的旋律，打破语言的隔阂，将带给所有的大人与小孩无限的欢乐。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv057">
-    <title lang="zh">神明渴求著游戏。(普)</title>
-  </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv057">
     <title lang="zh">神明渴求著游戏。(普)</title>
   </programme>
@@ -21700,32 +20916,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv057">
     <title lang="zh">刑警x战士美少女</title>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">偶像X战士美少女</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">刑警x战士美少女</title>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">刑警x战士美少女</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">华Doll</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">华Doll</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">喜喜公主</title>
-    <desc lang="zh">十五岁半的伊莉莎白虽然她长得和一般女孩一样，但她是个不食人间烟火的公主，大家称她为喜喜。有一天，皇帝的母亲要喜喜的姊姊嫁给她儿子，皇帝却迷上了当时也在场的喜喜，就这么展开一段轰轰烈烈的爱情故事。喜喜夹在家乡帕萨霍森城堡和美泉宫之间难以抉择，又无法遵从宫廷内的规矩博取婆婆欢心。</desc>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">喜喜公主</title>
-    <desc lang="zh">十五岁半的伊莉莎白虽然她长得和一般女孩一样，但她是个不食人间烟火的公主，大家称她为喜喜。有一天，皇帝的母亲要喜喜的姊姊嫁给她儿子，皇帝却迷上了当时也在场的喜喜，就这么展开一段轰轰烈烈的爱情故事。喜喜夹在家乡帕萨霍森城堡和美泉宫之间难以抉择，又无法遵从宫廷内的规矩博取婆婆欢心。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv044">
-    <title lang="zh">动物发明家</title>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv044">
     <title lang="zh">动物发明家</title>
@@ -22348,82 +21538,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv044">
     <title lang="zh">月刊妄想科学</title>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209064500 +0800" channel="litv-xinchuang01">
-    <title lang="zh">异想天开木瓜岛</title>
-    <desc lang="zh">欢迎来到木瓜岛！这是一个与世隔绝的地方，有著独特又古怪的传统，木瓜岛的每个孩子都有小牛看护者，除了一个不知怎么来到岛上的孩子－－卡库佩，经过种种努力，终于得到一只神经质的小牛苏格拉底。而这对特别的搭档，将会挑战木瓜岛的传统……</desc>
-  </programme>
-  <programme start="20261209064500 +0800" stop="20261209070000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">异想天开木瓜岛</title>
-    <desc lang="zh">欢迎来到木瓜岛！这是一个与世隔绝的地方，有著独特又古怪的传统，木瓜岛的每个孩子都有小牛看护者，除了一个不知怎么来到岛上的孩子－－卡库佩，经过种种努力，终于得到一只神经质的小牛苏格拉底。而这对特别的搭档，将会挑战木瓜岛的传统……</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209071000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">淘气鼠兄弟</title>
-    <desc lang="zh">小唐是一只拟人化的粉红色小狗，与莫图、兰布、乔图三只鼠兄弟合住一个房子。小唐时常被老鼠们惹恼，吵吵闹闹的生活让相看两厌的他们会产生什么火花呢</desc>
-  </programme>
-  <programme start="20261209071000 +0800" stop="20261209072000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">淘气鼠兄弟</title>
-    <desc lang="zh">小唐是一只拟人化的粉红色小狗，与莫图、兰布、乔图三只鼠兄弟合住一个房子。小唐时常被老鼠们惹恼，吵吵闹闹的生活让相看两厌的他们会产生什么火花呢</desc>
-  </programme>
-  <programme start="20261209072000 +0800" stop="20261209073000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">淘气鼠兄弟</title>
-    <desc lang="zh">小唐是一只拟人化的粉红色小狗，与莫图、兰布、乔图三只鼠兄弟合住一个房子。小唐时常被老鼠们惹恼，吵吵闹闹的生活让相看两厌的他们会产生什么火花呢</desc>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209074000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">淘气鼠兄弟</title>
-    <desc lang="zh">小唐是一只拟人化的粉红色小狗，与莫图、兰布、乔图三只鼠兄弟合住一个房子。小唐时常被老鼠们惹恼，吵吵闹闹的生活让相看两厌的他们会产生什么火花呢</desc>
-  </programme>
-  <programme start="20261209074000 +0800" stop="20261209075000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">淘气鼠兄弟</title>
-    <desc lang="zh">小唐是一只拟人化的粉红色小狗，与莫图、兰布、乔图三只鼠兄弟合住一个房子。小唐时常被老鼠们惹恼，吵吵闹闹的生活让相看两厌的他们会产生什么火花呢</desc>
-  </programme>
-  <programme start="20261209075000 +0800" stop="20261209080000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">淘气鼠兄弟</title>
-    <desc lang="zh">小唐是一只拟人化的粉红色小狗，与莫图、兰布、乔图三只鼠兄弟合住一个房子。小唐时常被老鼠们惹恼，吵吵闹闹的生活让相看两厌的他们会产生什么火花呢</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209081000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">小浣熊ABC</title>
-    <desc lang="zh">七只顽皮又好奇的浣熊住在一个音乐盒里，这个音乐盒是它们的游乐场。在每一集中，他们一起游戏、学习、探索世界各种有趣的事物，还教导新的英文单字。</desc>
-  </programme>
-  <programme start="20261209081000 +0800" stop="20261209082000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">小浣熊ABC</title>
-    <desc lang="zh">七只顽皮又好奇的浣熊住在一个音乐盒里，这个音乐盒是它们的游乐场。在每一集中，他们一起游戏、学习、探索世界各种有趣的事物，还教导新的英文单字。</desc>
-  </programme>
-  <programme start="20261209082000 +0800" stop="20261209083000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">小浣熊ABC</title>
-    <desc lang="zh">七只顽皮又好奇的浣熊住在一个音乐盒里，这个音乐盒是它们的游乐场。在每一集中，他们一起游戏、学习、探索世界各种有趣的事物，还教导新的英文单字。</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209084000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">小浣熊ABC</title>
-    <desc lang="zh">七只顽皮又好奇的浣熊住在一个音乐盒里，这个音乐盒是它们的游乐场。在每一集中，他们一起游戏、学习、探索世界各种有趣的事物，还教导新的英文单字。</desc>
-  </programme>
-  <programme start="20261209084000 +0800" stop="20261209085000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">小浣熊ABC</title>
-    <desc lang="zh">七只顽皮又好奇的浣熊住在一个音乐盒里，这个音乐盒是它们的游乐场。在每一集中，他们一起游戏、学习、探索世界各种有趣的事物，还教导新的英文单字。</desc>
-  </programme>
-  <programme start="20261209085000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">小浣熊ABC</title>
-    <desc lang="zh">七只顽皮又好奇的浣熊住在一个音乐盒里，这个音乐盒是它们的游乐场。在每一集中，他们一起游戏、学习、探索世界各种有趣的事物，还教导新的英文单字。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209091500 +0800" channel="litv-xinchuang01">
-    <title lang="zh">异想天开木瓜岛</title>
-    <desc lang="zh">欢迎来到木瓜岛！这是一个与世隔绝的地方，有著独特又古怪的传统，木瓜岛的每个孩子都有小牛看护者，除了一个不知怎么来到岛上的孩子－－卡库佩，经过种种努力，终于得到一只神经质的小牛苏格拉底。而这对特别的搭档，将会挑战木瓜岛的传统……</desc>
-  </programme>
-  <programme start="20261209091500 +0800" stop="20261209093000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">异想天开木瓜岛</title>
-    <desc lang="zh">欢迎来到木瓜岛！这是一个与世隔绝的地方，有著独特又古怪的传统，木瓜岛的每个孩子都有小牛看护者，除了一个不知怎么来到岛上的孩子－－卡库佩，经过种种努力，终于得到一只神经质的小牛苏格拉底。而这对特别的搭档，将会挑战木瓜岛的传统……</desc>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209094500 +0800" channel="litv-xinchuang01">
-    <title lang="zh">异想天开木瓜岛</title>
-    <desc lang="zh">欢迎来到木瓜岛！这是一个与世隔绝的地方，有著独特又古怪的传统，木瓜岛的每个孩子都有小牛看护者，除了一个不知怎么来到岛上的孩子－－卡库佩，经过种种努力，终于得到一只神经质的小牛苏格拉底。而这对特别的搭档，将会挑战木瓜岛的传统……</desc>
-  </programme>
-  <programme start="20261209094500 +0800" stop="20261209100000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">异想天开木瓜岛</title>
-    <desc lang="zh">欢迎来到木瓜岛！这是一个与世隔绝的地方，有著独特又古怪的传统，木瓜岛的每个孩子都有小牛看护者，除了一个不知怎么来到岛上的孩子－－卡库佩，经过种种努力，终于得到一只神经质的小牛苏格拉底。而这对特别的搭档，将会挑战木瓜岛的传统……</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209101000 +0800" channel="litv-xinchuang01">
-    <title lang="zh">淘气鼠兄弟</title>
-    <desc lang="zh">小唐是一只拟人化的粉红色小狗，与莫图、兰布、乔图三只鼠兄弟合住一个房子。小唐时常被老鼠们惹恼，吵吵闹闹的生活让相看两厌的他们会产生什么火花呢</desc>
   </programme>
   <programme start="20261209101000 +0800" stop="20261209102000 +0800" channel="litv-xinchuang01">
     <title lang="zh">淘气鼠兄弟</title>
@@ -24685,12 +23799,6 @@
     <title lang="zh">蜂蜜山丘事件簿</title>
     <desc lang="zh">位于海边的蜂蜜山丘是个友好的社区，但常常发生神秘且无法解释的事件，幸好有天才侦探猫头鹰索菲，和她年轻的助手松鼠奇普，针对所有大大小小的事件展开调查！</desc>
   </programme>
-  <programme start="20261209074700 +0800" stop="20261209091900 +0800" channel="4gtv-4gtv004">
-    <title lang="zh">综艺大集合-第1137集</title>
-  </programme>
-  <programme start="20261209091900 +0800" stop="20261209105200 +0800" channel="4gtv-4gtv004">
-    <title lang="zh">超级冰冰秀-第96集</title>
-  </programme>
   <programme start="20261209105200 +0800" stop="20261209113900 +0800" channel="4gtv-4gtv004">
     <title lang="zh">综艺新时代-第368集</title>
   </programme>
@@ -24924,18 +24032,6 @@
   </programme>
   <programme start="20261213221400 +0800" stop="20261213234500 +0800" channel="4gtv-4gtv004">
     <title lang="zh">超级冰冰秀-第2集</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-fast1223">
-    <title lang="zh">全民星攻略 #481_居家完美体能专家</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-fast1223">
-    <title lang="zh">医师好辣 #1346_病患脑雾状况有够多，医师怎破解？！</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-fast1223">
-    <title lang="zh">综艺新时代 #332_篮篮 文绮惨遭口水洗礼！杨绣惠被当众强吻！韩国乐园玩到失控！杨绣惠为15万失去理智 冰上竞速全员翻车</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209120000 +0800" channel="litv-fast1223">
-    <title lang="zh">黄金传奇 #50_冲绳(一) 冲绳市区</title>
   </programme>
   <programme start="20261209120000 +0800" stop="20261209130000 +0800" channel="litv-fast1223">
     <title lang="zh">请问今晚住谁家 #35_【苗栗泰安】毛巾变天鹅？！李李仁温升豪巧手助求婚！</title>
@@ -25215,22 +24311,6 @@
   </programme>
   <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="litv-fast1223">
     <title lang="zh">综艺大集合 #743_南投 草屯</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv076">
-    <title lang="zh">王子的移动城堡</title>
-    <desc lang="zh">以介绍露营车旅游行程的节目，第二季将加入新的元素，还邀请混血名模Akemi与锦荣一同主持。带观众深度了解当地文化，随当地农民进入他们的生活，并体验他们的日常工作，快跟著锦荣与Akemi一起开著露营车去旅行！</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv076">
-    <title lang="zh">33厨房</title>
-    <desc lang="zh">电影圈的大明星林美秀首度跨足综艺接主持棒，即将大展厨艺与观众们一起美味上菜！</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv076">
-    <title lang="zh">融融历险记</title>
-    <desc lang="zh">《融融历险记 Ben’s Adventure》的创办人Ben，立志前往那些没有人要去的地方。走过五大洲75余国，喜欢拍影片更爱与当地人交流，因为这才是旅行真正的意义。「旅行的意义是什么？」旅行的意义，看不同的风景，认识不同的人，领略不同的美好，让你觉得世界那么大。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv076">
-    <title lang="zh">嗨 Let's Go</title>
-    <desc lang="zh">旅行该怎么玩呢？有人喜欢吃美食、看风景、体验人文与历史；也有人只想疯血拼、追潮流、享奢华；更有人爱自然、爱冒险，当起背包客最逍遥！其实，无论哪种旅游方式和玩法，只要懂门道，都能玩出最精彩！</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv076">
     <title lang="zh">嗨 Let's Go</title>
@@ -25668,22 +24748,6 @@
     <title lang="zh">嗨 Let's Go</title>
     <desc lang="zh">旅行该怎么玩呢？有人喜欢吃美食、看风景、体验人文与历史；也有人只想疯血拼、追潮流、享奢华；更有人爱自然、爱冒险，当起背包客最逍遥！其实，无论哪种旅游方式和玩法，只要懂门道，都能玩出最精彩！</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv109">
-    <title lang="zh">中天新闻 中天晨报</title>
-    <desc lang="zh">每天早晨时段，由早报主播与您一起读报，看遍天下事。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv109">
-    <title lang="zh">中天新闻 中天晨报</title>
-    <desc lang="zh">每天早晨时段，由早报主播与您一起读报，看遍天下事。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv109">
-    <title lang="zh">中天新闻 0900整点新闻</title>
-    <desc lang="zh">每日上午九点，中天新闻带给你最即时、最完整、最专业的新闻报导。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv109">
-    <title lang="zh">MIT台湾志</title>
-    <desc lang="zh">《MIT台湾志》以发现台湾、写真台湾、纪录台湾为主旨，走遍台湾的每寸土地，介绍台湾的人文环境、大自然地理等…</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv109">
     <title lang="zh">小明星大跟班</title>
     <desc lang="zh">本土天王吴宗宪与女儿吴姗儒（Sandy）搭档主持，每集邀请来宾畅谈演艺圈大小事，父女档联手笑果十足，老梗搭上新世代，最新组合强势登场！</desc>
@@ -26087,22 +25151,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv109">
     <title lang="zh">金牌特派</title>
     <desc lang="zh">由主播金汝鑫主持的新闻专题报导节目，内容涵盖黑帮角头、诈骗事件、社会悬案、刑案纪录、民俗信仰，以及死囚、死刑与重大司法故事，带你快速掌握事件脉络与话题焦点。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-xinchuang18">
-    <title lang="zh">水浒传</title>
-    <desc lang="zh">中国古典四大名著改编。一百零八条好汉，各有各的本领，各有各的性格。齐聚梁山，杀贪官、除恶霸、劫富济贫、替天行道、威震四方！</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang18">
-    <title lang="zh">海市蜃楼</title>
-    <desc lang="zh">登州城上空常现神秘蜃景，女捉刀人曾倩携弟曾信押犯途经，因揭下 「侠盗」 夜魈的通缉令，意外卷入风波。城内怪事频传，为调查此事，曾倩与智谋过人的曹晟、身份成谜的夜魈，以及骄横却有绝技的谢景棠等人被迫联手，揭开这场围绕蜃楼的奇幻迷局。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-xinchuang18">
-    <title lang="zh">海市蜃楼</title>
-    <desc lang="zh">登州城上空常现神秘蜃景，女捉刀人曾倩携弟曾信押犯途经，因揭下 「侠盗」 夜魈的通缉令，意外卷入风波。城内怪事频传，为调查此事，曾倩与智谋过人的曹晟、身份成谜的夜魈，以及骄横却有绝技的谢景棠等人被迫联手，揭开这场围绕蜃楼的奇幻迷局。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="litv-xinchuang18">
-    <title lang="zh">九州缥缈录</title>
-    <desc lang="zh">到东陆为质的北陆世子吕归尘（刘昊然）结识没落贵族庶长子姬野（陈若轩）与来此避难的羽族公主羽然（宋祖儿），处境类似的三人相互扶持，建立起革命友谊。离国霸主赢无翳挟天子以令诸侯，三人追随一代忠将息衍的正义之师，奋战建立新王朝…</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang18">
     <title lang="zh">九州缥缈录</title>
@@ -26539,25 +25587,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="litv-xinchuang18">
     <title lang="zh">乾隆王朝</title>
     <desc lang="zh">乾隆王朝是清代盛极而衰的转折点。乾隆皇帝虽然缔造了十全武功，但死后不过四十年就爆发鸦片战争，一向自许为天朝的大清帝国竟不堪一击，其原因为何？本剧由焦晃、卢燕、陈瑞、左小青主演。</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv003">
-    <title lang="zh">美凤有约(E5360)</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv003">
-    <title lang="zh">民视七点晨间新闻</title>
-    <desc lang="zh">民视新闻坚持内容公正、报导深入、关怀在地，期望获得民众信赖与肯定。由多名优秀主播播报，为您带来即时新闻。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv003">
-    <title lang="zh">消费高手(E8015)</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv003">
-    <title lang="zh">富贵在天(E26)</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv003">
-    <title lang="zh">美凤有约(E5380)</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv003">
-    <title lang="zh">消费高手(E8031)</title>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv003">
     <title lang="zh">美凤有约(E5394)</title>
@@ -27011,24 +26040,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv003">
     <title lang="zh">爱(E100)</title>
-  </programme>
-  <programme start="20261209064000 +0800" stop="20261209072000 +0800" channel="4gtv-4gtv102">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209072000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv102">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209084000 +0800" channel="4gtv-4gtv102">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209084000 +0800" stop="20261209092000 +0800" channel="4gtv-4gtv102">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
-  </programme>
-  <programme start="20261209092000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv102">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209104000 +0800" channel="4gtv-4gtv102">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
   </programme>
   <programme start="20261209104000 +0800" stop="20261209112000 +0800" channel="4gtv-4gtv102">
     <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
@@ -27519,15 +26530,6 @@
   <programme start="20261213224000 +0800" stop="20261213232000 +0800" channel="4gtv-4gtv102">
     <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
   </programme>
-  <programme start="20261209063500 +0800" stop="20261209081400 +0800" channel="litv-ftv09">
-    <title lang="zh">豆腐妈妈-第233集</title>
-  </programme>
-  <programme start="20261209081400 +0800" stop="20261209083800 +0800" channel="litv-ftv09">
-    <title lang="zh">实习医师斗格-第185集</title>
-  </programme>
-  <programme start="20261209083800 +0800" stop="20261209103300 +0800" channel="litv-ftv09">
-    <title lang="zh">风水世家-第330集</title>
-  </programme>
   <programme start="20261209103300 +0800" stop="20261209105400 +0800" channel="litv-ftv09">
     <title lang="zh">我的老师叫小贺-第331集</title>
   </programme>
@@ -27803,22 +26805,6 @@
   </programme>
   <programme start="20261213223300 +0800" stop="20261213230400 +0800" channel="litv-ftv09">
     <title lang="zh">父与子-第153集</title>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-xinchuang12">
-    <title lang="zh">双轨</title>
-    <desc lang="zh">姜暮9岁前是被家人宠在手心的小女孩，靳朝是天之骄子的哥哥。那年父母离婚，两人命运自此走上双轨，爸爸和哥哥移居泰国，成为地下赛车与拳场中的修车工。多年后，19岁的姜暮得知哥哥是被领养的秘密，瞒著所有人独自飞往泰国。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang12">
-    <title lang="zh">汉摩拉比小姐</title>
-    <desc lang="zh">郭正焕导演与原著小说作者文裕皙法官合作的职场剧。讲述希望透过法庭保护弱者的新人法官朴车伍琳（高雅罗）、坚守原则的菁英法官林正直（金明洙）及现实主义法官韩世尚（成东镒），三个不同性格的法官组成的司法裁判部所发生的故事。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-xinchuang12">
-    <title lang="zh">红天机</title>
-    <desc lang="zh">架空韩国历史剧。御容画师之女红天机（金裕贞）是命定拥有神力的天才画工，出生时因魔王诅咒而失明，后来又意外复明。她与贵族出身拥有唤水灵力的书文观主簿河览（安孝燮）有命定缘份，但热爱艺术的三王子李律（孔明）却也爱上了她…</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="litv-xinchuang12">
-    <title lang="zh">红天机</title>
-    <desc lang="zh">架空韩国历史剧。御容画师之女红天机（金裕贞）是命定拥有神力的天才画工，出生时因魔王诅咒而失明，后来又意外复明。她与贵族出身拥有唤水灵力的书文观主簿河览（安孝燮）有命定缘份，但热爱艺术的三王子李律（孔明）却也爱上了她…</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang12">
     <title lang="zh">风起西州</title>
@@ -28272,22 +27258,6 @@
     <title lang="zh">整形过后</title>
     <desc lang="zh">明星医师江浩宇（温升豪）因争议手术与消失多年的学妹杨雅颂（张榕容）重逢，理念与诊所利益冲突，牵动诊所左右手苏菲的矛盾，也让浩宇重新审视「美」背后的生命重量。随著个案逐一揭开，整形不再只是修补外貌，而是触及人性裂缝与救赎的可能…</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-xinchuang11">
-    <title lang="zh">小娘惹之翡翠山</title>
-    <desc lang="zh">幼年被拐卖而沦落妓院的富家千金安雅（黄晶玲）、被富户收养的流落街头小乞丐心娘（刘怡伶）、以及因被视为灾星而由娘家抚养的安娜（黄暄婷）在返家后搞得全家鸡犬不宁。看这三位境遇迥异的小娘惹如何冲破枷锁，在困境中扭转人生！</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang11">
-    <title lang="zh">吹吧微风</title>
-    <desc lang="zh">《吹吧微风》讲述一位身价一千亿韩元的老爷爷在所剩不多的日子里，偶然得知自己还有子孙之后，展开了蕴含离别、背叛、阴谋与爱的故事。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-xinchuang11">
-    <title lang="zh">吹吧微风</title>
-    <desc lang="zh">《吹吧微风》讲述一位身价一千亿韩元的老爷爷在所剩不多的日子里，偶然得知自己还有子孙之后，展开了蕴含离别、背叛、阴谋与爱的故事。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="litv-xinchuang11">
-    <title lang="zh">夫妇的世界</title>
-    <desc lang="zh">英国BBC影集改编。家医科医生池善雨（金喜爱）与老公李泰伍（朴海俊）结婚多年育有一子俊英，是一对人人称羡的恩爱夫妻，但这段婚姻却因善雨发现泰伍的出轨而宣告终结，遭枕边人背叛而家庭破碎的痛苦，让善雨决定展开复仇行动…</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang11">
     <title lang="zh">夫妇的世界</title>
     <desc lang="zh">英国BBC影集改编。家医科医生池善雨（金喜爱）与老公李泰伍（朴海俊）结婚多年育有一子俊英，是一对人人称羡的恩爱夫妻，但这段婚姻却因善雨发现泰伍的出轨而宣告终结，遭枕边人背叛而家庭破碎的痛苦，让善雨决定展开复仇行动…</desc>
@@ -28724,18 +27694,6 @@
     <title lang="zh">男朋友</title>
     <desc lang="zh">首尔市长之女车秀贤（宋慧乔）从小因父母的关系，无法活得自在，就连婚姻都是迫于母亲的坚持，后来虽和集团二代离婚，仍与前夫的集团无法脱钩。勇于追求真爱的金振赫（朴宝剑）成为饭店CEO秀贤的下属，两人相恋后面临面包与爱情的抉择…</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-fast1224">
-    <title lang="zh">大宋少年志2 #13</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="litv-fast1224">
-    <title lang="zh">大汉天子2 #26</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-fast1224">
-    <title lang="zh">大汉天子2 #27</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="litv-fast1224">
-    <title lang="zh">红顶商人胡雪岩 #19</title>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="litv-fast1224">
     <title lang="zh">红顶商人胡雪岩 #20</title>
   </programme>
@@ -29062,24 +28020,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="litv-fast1224">
     <title lang="zh">红顶商人胡雪岩 #30</title>
-  </programme>
-  <programme start="20261209064000 +0800" stop="20261209072000 +0800" channel="4gtv-4gtv103">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209072000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv103">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209084000 +0800" channel="4gtv-4gtv103">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209084000 +0800" stop="20261209092000 +0800" channel="4gtv-4gtv103">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
-  </programme>
-  <programme start="20261209092000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv103">
-    <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209104000 +0800" channel="4gtv-4gtv103">
-    <title lang="zh">锁定CH.43、CH.49、CH.120选购</title>
   </programme>
   <programme start="20261209104000 +0800" stop="20261209112000 +0800" channel="4gtv-4gtv103">
     <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
@@ -29570,18 +28510,6 @@
   <programme start="20261213224000 +0800" stop="20261213232000 +0800" channel="4gtv-4gtv103">
     <title lang="zh">感恩庆抽免单》12月下单抽100%现金券回馈！</title>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv001">
-    <title lang="zh">民视台语新闻</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv001">
-    <title lang="zh">科学再发现(E3)</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv001">
-    <title lang="zh">岛屿之眼-咱ㄟ故事(E2)</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv001">
-    <title lang="zh">教科书外的台湾史(E49)</title>
-  </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv001">
     <title lang="zh">台湾新文学史(E79)</title>
   </programme>
@@ -29937,14 +28865,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv001">
     <title lang="zh">青春异言堂(E577)</title>
   </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv152">
-    <title lang="zh">东森0900台湾新闻</title>
-    <desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209150000 +0800" channel="4gtv-4gtv152">
-    <title lang="zh">东森午安新闻</title>
-    <desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
-  </programme>
   <programme start="20261209150000 +0800" stop="20261209160000 +0800" channel="4gtv-4gtv152">
     <title lang="zh">东森大社会</title>
     <desc lang="zh">提供每日台湾重大社会、政治与财经新闻。</desc>
@@ -30184,22 +29104,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv152">
     <title lang="zh">东森夜线新闻</title>
     <desc lang="zh">以公正客观的角度，为全国观众播报最新、最准确的新闻。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv052">
-    <title lang="zh">GOOD Morning台湾</title>
-    <desc lang="zh">每天早上七点、八点，为观众报导最新国内外大事件。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv052">
-    <title lang="zh">GOOD Morning台湾</title>
-    <desc lang="zh">每天早上七点、八点，为观众报导最新国内外大事件。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv052">
-    <title lang="zh">华视0900整点新闻</title>
-    <desc lang="zh">每日上午九点，华视新闻带给你最即时、最完整、最专业的新闻报导。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv052">
-    <title lang="zh">华视1000新闻抢先报</title>
-    <desc lang="zh">华视新闻部每天整理当天重大国内外新闻事件，为观众做最快、最即时的播报。</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209115800 +0800" channel="4gtv-4gtv052">
     <title lang="zh">华视1100新闻抢先报</title>
@@ -30613,26 +29517,6 @@
     <title lang="zh">华视夜间新闻</title>
     <desc lang="zh">提供观众朋友重要的国内外大事。</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="litv-ftv13">
-    <title lang="zh">民视七点晨间新闻</title>
-    <desc lang="zh">民视新闻坚持内容公正、报导深入、关怀在地，期望获得民众信赖与肯定。由多名优秀主播播报，为您带来即时新闻。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="litv-ftv13">
-    <title lang="zh">民视八点晨间新闻</title>
-    <desc lang="zh">民视新闻坚持内容公正、报导深入、关怀在地，期望获得民众信赖与肯定。由多名优秀主播播报，为您带来即时新闻。</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="litv-ftv13">
-    <title lang="zh">国际早报</title>
-    <desc lang="zh">民视新闻每天早上带给观众当天最新国际新闻，让您不出门也能掌握天下事。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-ftv13">
-    <title lang="zh">民视九点新闻</title>
-    <desc lang="zh">民视新闻坚持内容公正、报导深入、关怀在地，期望获得民众信赖与肯定。由多名优秀主播播报，为您带来即时新闻。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209105600 +0800" channel="litv-ftv13">
-    <title lang="zh">民视十点台语新闻</title>
-    <desc lang="zh">民视新闻坚持内容公正、报导深入、关怀在地，期望获得民众信赖与肯定。由多名优秀主播播报，为您带来即时新闻。</desc>
-  </programme>
   <programme start="20261209105600 +0800" stop="20261209110000 +0800" channel="litv-ftv13">
     <title lang="zh">飞阅文学地景</title>
     <desc lang="zh">由文化部赞助播出，结合文学与影像的文学推广节目，秉持顶真的精神，依台湾地理特色，将文学作品跨界传播，展现于影像创作之中，而透过节目的播映，让民众更深入了解文学、进而爱上文学，让我们漫步美丽空中，与台湾地景文学美丽邂逅。</desc>
@@ -31008,22 +29892,6 @@
   <programme start="20261213230000 +0800" stop="20261214003000 +0800" channel="litv-ftv13">
     <title lang="zh">民视全球新闻</title>
     <desc lang="zh">民视新闻坚持内容公正、报导深入、关怀在地，期望获得民众信赖与肯定。由多名优秀主播播报，为您带来即时新闻。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="setnews">
-    <title lang="zh">早安新鲜闻</title>
-    <desc lang="zh">由三立专业的主播群，报导各类型的新闻及消息，除了生活资讯，还有财经相关特别报导，一早带给观众全方位的资讯。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="setnews">
-    <title lang="zh">早安新鲜闻</title>
-    <desc lang="zh">由三立专业的主播群，报导各类型的新闻及消息，除了生活资讯，还有财经相关特别报导，一早带给观众全方位的资讯。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="setnews">
-    <title lang="zh">三立0900整点新闻</title>
-    <desc lang="zh">整点新闻播报，带给你最即时的新闻消息。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="setnews">
-    <title lang="zh">三立1000整点新闻</title>
-    <desc lang="zh">整点新闻播报，带给你最即时的新闻消息。</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="setnews">
     <title lang="zh">三立1100整点新闻</title>
@@ -31461,15 +30329,6 @@
     <title lang="zh">节目未定</title>
     <desc lang="zh">节目资讯尚未公布。</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209090000 +0800" channel="mnews">
-    <title lang="zh">早安进行式</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="mnews">
-    <title lang="zh">镜电视0900整点新闻</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="mnews">
-    <title lang="zh">镜电视1000整点新闻</title>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209115500 +0800" channel="mnews">
     <title lang="zh">镜电视1100整点新闻</title>
   </programme>
@@ -31802,10 +30661,6 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261213233000 +0800" channel="mnews">
     <title lang="zh">裴社长吃喝玩乐</title>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209133500 +0800" channel="4gtv-4gtv153">
-    <title lang="zh">股动钱潮</title>
-    <desc lang="zh">拥有财经专业播报资历主持人们共同为观众掌握产业变化及趋势、判断新方向。提供最即时的国际重点新闻、资本市场、两岸经贸、产业讯息，报导最新最热门的产业趋势，并加入各种专题报导。</desc>
   </programme>
   <programme start="20261209133500 +0800" stop="20261209140000 +0800" channel="4gtv-4gtv153">
     <title lang="zh">一言兴邦</title>
@@ -32239,18 +31094,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv153">
     <title lang="zh">57怪奇物语</title>
     <desc lang="zh">世上真有外星生物吗？最新幽浮档案，带您探访外星文明！前进各国小镇，搜寻奇闻怪谈，深度剖析玄案疑云，抽丝剥茧挖掘诡谲真相，摊开世界地图，想了解地球上的怪奇之事，请锁定57怪奇物语！</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv010">
-    <title lang="zh">MORNING CALL</title>
-    <desc lang="zh">让你掌握各报重大财经讯息，在股市开盘前全方位的掌握财经资讯。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv010">
-    <title lang="zh">非凡最前线</title>
-    <desc lang="zh">每天提供你台股最新资讯，让你紧跟盘势脉动分析，掌握所有最新消息，是投资人的最好选择。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv010">
-    <title lang="zh">最前线报告</title>
-    <desc lang="zh">即时提供给你最实用的财经生活讯息，让你随时掌握法人操作动向。</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv010">
     <title lang="zh">最前线直击</title>
@@ -32716,26 +31559,6 @@
     <title lang="zh">美食按个赞</title>
     <desc lang="zh">甜心主播带您一起去找美食、吃美食，上山下海，严选高品质的美味食材，吃遍全台最抢手的人气美味，想吃好料吗？跟著我们吃就对了！</desc>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv051">
-    <title lang="zh">健康医聊站</title>
-    <desc lang="zh">由侯乃榕主持的台视养生节目，邀请各个医疗领域的专家，透过专业知识和实际案例，帮观众建立正确健康观念。内容聚焦于实际的健康问题与专业的医疗建议。节目不仅会探讨疾病预防与治疗，还会涵盖养生保健等话题，内容丰富多元。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv051">
-    <title lang="zh">早安您好台视新闻</title>
-    <desc lang="zh">由最专业的台视新闻团队，每天早晨为您带来最新、最即时的国内外重要新闻。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv051">
-    <title lang="zh">台视0800整点新闻</title>
-    <desc lang="zh">台视整点新闻播报。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv051">
-    <title lang="zh">早安最前线</title>
-    <desc lang="zh">台视新闻节目，现场即时播报当日重大财经、政治等新闻。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv051">
-    <title lang="zh">台视1000整点新闻</title>
-    <desc lang="zh">台视整点新闻播报。</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209115800 +0800" channel="4gtv-4gtv051">
     <title lang="zh">台视1100台语新闻</title>
     <desc lang="zh">台视整点新闻播报。</desc>
@@ -33199,26 +32022,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv051">
     <title lang="zh">台视夜线新闻</title>
     <desc lang="zh">台视新闻团队整合当天即时新闻，让观众掌握时事脉动。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv155">
-    <title lang="zh">民视七点晨间新闻</title>
-    <desc lang="zh">民视新闻坚持内容公正、报导深入、关怀在地，期望获得民众信赖与肯定。由多名优秀主播播报，为您带来即时新闻。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv155">
-    <title lang="zh">医学大联盟</title>
-    <desc lang="zh">民视制播的健康资讯节目，由白家绮担任主持人，希望打造一个知性趣味的平台，让观众轻松了解正确的健康资讯，帮助自己和家人打造更健康的生活习惯。节目让艺人来宾分组抢答问题，用轻松诙谐的风格，让大家认识严肃的医学知识。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv155">
-    <title lang="zh">元气加油站</title>
-    <desc lang="zh">优质妈咪田宇辰主持，为一访谈性节目，节目中邀请各领域专家，谈论有关于美食、生活、健康、学习等各类资讯，提供给所有观众参考，是一个多方面向的优质节目。</desc>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv155">
-    <title lang="zh">健康面对面</title>
-    <desc lang="zh">健康面对面。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="4gtv-4gtv155">
-    <title lang="zh">消费高手</title>
-    <desc lang="zh">在瞬息万变的e世代里，更要提醒一般民众随时充实消费资讯，消费高手提供你最新美容、健康、饰品、美食购物等资讯，让你能聪明消费，享受花钱不吃亏，不同的主题不同的省钱管道，让你买的开心。</desc>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv155">
     <title lang="zh">消费高手</title>
@@ -33780,22 +32583,6 @@
     <title lang="zh">综艺大集合</title>
     <desc lang="zh">由胡瓜、董至成等人主持。以走出户外的互动游戏和民众同乐，高额的奖金让节目精采有趣，节目内容好玩又好笑。</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv074">
-    <title lang="zh">中视早安新闻</title>
-    <desc lang="zh">「中视早安新闻」每天早上以最客观的角度，最专业的主播，为观众报导充分且详实的新闻、气象和交通路况资讯。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv074">
-    <title lang="zh">中视整点新闻</title>
-    <desc lang="zh">以最客观的角度，最专业的主播，为观众完整报导当日发生之重大国内外重要新闻。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv074">
-    <title lang="zh">中视新闻即时现场</title>
-    <desc lang="zh">由主播萧惠文播报，以SNG车让观众看到最即时的新闻报导，并以最客观的角度，为观众完整报导上午发生之重要新闻。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv074">
-    <title lang="zh">新庶民大头家</title>
-    <desc lang="zh">中视新闻全新政论节目，每日带给你超劲爆话题讨论，欢迎庶民们一起来follow。</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209115800 +0800" channel="4gtv-4gtv074">
     <title lang="zh">新庶民大头家</title>
     <desc lang="zh">中视新闻全新政论节目，每日带给你超劲爆话题讨论，欢迎庶民们一起来follow。</desc>
@@ -34232,22 +33019,6 @@
     <title lang="zh">中视新闻即时现场</title>
     <desc lang="zh">由主播萧惠文播报，以SNG车让观众看到最即时的新闻报导，并以最客观的角度，为观众完整报导上午发生之重要新闻。</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv009">
-    <title lang="zh">中天新闻 中天晨报</title>
-    <desc lang="zh">每天早晨时段，由早报主播与您一起读报，看遍天下事。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv009">
-    <title lang="zh">中天新闻 中天晨报</title>
-    <desc lang="zh">每天早晨时段，由早报主播与您一起读报，看遍天下事。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv009">
-    <title lang="zh">中天新闻 0900整点新闻</title>
-    <desc lang="zh">每日上午九点，中天新闻带给你最即时、最完整、最专业的新闻报导。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv009">
-    <title lang="zh">中天新闻 1000整点新闻</title>
-    <desc lang="zh">每日上午十点，中天新闻带给你最即时、最完整、最专业的新闻报导。</desc>
-  </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv009">
     <title lang="zh">中天新闻 1100整点新闻</title>
     <desc lang="zh">每日上午十一点，中天新闻将带给你上午的最新消息报导，快速掌握午前新闻。</desc>
@@ -34627,19 +33398,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv009">
     <title lang="zh">绿也掀桌</title>
     <desc lang="zh">中天新闻制播政论节目，由主持人鲨鲨与美女主播李珮瑄，和政论名嘴共同探讨分析国内政治局势、分析政坛风向。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv156">
-    <title lang="zh">寰宇早安新闻</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv156">
-    <title lang="zh">寰宇早安新闻</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv156">
-    <title lang="zh">寰宇早安新闻</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv156">
-    <title lang="zh">寰宇午间新闻</title>
-    <desc lang="zh">寰宇午间新闻给你最在地的台湾新闻、最深入的两岸焦点，掌握国际情势带您了解社会脉动。</desc>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv156">
     <title lang="zh">寰宇午间新闻</title>
@@ -35021,18 +33779,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv156">
     <title lang="zh">寰宇焦点新闻</title>
   </programme>
-  <programme start="20261209065500 +0800" stop="20261209075500 +0800" channel="litv-longturn14">
-    <title lang="zh">寰宇全球早报</title>
-  </programme>
-  <programme start="20261209075500 +0800" stop="20261209085500 +0800" channel="litv-longturn14">
-    <title lang="zh">寰宇全球早报</title>
-  </programme>
-  <programme start="20261209085500 +0800" stop="20261209095500 +0800" channel="litv-longturn14">
-    <title lang="zh">寰宇全球早报</title>
-  </programme>
-  <programme start="20261209095500 +0800" stop="20261209105500 +0800" channel="litv-longturn14">
-    <title lang="zh">寰宇全球现场</title>
-  </programme>
   <programme start="20261209105500 +0800" stop="20261209115500 +0800" channel="litv-longturn14">
     <title lang="zh">寰宇全球现场</title>
   </programme>
@@ -35412,22 +34158,6 @@
   <programme start="20261213225500 +0800" stop="20261213235500 +0800" channel="litv-longturn14">
     <title lang="zh">寰宇全球新闻</title>
     <desc lang="zh">抢先揭露全球各地政经、社会、娱乐的第一手新闻讯息，让观众不漏接关键的世界大事。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="iNEWS">
-    <title lang="zh">iNEWS财经早报</title>
-    <desc lang="zh">三立iNEWS制播的财经新闻节目，由最专业的财经主播带来国际时事、财经股汇市报导、深度新闻、时事评论…等内容。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="iNEWS">
-    <title lang="zh">iNEWS财经早报</title>
-    <desc lang="zh">三立iNEWS制播的财经新闻节目，由最专业的财经主播带来国际时事、财经股汇市报导、深度新闻、时事评论…等内容。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209095500 +0800" channel="iNEWS">
-    <title lang="zh">iNEWS0900整点新闻</title>
-    <desc lang="zh">三立iNEWS制播的财经新闻节目，由最专业的财经主播带来国际时事、财经股汇市报导、深度新闻、时事评论…等内容。</desc>
-  </programme>
-  <programme start="20261209095500 +0800" stop="20261209105500 +0800" channel="iNEWS">
-    <title lang="zh">iNEWS1000整点新闻</title>
-    <desc lang="zh">三立iNEWS制播的财经新闻节目，由最专业的财经主播带来国际时事、财经股汇市报导、深度新闻、时事评论…等内容。</desc>
   </programme>
   <programme start="20261209105500 +0800" stop="20261209115500 +0800" channel="iNEWS">
     <title lang="zh">iNEWS1100整点新闻</title>
@@ -35835,16 +34565,6 @@
     <title lang="zh">惊爆新闻线</title>
     <desc lang="zh">挖新闻、挖内幕《惊爆新闻线》由吕惠敏，带你深度理解新闻内幕！</desc>
   </programme>
-  <programme start="20261209064500 +0800" stop="20261209082000 +0800" channel="litv-fast1226">
-    <title lang="zh">冥通银行特约：翻生争霸战</title>
-    <desc lang="zh">王晓桂（黄又南）打工维生，没车没房没女友，直到有天不明不白的挂点，到了地狱才发现等投胎的队伍比申请社会住宅还长。此时，他发现适逢冥通银行赞助地府办《翻生争霸战》，只要通过三项考验就有机会还阳回人间。因缘际会下，他和通灵少女凌琪人鬼结盟，终于顺利进入决赛。岂料，最后一关的任务竟是…</desc>
-  </programme>
-  <programme start="20261209082000 +0800" stop="20261209100000 +0800" channel="litv-fast1226">
-    <title lang="zh">梦境诊断与恐怖体验</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209122000 +0800" channel="litv-fast1226">
-    <title lang="zh">鬼少女恋爱ING</title>
-  </programme>
   <programme start="20261209122000 +0800" stop="20261209143500 +0800" channel="litv-fast1226">
     <title lang="zh">八角笼中</title>
   </programme>
@@ -36014,10 +34734,6 @@
   </programme>
   <programme start="20261213222000 +0800" stop="20261214002000 +0800" channel="litv-fast1226">
     <title lang="zh">乌合大乱斗</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209100500 +0800" channel="litv-xinchuang21">
-    <title lang="zh">死神骑马来</title>
-    <desc lang="zh">十五年前的梅斯塔牧场，比尔一家人惨遭抢匪集团灭门，只有小比尔被一名晚到抢匪藏于马车下而逃过一劫。亲眼目睹家人惨死的比尔，多年来苦练枪法一心复仇，在追查的过程中遇上甫出狱的中年牛仔瑞恩，两人似乎有著共同的目标，而比尔也渐渐发现瑞恩其实隐藏著一段秘密…</desc>
   </programme>
   <programme start="20261209100500 +0800" stop="20261209122000 +0800" channel="litv-xinchuang21">
     <title lang="zh">革命前夕的摩托车日记</title>
@@ -36214,17 +34930,6 @@
   <programme start="20261213225000 +0800" stop="20261214004000 +0800" channel="litv-xinchuang21">
     <title lang="zh">荒野大镖客</title>
     <desc lang="zh">墨西哥边境小镇来了一位大镖客，他得知镇上势不两立的两大帮派厮杀已久，便决定与两派斡旋，除去镇上恶势力，恢复小镇的平静。</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv011">
-    <title lang="zh">爱情遗迹</title>
-    <desc lang="zh">战地外科医生汉娜完成任务后，决定再访埃及古都卢克索。期间，汉娜意外遇见考古学家前男友苏丹，两人相偕相伴，故地温凉如昔，回忆腾涌翻飞。流连在一来一往的暧昧互动之中，再续前缘的两人，随即又要面临往日难解之题。面对未来的不确定性，再理智的汉娜也无法决定去留，只希望美好的当下能永远定格…</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv011">
-    <title lang="zh">小嫉妒</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209113000 +0800" channel="4gtv-4gtv011">
-    <title lang="zh">瞒天机密</title>
-    <desc lang="zh">英国情报机构的翻译员凯萨琳（绮拉奈特莉）某天收到一封电子邮件，内容为英美政府高层联合进行非法监听行动，好让联合国安理会同意发动伊拉克战争。她勇敢向媒体揭发此事，却因此引来英美政府联手施压，生活、婚姻与自由也因此面临威胁…</desc>
   </programme>
   <programme start="20261209113000 +0800" stop="20261209133000 +0800" channel="4gtv-4gtv011">
     <title lang="zh">五星主厨快餐车</title>
@@ -36462,14 +35167,6 @@
   <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv011">
     <title lang="zh">巴黎拜金女</title>
     <desc lang="zh">约翰在一家富丽堂皇的高级饭店里工作，嗜钱如命的拜金女艾瑞（奥黛莉朵杜）阴错阳差的误以为约翰是百万富翁而展现万种风情媚惑约翰（盖德艾麦汉），可是当艾瑞发现约翰其实只是个平凡穷小子时，就二话不说的离开他，但是此时约翰早已身陷爱河无法自拔…</desc>
-  </programme>
-  <programme start="20261209065000 +0800" stop="20261209082500 +0800" channel="litv-xinchuang02">
-    <title lang="zh">超市捡到枪</title>
-    <desc lang="zh">百无聊赖的进化论哲学家马丁莫罗意外卷入一场抢劫，更在无意中捡到了凶器。马丁顿时对生活有了新的渴望，他决定保留这把枪。一段男孩和枪之间的真实浪漫故事随即展开；只是，这件事并非没有后果…</desc>
-  </programme>
-  <programme start="20261209082500 +0800" stop="20261209101500 +0800" channel="litv-xinchuang02">
-    <title lang="zh">猎杀游戏</title>
-    <desc lang="zh">由罗伦佐拉玛斯与克拉克强森领衔主演。泰勒（罗伦佐拉玛斯）是一位业余的拳手，平日除了在健身房与朋友切武艺之外，同时经营一间修车厂，生活过得自在悠闲。某日，却意外遭人绑架，成为一场猎杀行动猎物…</desc>
   </programme>
   <programme start="20261209101500 +0800" stop="20261209120500 +0800" channel="litv-xinchuang02">
     <title lang="zh">311：东京大震荡</title>
@@ -36711,10 +35408,6 @@
     <title lang="zh">寒冬战士</title>
     <desc lang="zh">密科拉是个和平主义者，希望可以对人类有所贡献。当战争在他所居住的乌克兰顿巴斯爆发，激进分子杀了他的孕妻，将房子夷为平地，他的世界瞬间崩塌。从悲愤平复后，密科拉入伍参加狙击连。当他遇见杀害妻子的凶手时，经过一番激战，双方阵营两败俱伤，密科拉虽被指导员救出，指导员却不幸身亡…</desc>
   </programme>
-  <programme start="20261209082000 +0800" stop="20261209102500 +0800" channel="litv-xinchuang03">
-    <title lang="zh">家有喜事</title>
-    <desc lang="zh">常家三兄弟，大哥常满（黄百鸣）、老二常骚（张国荣）、老么常欢（周星驰）。大哥因外遇事件东窗事发，大嫂（吴君如）愤而离家出走，并发誓改变自己。老二与男人婆表姑妈梁无双（毛舜筠）是死对头。老三是典型的花花公子，认识了超级电影迷何里玉（张曼玉）。六人三对，热闹有趣的喜剧故事。</desc>
-  </programme>
   <programme start="20261209102500 +0800" stop="20261209123000 +0800" channel="litv-xinchuang03">
     <title lang="zh">东京攻略</title>
     <desc lang="zh">美思（陈慧琳）与被未婚夫高桥逃婚，到处寻找竹野下落；室内设计师大勇（郑伊健）也因为高桥的支票无法兑现而在找寻高桥。两人发现高桥在东京落脚，因此火速飞往日本，但没想到在日本被偷袭，在危急中私家侦探林贵仁（梁朝伟）前来解救他们，并帮助他们寻找高桥，但林贵仁的目的似乎不只是这么单纯…</desc>
@@ -36931,13 +35624,6 @@
     <title lang="zh">重生</title>
     <desc lang="zh">秩序崩坏的世界黑暗盘踞，多方势力蠢蠢欲动。贩毒集团头目之子沙旺（张家辉）以命搏命，缉毒队长安渡（阮经天）狠辣除害，暴戾打手巴莱（马浴柯）狠辣逐利，全员疯批，牵扯出巨大的复仇局中局，黑金内幕逐一浮现水面……谁是这场阴谋的始作俑者？谁又是这场生死游戏中的最后赢家？</desc>
   </programme>
-  <programme start="20261209073500 +0800" stop="20261209093000 +0800" channel="4gtv-4gtv061">
-    <title lang="zh">灵异穿梭(护)</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209112500 +0800" channel="4gtv-4gtv061">
-    <title lang="zh">怨妇当自强</title>
-    <desc lang="zh">考虑到离婚会伤害到年幼女儿的心灵，佐拉无法与丈夫欧玛尔离婚，只能忍受他的暴力行径。就在此时，佐拉遇见一位功夫大师，愿意教她功夫，让她能够自我保护并反击丈夫。</desc>
-  </programme>
   <programme start="20261209112500 +0800" stop="20261209130000 +0800" channel="4gtv-4gtv061">
     <title lang="zh">黄金指南针(护)</title>
   </programme>
@@ -37121,12 +35807,6 @@
   </programme>
   <programme start="20261213225000 +0800" stop="20261213233000 +0800" channel="4gtv-4gtv061">
     <title lang="zh">恶作剧(辅12)</title>
-  </programme>
-  <programme start="20261209065000 +0800" stop="20261209090500 +0800" channel="4gtv-4gtv055">
-    <title lang="zh">反正我就废(护)</title>
-  </programme>
-  <programme start="20261209090500 +0800" stop="20261209112000 +0800" channel="4gtv-4gtv055">
-    <title lang="zh">我死去的那天(护)</title>
   </programme>
   <programme start="20261209112000 +0800" stop="20261209131500 +0800" channel="4gtv-4gtv055">
     <title lang="zh">男孩与骏马(护)</title>
@@ -37318,10 +35998,6 @@
     <title lang="zh">武侠</title>
     <desc lang="zh">造纸工人刘金喜（甄子丹），与妻子阿玉（汤唯）和一对儿子生活在遥远而美丽的小村庄，却被卷入一桩离奇的命案。捕快徐百九（金城武）是一位「武痴」，对人体科学钻研甚深，在查案的过程中，嗅到案情并不单纯，他怀疑刘金喜是真正的武林高手！</desc>
   </programme>
-  <programme start="20261209093000 +0800" stop="20261209130000 +0800" channel="litv-xinchuang05">
-    <title lang="zh">2026/27欧洲高球巡回赛</title>
-    <desc lang="zh">全新赛季的欧巡高球赛将在11/26展开，这将是欧巡赛的第56个赛季，欧巡赛是自1972年首个赛季以来，欧洲主要的职业高尔夫巡回赛。</desc>
-  </programme>
   <programme start="20261209130000 +0800" stop="20261209183000 +0800" channel="litv-xinchuang05">
     <title lang="zh">2026/27欧洲高球巡回赛</title>
     <desc lang="zh">全新赛季的欧巡高球赛将在11/26展开，这将是欧巡赛的第56个赛季，欧巡赛是自1972年首个赛季以来，欧洲主要的职业高尔夫巡回赛。</desc>
@@ -37478,10 +36154,6 @@
     <title lang="zh">2026 PGA高球系列赛</title>
     <desc lang="zh">2026 PGA高球系列赛开赛，精彩赛事不可错过!</desc>
   </programme>
-  <programme start="20261209070000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang06">
-    <title lang="zh">2026 LPGA高球赛</title>
-    <desc lang="zh">2026年LPGA巡回赛是女子职业高尔夫球的顶级赛事，预计将举办至少33场比赛，总奖金超过1亿3200万美元，并于1月29日揭幕。</desc>
-  </programme>
   <programme start="20261209120000 +0800" stop="20261209160000 +0800" channel="litv-xinchuang06">
     <title lang="zh">2026台湾业余高尔夫锦标赛</title>
     <desc lang="zh">高尔夫协会主办。目标是提升台湾高尔夫运动水准，增进选手比赛经验，比赛分为团体和个人项目，个人赛进行四回合、七十二洞比杆赛。团体赛部分，各国或地区可组男女各一队两人。</desc>
@@ -37621,14 +36293,6 @@
   <programme start="20261213180000 +0800" stop="20261214000000 +0800" channel="litv-xinchuang06">
     <title lang="zh">2026 TLPGA高球赛</title>
     <desc lang="zh">TLPGA是LPGA在台的分部，专门主办国内的女子高球赛事。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209093000 +0800" channel="litv-xinchuang07">
-    <title lang="zh">2026温布顿网球锦标赛</title>
-    <desc lang="zh">第139届温布顿网球锦标赛。2026年6月29日–7月12日在英国伦敦温布顿的全英草地网球和门球俱乐部举行，全年第三场大满贯也是唯一的草地赛。比赛项目包括男女单打、男女双打以及混合双打，另有青少年和轮椅网球赛事。</desc>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang07">
-    <title lang="zh">2026企业女子垒球联赛</title>
-    <desc lang="zh">企业女子垒球联赛是台湾一个女子垒球联赛，由福添福嘉南鹰、凯撒勇士、台中企联虎、兆基穿山甲、新世纪黄蜂等五支球队组成，取代全国女子垒球超级联赛成为台湾女子垒球最高层级赛事，现由中华民国垒球协会成立管理。</desc>
   </programme>
   <programme start="20261209120000 +0800" stop="20261209124500 +0800" channel="litv-xinchuang07">
     <title lang="zh">2026高雄羽球大师赛</title>
@@ -37877,26 +36541,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="litv-xinchuang07">
     <title lang="zh">2026高雄羽球大师赛</title>
     <desc lang="zh">由中华民国羽球协会与高雄市政府共同主办，总奖金12万美元的2026高雄大师赛，将于11/10～15在高雄巨蛋开打，这是台湾SUPER100的羽球盛事，亦是世界排名积分赛的重要一站！各国羽球好手齐聚，欢迎球迷到高雄主场为选手加油！</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="4gtv-4gtv066">
-    <title lang="zh">小站</title>
-    <desc lang="zh">一个关于食物、食堂与食客的故事，在这深夜的城市角落里，有一个温暖的所在，用细腻的回味配上家常菜、还有几个愿意倾听的人，让你觉得不再孤单，一切都可以再出发…</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv066">
-    <title lang="zh">早安您好台视新闻</title>
-    <desc lang="zh">由最专业的台视新闻团队，每天早晨为您带来最新、最即时的国内外重要新闻。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209085800 +0800" channel="4gtv-4gtv066">
-    <title lang="zh">早安台湾台语新闻</title>
-    <desc lang="zh">以闽南语播播，由最专业的台视新闻团队，为您带来最新、最即时的国内外重要新闻。</desc>
-  </programme>
-  <programme start="20261209085800 +0800" stop="20261209095800 +0800" channel="4gtv-4gtv066">
-    <title lang="zh">神机妙算刘伯温</title>
-    <desc lang="zh">精通奇门遁甲的刘伯温（黄少祺）协助朱元璋（霍正奇）建立大明江山。元朝公主南风进宫行刺元璋，却反被伤其双眼后被伯温所救。伯温同情南风境遇，想要化解元明两朝间的恩怨，但胡惟庸却挑拨元璋诛杀南风，和刘伯温展开一场正邪斗法…</desc>
-  </programme>
-  <programme start="20261209095800 +0800" stop="20261209105800 +0800" channel="4gtv-4gtv066">
-    <title lang="zh">消费情报赞</title>
-    <desc lang="zh">邀请各领域的专家达人，为大家过滤筛选最健康与安心无虑的生活用品，让《消费情报赞》站在最前线，帮您一起为食衣住行把关，建造全家人优质与天然的生活品质！ 呼你生活有GO赞！</desc>
   </programme>
   <programme start="20261209105800 +0800" stop="20261209115800 +0800" channel="4gtv-4gtv066">
     <title lang="zh">孤恋花</title>
@@ -38378,10 +37022,6 @@
     <title lang="zh">女侠俱乐部</title>
     <desc lang="zh">台湾首部结合歌仔戏与综艺的实境节目，采Long Stay与实地走访形式，由金钟视帝陈亚兰领军，率王彩桦、郭子乾、庄凯勋、白云与朵拉等人体验歌仔戏文化，深入台湾各地，透过真实学习、实地演出与文化体验，呈现歌仔戏与地方文化的连结。</desc>
   </programme>
-  <programme start="20261209090000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang10">
-    <title lang="zh">2026/27世界司诺克巡回赛</title>
-    <desc lang="zh">司诺克，一种撞球的比赛模式。选手在开球后依照一红球一色球的顺序，将所有球打进球袋以赢取积分和胜利。本节目为2026至2027年世界司诺克巡回赛赛事。</desc>
-  </programme>
   <programme start="20261209120000 +0800" stop="20261209150000 +0800" channel="litv-xinchuang10">
     <title lang="zh">2025/26世界司诺克巡回赛</title>
     <desc lang="zh">司诺克，一种撞球的比赛模式。选手在开球后依照一红球一色球的顺序，将所有球打进球袋以赢取积分和胜利。本节目为2025至2026年世界司诺克巡回赛赛事。</desc>
@@ -38538,14 +37178,6 @@
     <title lang="zh">2025/26世界司诺克巡回赛</title>
     <desc lang="zh">司诺克，一种撞球的比赛模式。选手在开球后依照一红球一色球的顺序，将所有球打进球袋以赢取积分和胜利。本节目为2025至2026年世界司诺克巡回赛赛事。</desc>
   </programme>
-  <programme start="20261209080000 +0800" stop="20261209093000 +0800" channel="litv-xinchuang09">
-    <title lang="zh">2026 ATP男子网球巡回赛</title>
-    <desc lang="zh">2026年ATP巡回赛（2026 ATP Tour）是由职业网球联合会（ATP）在2026年网球赛季组织的全球男子职业网球巡回赛。</desc>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209123000 +0800" channel="litv-xinchuang09">
-    <title lang="zh">2026 ATP男子网球巡回赛</title>
-    <desc lang="zh">2026年ATP巡回赛（2026 ATP Tour）是由职业网球联合会（ATP）在2026年网球赛季组织的全球男子职业网球巡回赛。</desc>
-  </programme>
   <programme start="20261209123000 +0800" stop="20261209143000 +0800" channel="litv-xinchuang09">
     <title lang="zh">2026 ATP男子网球巡回赛</title>
     <desc lang="zh">2026年ATP巡回赛（2026 ATP Tour）是由职业网球联合会（ATP）在2026年网球赛季组织的全球男子职业网球巡回赛。</desc>
@@ -38697,14 +37329,6 @@
   <programme start="20261213210000 +0800" stop="20261214000000 +0800" channel="litv-xinchuang09">
     <title lang="zh">2026 ATP男子网球巡回赛</title>
     <desc lang="zh">2026年ATP巡回赛（2026 ATP Tour）是由职业网球联合会（ATP）在2026年网球赛季组织的全球男子职业网球巡回赛。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209100000 +0800" channel="litv-xinchuang08">
-    <title lang="zh">2026/27台湾职业篮球大联盟赛季</title>
-    <desc lang="zh">2026-27赛季为台湾职业篮球大联盟（TPBL）的第三个赛季，该赛季共有七支队伍参赛。例行赛于2026年10月17日至2027年5月16日举办。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang08">
-    <title lang="zh">2026/27欧洲篮球联赛</title>
-    <desc lang="zh">欧洲篮球联赛(Euroleague)简称EL，原名欧洲篮球冠军杯(European Champions' Cup)，是欧洲最大规模的跨国男子职业篮球联赛，创立于1957年。2001年，国际篮联与ULEB妥协，将超级联赛并入冠军杯，改名为欧洲篮球联赛。</desc>
   </programme>
   <programme start="20261209120000 +0800" stop="20261209140000 +0800" channel="litv-xinchuang08">
     <title lang="zh">2026/27台湾职业篮球大联盟赛季</title>
@@ -38946,10 +37570,6 @@
     <title lang="zh">2026/27欧洲篮球联赛</title>
     <desc lang="zh">欧洲篮球联赛(Euroleague)简称EL，原名欧洲篮球冠军杯(European Champions' Cup)，是欧洲最大规模的跨国男子职业篮球联赛，创立于1957年。2001年，国际篮联与ULEB妥协，将超级联赛并入冠军杯，改名为欧洲篮球联赛。</desc>
   </programme>
-  <programme start="20261209083000 +0800" stop="20261209103000 +0800" channel="litv-xinchuang04">
-    <title lang="zh">2026 WTA女子网球巡回赛</title>
-    <desc lang="zh">2026年WTA巡回赛（2026 WTA Tour）是由国际女子网球协会（WTA）为2026年网球赛季组织的职业网球巡回赛，因为冠名赞助商的关系也被称为2026年豪洛捷WTA巡回赛（2026 Hologic WTA Tour）。</desc>
-  </programme>
   <programme start="20261209103000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang04">
     <title lang="zh">2026 WTA女子网球巡回赛</title>
     <desc lang="zh">2026年WTA巡回赛（2026 WTA Tour）是由国际女子网球协会（WTA）为2026年网球赛季组织的职业网球巡回赛，因为冠名赞助商的关系也被称为2026年豪洛捷WTA巡回赛（2026 Hologic WTA Tour）。</desc>
@@ -39158,14 +37778,6 @@
     <title lang="zh">2026 WTA女子网球巡回赛</title>
     <desc lang="zh">2026年WTA巡回赛（2026 WTA Tour）是由国际女子网球协会（WTA）为2026年网球赛季组织的职业网球巡回赛，因为冠名赞助商的关系也被称为2026年豪洛捷WTA巡回赛（2026 Hologic WTA Tour）。</desc>
   </programme>
-  <programme start="20261209073000 +0800" stop="20261209090000 +0800" channel="litv-xinchuang13">
-    <title lang="zh">2025世界九号球巡回赛</title>
-    <desc lang="zh">世界九号球巡回赛，自1990年开始举办的年度职业九号球撞球锦标赛。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209120000 +0800" channel="litv-xinchuang13">
-    <title lang="zh">2024/25世界司诺克巡回赛</title>
-    <desc lang="zh">2024–25司诺克赛季是在2024年8月至2025年5月期间举行的一系列职业司诺克比赛。</desc>
-  </programme>
   <programme start="20261209120000 +0800" stop="20261209133000 +0800" channel="litv-xinchuang13">
     <title lang="zh">2026世界九号球巡回赛</title>
     <desc lang="zh">世界九号球巡回赛，自1990年开始举办的年度职业九号球撞球锦标赛。</desc>
@@ -39373,26 +37985,6 @@
   <programme start="20261213210000 +0800" stop="20261214000000 +0800" channel="litv-xinchuang13">
     <title lang="zh">2024/25世界司诺克巡回赛</title>
     <desc lang="zh">2024–25司诺克赛季是在2024年8月至2025年5月期间举行的一系列职业司诺克比赛。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="4gtv-4gtv048">
-    <title lang="zh">股市杰帅</title>
-    <desc lang="zh">曾英杰分析师每日股市解盘。</desc>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv048">
-    <title lang="zh">股市将军</title>
-    <desc lang="zh">带您了解股市走向。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209083000 +0800" channel="4gtv-4gtv048">
-    <title lang="zh">华尔街大师</title>
-    <desc lang="zh">由大师带你一解今日大盘走向。</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv048">
-    <title lang="zh">股市Q女王</title>
-    <desc lang="zh">这里拥有领先市场的专业分析、详尽说明股市大环境！最新的产业、主流飙股资讯，助您掌握未来趋势行情！</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209133000 +0800" channel="4gtv-4gtv048">
-    <title lang="zh">非凡抢先报</title>
-    <desc lang="zh">以台股即时现量单为主，抢先掌握台股盘中最新报价、最新动向，并提供观众朋友丰富的统计整理资料。</desc>
   </programme>
   <programme start="20261209133000 +0800" stop="20261209140000 +0800" channel="4gtv-4gtv048">
     <title lang="zh">股市将军</title>
@@ -39942,10 +38534,6 @@
     <title lang="zh">非凡大探索</title>
     <desc lang="zh">非凡新闻部全力制作的美食专题报导，用最专业的报导，带你去寻找藏在大街小巷里的顶级美食。</desc>
   </programme>
-  <programme start="20261209084500 +0800" stop="20261209140000 +0800" channel="4gtv-4gtv056">
-    <title lang="zh">股市即时通</title>
-    <desc lang="zh">播放股市即时现况。</desc>
-  </programme>
   <programme start="20261209140000 +0800" stop="20261209143000 +0800" channel="4gtv-4gtv056">
     <title lang="zh">健康医聊站</title>
     <desc lang="zh">由侯乃榕主持的台视养生节目，邀请各个医疗领域的专家，透过专业知识和实际案例，帮观众建立正确健康观念。内容聚焦于实际的健康问题与专业的医疗建议。节目不仅会探讨疾病预防与治疗，还会涵盖养生保健等话题，内容丰富多元。</desc>
@@ -40345,38 +38933,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="4gtv-4gtv056">
     <title lang="zh">益起看世界</title>
     <desc lang="zh">每天发生的国际要闻需要深度解析，从最新科技知识到各地人文风情，从影响深远的国际冲突到全球政经局势发展，结合在地观点、全球视野与台视新闻团队的国际新闻专业，要带给您不一样的第一手报导。邀请您益起看世界，开拓您的国际视野。</desc>
-  </programme>
-  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="litv-ftv17">
-    <title lang="zh">天堂敬拜</title>
-    <desc lang="zh">敬拜与祷告是基督徒生命中不可少的两件事。新的一年，让我们用敬拜与祷告翻开得胜的新篇章。</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="litv-ftv17">
-    <title lang="zh">共享观点</title>
-    <desc lang="zh">连结社群、分享、行动的特色，藉著媒体平台将圣经教导、基要真理落实在生活中。两位主持人将在节目中以轻松对谈的方式，讨论年轻人关注的话题。</desc>
-  </programme>
-  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="litv-ftv17">
-    <title lang="zh">祷告大军迎接复兴</title>
-    <desc lang="zh">好消息电视台为全球信徒提供一个大家共同祷告的园地，由来自各地的牧师带领观众进行祷告，节选圣经中切合人生际遇的章节，为各位教友传达神的旨意，灌溉心灵园地。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209081500 +0800" channel="litv-ftv17">
-    <title lang="zh">经典音乐河</title>
-    <desc lang="zh">古典圣诗具有历久弥新、感人至深的迷人特质。即使经过百年，这些诗歌所蕴含的生命力，仍继续向人们诉说上帝的荣耀作为和救赎恩典。</desc>
-  </programme>
-  <programme start="20261209081500 +0800" stop="20261209083000 +0800" channel="litv-ftv17">
-    <title lang="zh">为祢唱新歌</title>
-    <desc lang="zh">李明依主持，节目内容丰富，有采访资深诗歌创作人， 谈那些创作诗歌背后不为人知的经历，有知名艺人分享， 影响他们生命的一首歌。</desc>
-  </programme>
-  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="litv-ftv17">
-    <title lang="zh">空中圣经学院</title>
-    <desc lang="zh">由GOOD TV和中华福音神学院共同制作推出。这是历史性的一刻，神的话语要透过卫星传送至全世界，实现平信徒神学教育之梦。</desc>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="litv-ftv17">
-    <title lang="zh">大卫鲍森讲座</title>
-    <desc lang="zh">圣经权威大卫鲍森牧师，带你以宏观的神学角度，观看神伟大的神性与恩典，并从其中明白救恩计划的重要。</desc>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="litv-ftv17">
-    <title lang="zh">陆可铎时间</title>
-    <desc lang="zh">由著名基督教作家与讲员陆可铎（Max Lucado）主讲。节目内容多为探讨圣经故事、财物与信仰、祷告教导及人生难题的信仰解答，内容深入浅出，提供灵性启发。</desc>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="litv-ftv17">
     <title lang="zh">丰盛人生</title>
@@ -41233,19 +39789,6 @@
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="litv-ftv17">
     <title lang="zh">奔向标竿</title>
     <desc lang="zh">美国最具影响力的属灵领袖之一，华理克(Rick Warren)牧师与马鞍峰教会牧者团队，与您一起携手直奔属天标竿，得著属天奖赏！</desc>
-  </programme>
-  <programme start="20261209070000 +0800" stop="20261209080000 +0800" channel="4gtv-4gtv158">
-    <title lang="zh">理财达人秀</title>
-    <desc lang="zh">全台湾最精采好懂的理财影片！保险、股市、房地产、基金、投资观念，最实用的知识一看就通！投资新手到专家的讨论园地。</desc>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="4gtv-4gtv158">
-    <title lang="zh">财经透视线</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="4gtv-4gtv158">
-    <title lang="zh">台股线上</title>
-  </programme>
-  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="4gtv-4gtv158">
-    <title lang="zh">台股线上</title>
   </programme>
   <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="4gtv-4gtv158">
     <title lang="zh">台股线上</title>
