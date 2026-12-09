@@ -1,5 +1,17 @@
 [
     {
+        "url": "./epg/epg_4k.xml",
+        "priority": 1,
+        "remark": "4K源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
         "url": "./epg/cntv.xml.gz",
         "priority": 1,
         "remark": "央视官网源",
@@ -7,6 +19,44 @@
         "filter": {
             "excludeChannelNames": [
                 "CCTV中视购物"
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_hebei.xml.gz",
+        "priority": 1,
+        "remark": "河北官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_henan.xml.gz",
+        "priority": 1,
+        "remark": "河南官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": [
+              "*购物"  
+            ]
+        }
+    },
+    {
+        "url": "./epg/epg_iqilu.xml",
+        "priority": 1,
+        "remark": "山东官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
             ],
             "excludeChannelPatterns": []
         }
