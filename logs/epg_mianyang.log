@@ -1,4 +1,4 @@
-⚠️ 第 0 次请求失败，code: 0, err: Connection timed out after 10001 milliseconds
-⚠️ 第 1 次请求失败，code: 0, err: Connection timed out after 10001 milliseconds
-⚠️ 第 2 次请求失败，code: 0, err: Connection timed out after 10000 milliseconds
-❌ 页面抓取最终失败，HTTP状态码：0，GitHub 公网 IP 大概率被站点拦截
+⚠️ 第 0 次请求失败，code: 403, err: 
+⚠️ 第 1 次请求失败，code: 403, err: 
+⚠️ 第 2 次请求失败，code: 403, err: 
+❌ 页面抓取最终失败，HTTP状态码：403，GitHub 公网 IP 大概率被站点拦截
