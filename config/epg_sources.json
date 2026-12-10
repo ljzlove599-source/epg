@@ -232,7 +232,7 @@
     {
         "url": "./epg/epg_zhanjiang.xml",
         "priority": 1,
-        "remark": 广东湛江源",
+        "remark": "广东湛江源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [
@@ -244,7 +244,7 @@
     {
         "url": "./epg/epg_sichuan.xml",
         "priority": 1,
-        "remark": 四川电视源",
+        "remark": "四川电视源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [
@@ -256,7 +256,7 @@
     {
         "url": "./epg/epg_mianyang.xml",
         "priority": 1,
-        "remark": 四川绵阳源",
+        "remark": "四川绵阳源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [
@@ -268,7 +268,7 @@
     {
         "url": "./epg/epg_suzhou_tv.xml",
         "priority": 1,
-        "remark": 苏州官网源",
+        "remark": "苏州官网源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [
@@ -280,7 +280,7 @@
     {
         "url": "./epg/epg_datong_tv.xml",
         "priority": 1,
-        "remark": 山西大同官网源",
+        "remark": "山西大同官网源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [
@@ -499,85 +499,25 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/kuke31\/xmlgz\/main\/all.xml.gz",
-        "priority": 6,
-        "remark": "erw.cc",
+        "url": "./epg/epg_51zmt.xml.gz",
+        "priority": 4,
+        "remark": "老张的EPG",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [
-                "noepg",
-                "爱看导视"
+                "noepg"
             ],
             "excludeChannelPatterns": [
-                "CCTV*",
-                "*卫视",
-                "*购物",
-                "*购物*",
-                "聚鲨*"
-            ]
-        }
-    },
-    {
-        "url": "https:\/\/github.com\/Li-Xingyu\/ZJ_IPTV_EPG\/raw\/main\/epg.xml",
-        "priority": 12,
-        "remark": "Li-Xingyu 浙江移动",
-        "enabled": true,
-        "filter": {
-            "excludeChannelNames": [
-                "热播精选"
-            ],
-            "excludeChannelPatterns": [
-                "CCTV*",
-                "*卫视",
-                "*购物",
-                "*购物*",
-                "聚鲨*"
-            ]
-        }
-    },
-    {
-        "url": "https:\/\/epg.136605.xyz\/9days.xml.gz",
-        "priority": 13,
-        "remark": "136605",
-        "enabled": true,
-        "filter": {
-            "excludeChannelNames": [
-                "赣榆综合",
-                "泗洪综合"
-            ],
-            "excludeChannelPatterns": [
-                "CCTV*",
-                "*卫视",
                 "*购物",
                 "*购物*",
                 "聚鲨*",
-                "睢宁*",
-                "铜山*",
-                "*贾汪*",
-                "*沛县*",
-                "*新沂*",
-                "镇江*"
-            ]
-        }
-    },
-    {
-        "url": "https:\/\/liliu.serv00.net\/epg\/download.php\/cn.xml.gz",
-        "priority": 14,
-        "remark": "liliu",
-        "enabled": true,
-        "filter": {
-            "excludeChannelNames": [],
-            "excludeChannelPatterns": [
-                "CCTV*",
-                "*购物",
-                "*购物*",
-                "聚鲨*"
+                "求索*"
             ]
         }
     },
     {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/plsy1\/epg\/main\/e\/seven-days.xml.gz",
-        "priority": 17,
+        "priority": 4,
         "remark": "plsy1",
         "enabled": true,
         "filter": {
@@ -610,6 +550,8 @@
                 "黑龙江卫视",
                 "吉林卫视",
                 "青海卫视",
+                "宁夏卫视",
+                "北京纪实科教",
                 "生态环境",
                 "卡酷少儿",
                 "优漫卡通",
@@ -617,30 +559,192 @@
                 "先锋乒羽"
             ],
             "excludeChannelPatterns": [
+                "*购物",
+                "*购物*",
+                "聚鲨*",
+                "CHC*",
+                "求索*"
+            ]
+        }
+    },
+    {
+        "url": "./epg/baoer.xml",
+        "priority": 4,
+        "remark": "baoer",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                "noepg"
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/zzq1234567890\/epg\/refs\/heads\/main\/swepg.xml.gz",
+        "priority": 5,
+        "remark": "zzq12345",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                "浙江好易购"
+            ],
+            "excludeChannelPatterns": [
+                "*购物",
+                "*购物*",
+                "聚鲨*"
+            ],
+            "excludeProgramKeywords": []
+        }
+    },
+    {
+        "url": "./epg/epg_gangtai.xml.gz",
+        "priority": 5,
+        "remark": "港台源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                "测试频道",
+                "浙江好易购"
+            ],
+            "excludeChannelPatterns": [
+                "CCTV*",
+                "*飞速看",
+                "*(免费)",
+                "*购物",
+                "*购物*",
+                "聚鲨*"
+            ],
+            "excludeProgramKeywords": []
+        }
+    },
+    {
+        "url": "https:\/\/vip.erw.cc\/all.gz?k=Ctf3vUE5Sve9MyLG",
+        "priority": 6,
+        "remark": "erw.cc",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                "noepg"
+            ],
+            "excludeChannelPatterns": [
+                "*购物",
+                "*购物*",
+                "聚鲨*"
+            ]
+        }
+    },
+    {
+        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/liliu2y\/epg\/main\/epg\/cn.xml.gz",
+        "priority": 7,
+        "remark": "liliu2y",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": [
+                "求索*"
+            ]
+        }
+    },
+    {
+        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/880824\/epg\/main\/e.xml.gz",
+        "priority": 10,
+        "remark": "880824",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                "浙江好易购",
+                "求索科学",
+                "求索动物",
+                "求索记录",
+                "求索生活",
+                "求索纪录"
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/Li-Xingyu\/ZJ_IPTV_EPG\/main\/epg.xml",
+        "priority": 12,
+        "remark": "Li-Xingyu 浙江移动",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                "热播精选"
+            ],
+            "excludeChannelPatterns": [
                 "CCTV*",
                 "*卫视",
                 "*购物",
                 "*购物*",
-                "聚鲨*",
-                "CHC*"
+                "聚鲨*"
+            ],
+            "excludeProgramKeywords": []
+        }
+    },
+    {
+        "url": "./epg/epg_gitv.xml.gz",
+        "priority": 13,
+        "remark": "江苏银河源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "https:\/\/liliu.serv00.net\/epg\/cn.xml.gz",
+        "priority": 14,
+        "remark": "liliu",
+        "enabled": false,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": [
+                "CCTV*",
+                "*购物",
+                "*购物*",
+                "聚鲨*"
             ]
         }
     },
     {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/zzq12345\/myepg\/main\/epg112114.xml",
-        "priority": 18,
+        "priority": 17,
         "remark": "112114",
+        "enabled": false,
+        "filter": {
+            "excludeChannelNames": [
+                "DOX4K"
+            ],
+            "excludeChannelPatterns": [
+                "*购物",
+                "*购物*",
+                "聚鲨*",
+                "求索*"
+            ]
+        }
+    },
+    {
+        "url": "http:\/\/192.168.25.200\/epg\/epg_sources\/epg_tvmao.xml.gz",
+        "priority": 17,
+        "remark": "电视猫",
+        "enabled": false,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "https:\/\/xinman939.github.io\/my-epg\/epg.xml.gz",
+        "priority": 18,
+        "remark": "xinman939",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [],
             "excludeChannelPatterns": [
-                "CCTV*",
-                "*卫视",
-                "河*",
-                "NEWTV*",
                 "*购物",
                 "*购物*",
-                "聚鲨*"
+                "聚鲨*",
+                "求索*"
             ]
         }
     },
@@ -687,33 +791,85 @@
                 "沂水*",
                 "安徽*",
                 "北京*"
-            ]
+            ],
+            "excludeProgramKeywords": []
         }
     },
     {
-        "url": "https:\/\/xinman939.github.io\/my-epg\/epg.xml.gz",
+        "url": "https:\/\/epg.136605.xyz\/9days.xml.gz",
         "priority": 19,
-        "remark": "xinman939",
+        "remark": "136605",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+                "赣榆综合",
+                "泗洪综合"
+            ],
+            "excludeChannelPatterns": [
+                "*购物",
+                "*购物*",
+                "聚鲨*",
+                "睢宁*",
+                "铜山*",
+                "*贾汪*",
+                "*沛县*",
+                "*新沂*",
+                "镇江*"
+            ],
+            "excludeProgramKeywords": []
+        }
+    },
+    {
+        "url": "http:\/\/192.168.25.200\/epg\/epg_sources\/tvmao_all_epg.xml",
+        "priority": 20,
+        "remark": "电视猫央卫付费源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [],
             "excludeChannelPatterns": [
-                "CCTV*",
-                "*卫视",
                 "*购物",
                 "*购物*",
-                "聚鲨*"
+                "聚鲨*",
+                "华数*",
+                "求索*",
+                "中教*",
+                "HD*",
+                "星元*",
+                "IPTV*"
             ]
         }
     },
     {
-        "url": "https:\/\/github.com\/z2392693938\/sd-epg\/raw\/main\/sdyx.xml.gz",
+        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/ljzlove599-source\/epg\/main\/epg_sources\/mod_epg.xml",
         "priority": 20,
-        "remark": "z239269393",
+        "remark": "台湾中华电信 MOD 数据源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [],
-            "excludeChannelPatterns": []
+            "excludeChannelPatterns": [],
+            "excludeProgramKeywords": []
+        }
+    },
+    {
+        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/ljzlove599-source\/epg\/main\/epg_sources\/kbro_epg.xml",
+        "priority": 20,
+        "remark": "台湾大宽频(kbro\/TWM)EPG 数据源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": [],
+            "excludeProgramKeywords": []
+        }
+    },
+    {
+        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/ljzlove599-source\/epg\/main\/epg_sources\/epg_elta.xml",
+        "priority": 20,
+        "remark": "台湾 ELTA OTT数据源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": [],
+            "excludeProgramKeywords": []
         }
     }
 ]
