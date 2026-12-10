@@ -206,6 +206,78 @@
         }
     },
     {
+        "url": "./epg/tdm_epg.xml",
+        "priority": 1,
+        "remark": "澳门官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_guangdong.xml.gz",
+        "priority": 1,
+        "remark": "litiande03 广东电信源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_zhanjiang.xml",
+        "priority": 1,
+        "remark": 广东湛江源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_sichuan.xml",
+        "priority": 1,
+        "remark": 四川电视源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_mianyang.xml",
+        "priority": 1,
+        "remark": 四川绵阳源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_suzhou_tv.xml",
+        "priority": 1,
+        "remark": 苏州官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/magihub\/EPG\/main\/epg.xml.gz",
         "priority": 1,
         "remark": "南通如东镇江源",
