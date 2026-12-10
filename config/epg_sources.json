@@ -278,6 +278,108 @@
         }
     },
     {
+        "url": "./epg/epg_datong_tv.xml",
+        "priority": 1,
+        "remark": 山西大同官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_asia.xml",
+        "priority": 1,
+        "remark": "亚洲卫视官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_fenghuang.xml.gz",
+        "priority": 1,
+        "remark": "凤凰官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_sz4k.xml",
+        "priority": 1,
+        "remark": "苏州4K源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_qingdao.xml",
+        "priority": 1,
+        "remark": "青岛官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_rthk_tv.xml",
+        "priority": 1,
+        "remark": "RTHK官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/4g.xml",
+        "priority": 1,
+        "remark": "4gtv(四季)官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/hami.xml",
+        "priority": 1,
+        "remark": "hami官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_tvb.xml.gz",
+        "priority": 1,
+        "remark": "TVB官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_tvb.xml.gz",
+        "priority": 1,
+        "remark": "TVB官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/magihub\/EPG\/main\/epg.xml.gz",
         "priority": 1,
         "remark": "南通如东镇江源",
@@ -289,16 +391,7 @@
             ]
         }
     },
-    {
-        "url": "http:\/\/192.168.25.200\/epg\/xml\/epg_asia.xml",
-        "priority": 1,
-        "remark": "亚洲卫视官网源",
-        "enabled": true,
-        "filter": {
-            "excludeChannelNames": [],
-            "excludeChannelPatterns": []
-        }
-    },
+    
     {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/zzzz0317\/beijing-unicom-iptv-playlist\/main\/epg.xml.gz",
         "priority": 1,
