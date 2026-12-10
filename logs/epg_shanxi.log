@@ -2,8 +2,8 @@
 =====================================
 正在采集：山西卫视 [SXTV1]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV1.json
-HTTP状态码: 0 
-CURL错误: Connection timed out after 8002 milliseconds
+HTTP状态码: 410 
+JSON解析失败！
 【失败】山西卫视 获取数据异常
 
 =====================================
