@@ -62,6 +62,126 @@
         }
     },
     {
+        "url": "./epg/epg_shanxi.xml",
+        "priority": 1,
+        "remark": "山西官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_shaanxi_tv.xml",
+        "priority": 1,
+        "remark": "陕西官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_fujian_tv.xml",
+        "priority": 1,
+        "remark": "福建官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_zhejiang.xml.gz",
+        "priority": 1,
+        "remark": "浙江官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_jiangsu.xml",
+        "priority": 1,
+        "remark": "江苏官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_jiangxi.xml",
+        "priority": 1,
+        "remark": "江西官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_guangxixi.xml",
+        "priority": 1,
+        "remark": "广西官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+             "乐思购频道",  
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_yunnan.xml",
+        "priority": 1,
+        "remark": "云南官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_hainan_tv.xml",
+        "priority": 1,
+        "remark": "海南官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_xinjiang.xml",
+        "priority": 1,
+        "remark": "新疆官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/magihub\/EPG\/main\/epg.xml.gz",
         "priority": 1,
         "remark": "南通如东镇江源",
