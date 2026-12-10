@@ -1,14 +1,12 @@
 <?php
 /**
  * 亚洲卫视EPG抓取生成XMLTV
- * ✅ 自动适配 Windows本地 / 群晖NAS Linux 双环境
- * ✅ 自动创建目录，屏蔽错误输出，防止污染XML
- * ✅ 增加调试开关，正式运行自动删除debug_page.html
+ * ✅ 统一相对路径：以脚本所在目录为基准
+ * ✅ XML 只写入文件，不输出到标准输出（不会跑到日志）
+ * ✅ 自动创建目录，日志单独保存
  */
-// 屏蔽警告输出，避免污染XML
 error_reporting(E_ALL ^ E_WARNING);
 ini_set('display_errors', 0);
-ob_start();
 ini_set('default_charset', 'UTF-8');
 mb_internal_encoding('UTF-8');
 ini_set("max_execution_time", 0);
@@ -17,22 +15,19 @@ ini_set('date.timezone','Asia/Shanghai');
 // ========= 调试开关：true保留debug网页，false抓取后自动删除 =========
 define('EPG_DEBUG', false);
 
-// ========= 自动识别系统，设置存储根路径 =========
-if (strpos(PHP_OS, 'WIN') !== false) {
-    // Windows本地调试：脚本同目录 epg_sources
-    $basePath = __DIR__ . DIRECTORY_SEPARATOR . 'xml' . DIRECTORY_SEPARATOR;
-} else {
-    // 群晖Linux
-    $basePath = '/volume1/web/epg/';
-}
-// 递归自动创建文件夹
-if (!file_exists($basePath)) {
-    mkdir($basePath, 0755, true);
-}
-$logPath     = $basePath . 'logs/epg_asia_error.log';
+// ========= 统一基准：脚本所在目录，不再硬编码群晖绝对路径 =========
+$basePath = __DIR__ . DIRECTORY_SEPARATOR;
+$xmlPath     = $basePath . 'epg_sources' . DIRECTORY_SEPARATOR . 'epg_asia.xml';
+$logPath     = $basePath . 'logs' . DIRECTORY_SEPARATOR . 'epg_asia_error.log';
+$saveLogPath = $basePath . 'logs' . DIRECTORY_SEPARATOR . 'epg_asia_log.txt';
 $debugPath   = $basePath . 'debug_page.html';
-$xmlPath     = $basePath . 'epg_sources/epg_asia.xml';
-$saveLogPath = $basePath . 'logs/epg_asia_log.txt';
+
+// 自动创建目录
+foreach ([$basePath . 'epg_sources', $basePath . 'logs'] as $dir) {
+    if (!file_exists($dir)) {
+        mkdir($dir, 0755, true);
+    }
+}
 
 // 日志大小限制：超过2MB清空日志
 if(file_exists($logPath) && filesize($logPath) > 2*1024*1024){
@@ -128,7 +123,6 @@ function generateXML($programData) {
 // ===================== 核心执行逻辑 =====================
 $programData = [];
 $errorOccurred = false;
-ob_clean();
 
 $targetUrl = 'https://www.asiasatv.com/zb';
 $ch = curl_init();
@@ -181,29 +175,21 @@ if ($curlError || $htmlContent === false) {
     }
 }
 
-// 再次清空缓冲区，杜绝多余输出
-ob_clean();
-header('Content-Type: application/xml; charset=UTF-8');
-
 if ($errorOccurred) {
-    $outputXml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-    $outputXml .= '<tv generator-info-name="TBC有線">' . "\n";
-    $outputXml .= '  <error>数据获取失败，请查看日志</error>' . "\n";
-    $outputXml .= '</tv>';
-    echo $outputXml;
+    // 失败：写日志，不输出XML到stdout；你也可以选择不生成文件
+    log_error("采集流程失败，不生成有效epg_asia.xml", $logPath);
+    exit(1);
 } else {
     $xmlContent = generateXML($programData);
-    echo $xmlContent;
-
     $saveResult = file_put_contents($xmlPath, $xmlContent);
 
     if ($saveResult !== false) {
         $logContent = date('Y-m-d H:i:s') . " - XML生成完成，保存路径：{$xmlPath}，大小：{$saveResult} 字节\n";
         file_put_contents($saveLogPath, $logContent, FILE_APPEND | LOCK_EX);
+        exit(0);
     } else {
         log_error("XML文件保存失败，请检查{$xmlPath}的写入权限", $logPath);
+        exit(1);
     }
 }
-ob_end_flush();
-exit;
-?>
+
