@@ -370,9 +370,19 @@
         }
     },
     {
-        "url": "./epg/epg_tvb.xml.gz",
+        "url": "./epg/epg_nowtv.xml.gz",
         "priority": 1,
-        "remark": "TVB官网源",
+        "remark": "NOWTV官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_hoy.xml.gz",
+        "priority": 1,
+        "remark": "HOY官网源",
         "enabled": true,
         "filter": {
             "excludeChannelNames": [],
@@ -391,10 +401,19 @@
             ]
         }
     },
-    
+    {
+        "url": "./epg/epg_ysp.xml",
+        "priority": 2,
+        "remark": "央视频官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
     {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/zzzz0317\/beijing-unicom-iptv-playlist\/main\/epg.xml.gz",
-        "priority": 1,
+        "priority": 2,
         "remark": "北京联通IPTV源",
         "enabled": true,
         "filter": {
@@ -408,6 +427,56 @@
                 "家有*",
                 "央广*"
             ]
+        }
+    },
+    {
+        "url": "./epg/epg_zhongtianam.xml",
+        "priority": 2,
+        "remark": "中天北美台官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/ofiii.xml",
+        "priority": 2,
+        "remark": "ofiii官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/litv_epg.xml",
+        "priority": 2,
+        "remark": "litv官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_tbc.xml.gz",
+        "priority": 2,
+        "remark": "台湾TBC官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_migu.xml",
+        "priority": 2,
+        "remark": "咪咕源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [],
+            "excludeChannelPatterns": []
         }
     },
     {
