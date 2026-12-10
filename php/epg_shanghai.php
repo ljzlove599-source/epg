@@ -1,3 +1,4 @@
+<?php
 date_default_timezone_set('Asia/Shanghai');
 // ===================== 【全局统一配置区】相对路径版 =====================
 $base = __DIR__;
