@@ -15,28 +15,50 @@ $filterAds = false;     // 是否过滤广告：true=过滤，false=保留所有
 $saveDir = __DIR__ . DIRECTORY_SEPARATOR . $saveSubDir . DIRECTORY_SEPARATOR;
 $savePath = $saveDir . $saveFileName;
 
-// ===================== 抓取页面 =====================
+// ===================== 抓取页面（增强版，带重试 + 全套头） =====================
 $url = 'http://www.myntv.cn/html/zb/jmd.asp';
 
-$ch = curl_init($url);
-curl_setopt_array($ch, [
-    CURLOPT_RETURNTRANSFER => true,
-    CURLOPT_FOLLOWLOCATION => true,
-    CURLOPT_TIMEOUT => 20,
-    CURLOPT_SSL_VERIFYPEER => false,
-    CURLOPT_SSL_VERIFYHOST => false,
-    CURLOPT_USERAGENT => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36',
-    CURLOPT_HTTPHEADER => [
-        'Referer: http://www.myntv.cn/',
-        'Accept-Language: zh-CN,zh;q=0.9'
-    ]
-]);
-$html = curl_exec($ch);
-$httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-curl_close($ch);
+$maxRetry = 2;
+$html = '';
+$httpCode = 0;
+for ($retry = 0; $retry <= $maxRetry; $retry++) {
+    $ch = curl_init($url);
+    curl_setopt_array($ch, [
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_FOLLOWLOCATION => true,
+        CURLOPT_TIMEOUT => 20,
+        CURLOPT_CONNECTTIMEOUT => 10,
+        CURLOPT_SSL_VERIFYPEER => false,
+        CURLOPT_SSL_VERIFYHOST => false,
+        CURLOPT_USERAGENT => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+        CURLOPT_HTTPHEADER => [
+            'Referer: http://www.myntv.cn/html/zb/jmd.asp',
+            'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+            'Accept-Language: zh-CN,zh;q=0.9',
+            'Accept-Encoding: gzip, deflate',
+            'Connection: keep-alive',
+            'Upgrade-Insecure-Requests: 1',
+            'DNT: 1'
+        ],
+        CURLOPT_ENCODING => 'gzip, deflate',
+        CURLOPT_COOKIEJAR => '/tmp/myntv_cookie.txt',
+        CURLOPT_COOKIEFILE => '/tmp/myntv_cookie.txt',
+    ]);
+    $html = curl_exec($ch);
+    $httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    $curlErr = curl_error($ch);
+    curl_close($ch);
+
+    if ($httpCode === 200 && !empty($html)) {
+        break;
+    }
+    echo "⚠️ 第 {$retry} 次请求失败，code: {$httpCode}, err: {$curlErr}\n";
+    sleep(1 + rand(0,2));
+}
 
 if ($httpCode != 200 || empty($html)) {
-    die("❌ 页面抓取失败，HTTP状态码：{$httpCode}");
+    echo "❌ 页面抓取最终失败，HTTP状态码：{$httpCode}，GitHub 公网 IP 大概率被站点拦截\n";
+    exit(1);
 }
 
 // 转码：GBK全兼容
