@@ -9,11 +9,6 @@ class JstvEpg
     const BASE_URL   = 'https://live-lizhi.jstv.com';
     const AUTH_HOST  = 'https://api-auth-lizhi.jstv.com';
 
-    // ==========【默认输出路径配置区，可直接修改】==========
-    // 示例写法：
-    // Windows绝对路径：'D:/epg/jstv.xml'
-    // 群晖Linux绝对路径：'/volume1/share/www/epg/jstv.xml'
-    // 相对子目录：'epg_output/jstv.xml'
     private string $defaultOutputPath = __DIR__ . DIRECTORY_SEPARATOR . 'epg_sources/epg_jiangsu.xml';
 
     public array $channels = [
@@ -32,7 +27,6 @@ class JstvEpg
 
     public function __construct()
     {
-        // token缓存文件放在脚本同目录，跨系统自动分隔符
         $this->cacheFile = __DIR__ . DIRECTORY_SEPARATOR . 'jstv_token.cache';
     }
 
@@ -59,7 +53,11 @@ class JstvEpg
 
     protected function random32(): string
     {
-        return bin2hex(random_bytes(16));
+        try {
+            return bin2hex(random_bytes(16));
+        } catch (Exception $e) {
+            return bin2hex(openssl_random_pseudo_bytes(16));
+        }
     }
 
     public function getAccessToken(): string
@@ -70,85 +68,113 @@ class JstvEpg
                 echo "[CACHE] 复用缓存Token\n";
                 return $data['token'];
             }
-            unlink($this->cacheFile);
+            @unlink($this->cacheFile);
         }
 
-        $uuid = $this->random32();
-        $path = "/JwtAuth/GetWebToken?AppID=" . self::APP_ID;
-        $paramsStr = "appId" . self::APP_ID . "platform" . self::PLATFORM . "uuid" . $uuid;
-        $tm = time();
-        $signRaw = self::APP_SECRET . $path . $paramsStr . $tm;
-        $sign = md5($signRaw);
-        $tt = $this->calculateTimeStamp($tm);
+        $maxRetry = 2;
+        for ($r = 0; $r <= $maxRetry; $r++) {
+            try {
+                $uuid = $this->random32();
+                $path = "/JwtAuth/GetWebToken?AppID=" . self::APP_ID;
+                $paramsStr = "appId" . self::APP_ID . "platform" . self::PLATFORM . "uuid" . $uuid;
+                $tm = time();
+                $signRaw = self::APP_SECRET . $path . $paramsStr . $tm;
+                $sign = md5($signRaw);
+                $tt = $this->calculateTimeStamp($tm);
 
-        $url = self::AUTH_HOST . $path . "&TT={$tt}&Sign={$sign}";
+                $url = self::AUTH_HOST . $path . "&TT={$tt}&Sign={$sign}";
 
-        $postData = json_encode([
-            "appId"    => self::APP_ID,
-            "platform" => self::PLATFORM,
-            "uuid"     => $uuid
-        ]);
+                $postData = json_encode([
+                    "appId"    => self::APP_ID,
+                    "platform" => self::PLATFORM,
+                    "uuid"     => $uuid
+                ]);
 
-        $resp = $this->httpPost($url, $postData, [
-            'Content-Type: application/json;charset=utf-8',
-            'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-        ]);
+                $resp = $this->httpPost($url, $postData, [
+                    'Content-Type: application/json;charset=utf-8',
+                    'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+                ]);
 
-        $json = json_decode($resp, true);
-        if (json_last_error() !== JSON_ERROR_NONE) {
-            throw new Exception("返回非JSON：" . $resp);
+                $json = json_decode($resp, true);
+                if (json_last_error() !== JSON_ERROR_NONE) {
+                    throw new Exception("返回非JSON：" . $resp);
+                }
+                if (!isset($json['code']) || $json['code'] !== 200) {
+                    $msg = $json['message'] ?? 'unknown';
+                    throw new Exception("鉴权失败 code=" . ($json['code'] ?? 'null') . " msg:{$msg}");
+                }
+
+                $token = $json['data']['accessToken'];
+                file_put_contents($this->cacheFile, json_encode([
+                    'token'  => $token,
+                    'expire' => time() + 3600
+                ]));
+                echo "[GET NEW TOKEN] 获取成功\n";
+                return $token;
+            } catch (Exception $e) {
+                echo "[WARN] 鉴权尝试 {$r} 失败：" . $e->getMessage() . "\n";
+                sleep(1);
+            }
         }
-
-        if (!isset($json['code']) || $json['code'] !== 200) {
-            $msg = $json['message'] ?? 'unknown';
-            throw new Exception("鉴权失败 code=" . ($json['code'] ?? 'null') . " msg:{$msg}");
-        }
-
-        $token = $json['data']['accessToken'];
-        file_put_contents($this->cacheFile, json_encode([
-            'token'  => $token,
-            'expire' => time() + 3600
-        ]));
-        echo "[GET NEW TOKEN] 获取成功\n";
-        return $token;
+        throw new Exception("多次重试获取 accessToken 失败");
     }
 
     protected function httpPost(string $url, string $body, array $headers = []): string
     {
-        $ch = curl_init($url);
-        curl_setopt_array($ch, [
-            CURLOPT_POST => true,
-            CURLOPT_POSTFIELDS => $body,
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_TIMEOUT => 15,
-            CURLOPT_FOLLOWLOCATION => true,
-            CURLOPT_HTTPHEADER => $headers,
-            CURLOPT_SSL_VERIFYPEER => false,
-            CURLOPT_SSL_VERIFYHOST => false,
-        ]);
-        $res = curl_exec($ch);
-        $err = curl_error($ch);
-        curl_close($ch);
-        if ($err) throw new Exception("curl错误: {$err}");
-        return $res;
+        $maxRetry = 2;
+        for ($r = 0; $r <= $maxRetry; $r++) {
+            $ch = curl_init($url);
+            curl_setopt_array($ch, [
+                CURLOPT_POST => true,
+                CURLOPT_POSTFIELDS => $body,
+                CURLOPT_RETURNTRANSFER => true,
+                CURLOPT_TIMEOUT => 15,
+                CURLOPT_CONNECTTIMEOUT => 8,
+                CURLOPT_FOLLOWLOCATION => true,
+                CURLOPT_HTTPHEADER => $headers,
+                CURLOPT_SSL_VERIFYPEER => false,
+                CURLOPT_SSL_VERIFYHOST => false,
+            ]);
+            $res = curl_exec($ch);
+            $err = curl_error($ch);
+            $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+            curl_close($ch);
+
+            if (!$err && $code >= 200 && $code < 300 && $res !== false) {
+                return $res;
+            }
+            echo "[WARN] POST 重试 {$r}, code:{$code}, err:{$err}\n";
+            sleep(1);
+        }
+        throw new Exception("curl POST 多次失败");
     }
 
     protected function httpGet(string $url, array $headers = []): string
     {
-        $ch = curl_init($url);
-        curl_setopt_array($ch, [
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_TIMEOUT => 15,
-            CURLOPT_FOLLOWLOCATION => true,
-            CURLOPT_HTTPHEADER => $headers,
-            CURLOPT_SSL_VERIFYPEER => false,
-            CURLOPT_SSL_VERIFYHOST => false,
-        ]);
-        $res = curl_exec($ch);
-        $err = curl_error($ch);
-        curl_close($ch);
-        if ($err) throw new Exception("curl error: {$err}");
-        return $res;
+        $maxRetry = 2;
+        for ($r = 0; $r <= $maxRetry; $r++) {
+            $ch = curl_init($url);
+            curl_setopt_array($ch, [
+                CURLOPT_RETURNTRANSFER => true,
+                CURLOPT_TIMEOUT => 15,
+                CURLOPT_CONNECTTIMEOUT => 8,
+                CURLOPT_FOLLOWLOCATION => true,
+                CURLOPT_HTTPHEADER => $headers,
+                CURLOPT_SSL_VERIFYPEER => false,
+                CURLOPT_SSL_VERIFYHOST => false,
+            ]);
+            $res = curl_exec($ch);
+            $err = curl_error($ch);
+            $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+            curl_close($ch);
+
+            if (!$err && $code >= 200 && $code < 300 && $res !== false) {
+                return $res;
+            }
+            echo "[WARN] GET 重试 {$r}, code:{$code}, err:{$err}\n";
+            sleep(1);
+        }
+        throw new Exception("curl GET 多次失败");
     }
 
     public function fetchChannelEpg(string $chanId, string $token): array
@@ -177,7 +203,12 @@ class JstvEpg
     public function buildProgramList(): array
     {
         $allPrograms = [];
-        $token = $this->getAccessToken();
+        try {
+            $token = $this->getAccessToken();
+        } catch (Exception $e) {
+            echo "[FATAL] 获取 token 失败：" . $e->getMessage() . "\n";
+            return [];
+        }
 
         foreach ($this->channels as $ch) {
             [$cid, $cname] = [$ch['id'], $ch['name']];
@@ -218,16 +249,15 @@ class JstvEpg
         return $allPrograms;
     }
 
-    /**
-     * 生成XML文件，自动创建目标目录
-     */
-    public function buildXml(array $programs, string $outputPath)
+    public function buildXml(array $programs, string $outputPath): bool
     {
-        // 统一路径分隔符，兼容Windows/Linux
+        if (empty($programs)) {
+            echo "[WARN] 节目列表为空，跳过写入 XML\n";
+            return false;
+        }
         $outputPath = str_replace(['\\', '/'], DIRECTORY_SEPARATOR, $outputPath);
         $saveDir = dirname($outputPath);
 
-        // 目录不存在自动创建（递归）
         if (!is_dir($saveDir)) {
             mkdir($saveDir, 0755, true);
             echo "[INFO] 自动创建目录：{$saveDir}\n";
@@ -261,8 +291,13 @@ class JstvEpg
             $tv->appendChild($progNode);
         }
 
-        $dom->save($outputPath);
-        echo "\n📁 XML已生成：{$outputPath}\n";
+        $ok = $dom->save($outputPath);
+        if ($ok) {
+            echo "\n📁 XML已生成：{$outputPath}\n";
+        } else {
+            echo "[ERROR] DOM save 写入失败：{$outputPath}\n";
+        }
+        return $ok;
     }
 
     public function getDefaultOutputPath(): string
@@ -280,27 +315,31 @@ function int32(int $n): int
     return $n;
 }
 
+// PHP7 兼容替代 str_starts_with
+function php7_starts_with($str, $prefix)
+{
+    return substr($str, 0, strlen($prefix)) === $prefix;
+}
+
 // ===================== 入口启动逻辑 =====================
 $client = new JstvEpg();
 $outputFile = $client->getDefaultOutputPath();
 
-// 解析CLI启动参数 php jstv.php --out=/xxx/xxx.xml
 if (!empty($argv)) {
     foreach ($argv as $arg) {
-        if (str_starts_with($arg, '--out=')) {
+        if (php7_starts_with($arg, '--out=')) {
             $outputFile = substr($arg, 6);
             break;
         }
     }
 }
 
-// 清理旧缓存
-$cachePath = __DIR__ . DIRECTORY_SEPARATOR . 'jstv_token.cache';
-if(file_exists($cachePath)){
-    unlink($cachePath);
-    echo "清除旧token缓存\n";
+$programList = $client->buildProgramList();
+$writeOk = $client->buildXml($programList, $outputFile);
+
+if ($writeOk) {
+    exit(0);
+} else {
+    exit(1);
 }
 
-// 执行采集生成
-$programList = $client->buildProgramList();
-$client->buildXml($programList, $outputFile);
