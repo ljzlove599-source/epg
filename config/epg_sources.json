@@ -182,6 +182,30 @@
         }
     },
     {
+        "url": "./epg/epg_chongqing.xml.gz",
+        "priority": 1,
+        "remark": "重庆源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
+        "url": "./epg/epg_shanghai.xml.gz",
+        "priority": 1,
+        "remark": "上海官网源",
+        "enabled": true,
+        "filter": {
+            "excludeChannelNames": [
+               
+            ],
+            "excludeChannelPatterns": []
+        }
+    },
+    {
         "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/magihub\/EPG\/main\/epg.xml.gz",
         "priority": 1,
         "remark": "南通如东镇江源",
