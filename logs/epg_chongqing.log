@@ -1,13 +1,16 @@
-[2026-12-10 14:39:29] [INFO] 成功获取运行锁
-[2026-12-10 14:39:29] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
-[2026-12-10 14:39:29] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
-[2026-12-10 14:39:29] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
-[2026-12-10 14:39:29] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
-[2026-12-10 14:39:29] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
-[2026-12-10 14:39:29] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
-[2026-12-10 14:39:29] [INFO] 全部源处理完毕，共 1 个唯一频道，119 条节目
-[2026-12-10 14:39:29] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清)
-[2026-12-10 14:39:29] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：19011
-[2026-12-10 14:39:29] [INFO] 任务结束。频道：1，节目：119
-[2026-12-10 14:39:29] [INFO] ====== EPG Filter End ======
+[2026-12-10 21:55:27] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/epg_sources/
+PHP Warning:  file_put_contents(/home/runner/work/epg/epg/php/logs/epg_chongqing.log): Failed to open stream: No such file or directory in /home/runner/work/epg/epg/php/epg_chongqing.php on line 46
+[2026-12-10 21:55:27] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/logs/
+[2026-12-10 21:55:27] [INFO] 成功获取运行锁
+[2026-12-10 21:55:27] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
+[2026-12-10 21:55:27] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
+[2026-12-10 21:55:27] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
+[2026-12-10 21:55:27] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
+[2026-12-10 21:55:27] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
+[2026-12-10 21:55:27] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
+[2026-12-10 21:55:28] [INFO] 全部源处理完毕，共 1 个唯一频道，99 条节目
+[2026-12-10 21:55:28] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清)
+[2026-12-10 21:55:28] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：15734
+[2026-12-10 21:55:28] [INFO] 任务结束。频道：1，节目：99
+[2026-12-10 21:55:28] [INFO] ====== EPG Filter End ======
 

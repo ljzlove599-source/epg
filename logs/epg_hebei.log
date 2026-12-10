@@ -1,111 +1,111 @@
-[2026-12-10 14:39:29] [INFO] ====== 河北EPG合并采集脚本启动 ======
-[2026-12-10 14:39:29] [INFO] 开始抓取河北广电API源，采集日期偏移: -2,-1,0,1,2
-[2026-12-10 14:39:29] [INFO] 抓取省级频道: 河北卫视 频道ID:462
+[2026-12-10 21:55:27] [INFO] ====== 河北EPG合并采集脚本启动 ======
+[2026-12-10 21:55:27] [INFO] 开始抓取河北广电API源，采集日期偏移: -2,-1,0,1,2
+[2026-12-10 21:55:27] [INFO] 抓取省级频道: 河北卫视 频道ID:462
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:30] [INFO]   日期2026-12-08 获取节目 0 条
+[2026-12-10 21:55:28] [INFO]   日期2026-12-08 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:34] [INFO]   日期2026-12-09 获取节目 0 条
+[2026-12-10 21:55:29] [INFO]   日期2026-12-09 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:35] [INFO]   日期2026-12-10 获取节目 0 条
+[2026-12-10 21:55:30] [INFO]   日期2026-12-10 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:36] [INFO]   日期2026-12-11 获取节目 0 条
+[2026-12-10 21:55:33] [INFO]   日期2026-12-11 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:37] [INFO]   日期2026-12-12 获取节目 0 条
-[2026-12-10 14:39:37] [INFO] 抓取省级频道: 河北经济生活 频道ID:114
+[2026-12-10 21:55:35] [INFO]   日期2026-12-12 获取节目 0 条
+[2026-12-10 21:55:35] [INFO] 抓取省级频道: 河北经济生活 频道ID:114
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:39] [INFO]   日期2026-12-08 获取节目 0 条
+[2026-12-10 21:55:38] [INFO]   日期2026-12-08 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:42] [INFO]   日期2026-12-09 获取节目 0 条
+[2026-12-10 21:55:41] [INFO]   日期2026-12-09 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:43] [INFO]   日期2026-12-10 获取节目 0 条
+[2026-12-10 21:55:43] [INFO]   日期2026-12-10 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:44] [INFO]   日期2026-12-11 获取节目 0 条
+[2026-12-10 21:55:44] [INFO]   日期2026-12-11 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:45] [INFO]   日期2026-12-12 获取节目 0 条
-[2026-12-10 14:39:45] [INFO] 抓取省级频道: 河北都市 频道ID:62
+[2026-12-10 21:55:45] [INFO]   日期2026-12-12 获取节目 0 条
+[2026-12-10 21:55:45] [INFO] 抓取省级频道: 河北都市 频道ID:62
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:46] [INFO]   日期2026-12-08 获取节目 0 条
+[2026-12-10 21:55:47] [INFO]   日期2026-12-08 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:49] [INFO]   日期2026-12-09 获取节目 0 条
+[2026-12-10 21:55:49] [INFO]   日期2026-12-09 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:50] [INFO]   日期2026-12-10 获取节目 0 条
+[2026-12-10 21:55:50] [INFO]   日期2026-12-10 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:52] [INFO]   日期2026-12-11 获取节目 0 条
+[2026-12-10 21:55:51] [INFO]   日期2026-12-11 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:53] [INFO]   日期2026-12-12 获取节目 0 条
-[2026-12-10 14:39:53] [INFO] 抓取省级频道: 河北文旅体育 频道ID:334
+[2026-12-10 21:55:57] [INFO]   日期2026-12-12 获取节目 0 条
+[2026-12-10 21:55:57] [INFO] 抓取省级频道: 河北文旅体育 频道ID:334
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:54] [INFO]   日期2026-12-08 获取节目 0 条
+[2026-12-10 21:56:01] [INFO]   日期2026-12-08 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:56] [INFO]   日期2026-12-09 获取节目 0 条
+[2026-12-10 21:56:04] [INFO]   日期2026-12-09 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:58] [INFO]   日期2026-12-10 获取节目 0 条
+[2026-12-10 21:56:06] [INFO]   日期2026-12-10 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:39:59] [INFO]   日期2026-12-11 获取节目 0 条
+[2026-12-10 21:56:07] [INFO]   日期2026-12-11 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:00] [INFO]   日期2026-12-12 获取节目 0 条
-[2026-12-10 14:40:00] [INFO] 抓取省级频道: 河北少儿科教 频道ID:70
+[2026-12-10 21:56:08] [INFO]   日期2026-12-12 获取节目 0 条
+[2026-12-10 21:56:08] [INFO] 抓取省级频道: 河北少儿科教 频道ID:70
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:01] [INFO]   日期2026-12-08 获取节目 0 条
+[2026-12-10 21:56:09] [INFO]   日期2026-12-08 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:03] [INFO]   日期2026-12-09 获取节目 0 条
+[2026-12-10 21:56:11] [INFO]   日期2026-12-09 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:05] [INFO]   日期2026-12-10 获取节目 0 条
+[2026-12-10 21:56:13] [INFO]   日期2026-12-10 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:06] [INFO]   日期2026-12-11 获取节目 0 条
+[2026-12-10 21:56:15] [INFO]   日期2026-12-11 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:08] [INFO]   日期2026-12-12 获取节目 0 条
-[2026-12-10 14:40:08] [INFO] 抓取省级频道: 河北三农 频道ID:118
+[2026-12-10 21:56:17] [INFO]   日期2026-12-12 获取节目 0 条
+[2026-12-10 21:56:17] [INFO] 抓取省级频道: 河北三农 频道ID:118
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:10] [INFO]   日期2026-12-08 获取节目 0 条
+[2026-12-10 21:56:18] [INFO]   日期2026-12-08 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:12] [INFO]   日期2026-12-09 获取节目 0 条
+[2026-12-10 21:56:20] [INFO]   日期2026-12-09 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:14] [INFO]   日期2026-12-10 获取节目 0 条
+[2026-12-10 21:56:22] [INFO]   日期2026-12-10 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:16] [INFO]   日期2026-12-11 获取节目 0 条
+[2026-12-10 21:56:23] [INFO]   日期2026-12-11 获取节目 0 条
 PHP Warning:  Trying to access array offset on value of type null in /home/runner/work/epg/epg/php/epg_hebei.php on line 267
-[2026-12-10 14:40:17] [INFO]   日期2026-12-12 获取节目 0 条
-[2026-12-10 14:40:17] [INFO] 广电API抓取完成，共6个省级频道，0条节目
-[2026-12-10 14:40:17] [INFO] 开始加载远程XML源: https://epg.mb6.top/heiptv.xml
-[2026-12-10 14:40:23] [INFO] 远程XML加载完成，开始筛选目标频道
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 河北卫视 ID=20000163
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 河北经济生活 ID=20000042
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 河北都市 ID=20000029
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 河北文旅体育 ID=20000017
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 河北少儿科教 ID=20000043
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 石家庄新闻综合 ID=20000132
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 石家庄城市服务 ID=20000082
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 石家庄文化娱乐 ID=20000083
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 承德新闻综合 ID=20000135
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 承德旅游文化 ID=20000121
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 张家口新闻综合 ID=20000123
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 张家口公共 ID=20000122
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 秦皇岛新闻综合 ID=20000126
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 秦皇岛民生 ID=20000125
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 唐山新闻综合 ID=20000153
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 唐山生活服务 ID=20000150
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 唐山影视 ID=20000152
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 唐山公共 ID=20000151
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 廊坊新闻 ID=20000155
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 廊坊公共 ID=20000167
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 沧州新闻综合 ID=20000131
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 沧州公共 ID=20000130
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 沧州影视娱乐 ID=20000129
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 保定新闻综合 ID=20000114
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 保定民生 ID=20000140
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 衡水新闻综合 ID=20000117
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 衡水经济科教 ID=20000115
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 邢台综合 ID=20000119
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 邢台城市生活 ID=20000118
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 邯郸新闻综合 ID=20000120
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 邯郸公共 ID=20000143
-[2026-12-10 14:40:23] [INFO] 远程源匹配频道: 邯郸科技教育 ID=20000142
-[2026-12-10 14:40:23] [INFO] 远程源共匹配 32 个地市频道
-[2026-12-10 14:40:23] [INFO] 远程源筛选节目单共 5510 条
-[2026-12-10 14:40:23] [INFO] 合并后总频道数量：38
-[2026-12-10 14:40:23] [INFO] 节目汇总：API源0条 | 远程XML源5510条
-[2026-12-10 14:40:23] [INFO] Gzip压缩完成，输出文件：/home/runner/work/epg/epg/php/epg_sources/epg_hebei.xml.gz 压缩包大小:43675 字节
-[2026-12-10 14:40:23] [INFO] ====== 全部任务执行完成！仅输出压缩包 ======
-[2026-12-10 14:40:23] [INFO] 压缩XMLTV：/home/runner/work/epg/epg/php/epg_sources/epg_hebei.xml.gz
-[2026-12-10 14:40:23] [INFO] 脚本正常退出，释放进程锁
+[2026-12-10 21:56:25] [INFO]   日期2026-12-12 获取节目 0 条
+[2026-12-10 21:56:25] [INFO] 广电API抓取完成，共6个省级频道，0条节目
+[2026-12-10 21:56:25] [INFO] 开始加载远程XML源: https://epg.mb6.top/heiptv.xml
+[2026-12-10 21:56:38] [INFO] 远程XML加载完成，开始筛选目标频道
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 河北卫视 ID=20000163
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 河北经济生活 ID=20000042
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 河北都市 ID=20000029
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 河北文旅体育 ID=20000017
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 河北少儿科教 ID=20000043
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 石家庄新闻综合 ID=20000132
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 石家庄城市服务 ID=20000082
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 石家庄文化娱乐 ID=20000083
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 承德新闻综合 ID=20000135
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 承德旅游文化 ID=20000121
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 张家口新闻综合 ID=20000123
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 张家口公共 ID=20000122
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 秦皇岛新闻综合 ID=20000126
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 秦皇岛民生 ID=20000125
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 唐山新闻综合 ID=20000153
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 唐山生活服务 ID=20000150
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 唐山影视 ID=20000152
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 唐山公共 ID=20000151
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 廊坊新闻 ID=20000155
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 廊坊公共 ID=20000167
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 沧州新闻综合 ID=20000131
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 沧州公共 ID=20000130
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 沧州影视娱乐 ID=20000129
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 保定新闻综合 ID=20000114
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 保定民生 ID=20000140
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 衡水新闻综合 ID=20000117
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 衡水经济科教 ID=20000115
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 邢台综合 ID=20000119
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 邢台城市生活 ID=20000118
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 邯郸新闻综合 ID=20000120
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 邯郸公共 ID=20000143
+[2026-12-10 21:56:38] [INFO] 远程源匹配频道: 邯郸科技教育 ID=20000142
+[2026-12-10 21:56:38] [INFO] 远程源共匹配 32 个地市频道
+[2026-12-10 21:56:38] [INFO] 远程源筛选节目单共 5510 条
+[2026-12-10 21:56:38] [INFO] 合并后总频道数量：38
+[2026-12-10 21:56:38] [INFO] 节目汇总：API源0条 | 远程XML源5510条
+[2026-12-10 21:56:38] [INFO] Gzip压缩完成，输出文件：/home/runner/work/epg/epg/php/epg_sources/epg_hebei.xml.gz 压缩包大小:43675 字节
+[2026-12-10 21:56:38] [INFO] ====== 全部任务执行完成！仅输出压缩包 ======
+[2026-12-10 21:56:38] [INFO] 压缩XMLTV：/home/runner/work/epg/epg/php/epg_sources/epg_hebei.xml.gz
+[2026-12-10 21:56:38] [INFO] 脚本正常退出，释放进程锁
