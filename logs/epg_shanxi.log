@@ -37,8 +37,8 @@ JSON解析失败！
 =====================================
 正在采集：山西文体生活 [SXTV6]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV6.json
-HTTP状态码: 0 
-CURL错误: Connection timed out after 8002 milliseconds
+HTTP状态码: 403 
+JSON解析失败！
 【失败】山西文体生活 获取数据异常
 
 =====================================
