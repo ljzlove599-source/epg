@@ -13,9 +13,12 @@
 
 正在采集: 澳視葡文 (ID: 2)
   20261211: 17 条节目
-  20261212: 18 条节目
-  20261213: 20 条节目
-  20261214: 17 条节目
+  [警告] 频道 2 2026-12-12 获取失败: HTTP 0: Resolving timed out after 8000 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-12?channelId=2
+  20261212: 无数据
+  [警告] 频道 2 2026-12-13 获取失败: HTTP 0: Connection timed out after 8000 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-13?channelId=2
+  20261213: 无数据
+  [警告] 频道 2 2026-12-14 获取失败: HTTP 0: Connection timed out after 8001 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-14?channelId=2
+  20261214: 无数据
   20261215: 16 条节目
   20261216: 17 条节目
   20261217: 17 条节目
@@ -24,3 +27,48 @@
   20261211: 14 条节目
   20261212: 16 条节目
   20261213: 15 条节目
+  20261214: 16 条节目
+  20261215: 13 条节目
+  20261216: 16 条节目
+  20261217: 21 条节目
+
+正在采集: 澳門資訊 (ID: 5)
+  20261211: 50 条节目
+  20261212: 54 条节目
+  20261213: 55 条节目
+  20261214: 50 条节目
+  20261215: 43 条节目
+  20261216: 52 条节目
+  [警告] 频道 5 2026-12-17 获取失败: HTTP 0: Connection timed out after 8001 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-17?channelId=5
+  20261217: 无数据
+
+正在采集: 澳門綜藝 (ID: 7)
+  [警告] 频道 7 2026-12-11 获取失败: HTTP 0: Connection timed out after 8001 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-11?channelId=7
+  20261211: 无数据
+  [警告] 频道 7 2026-12-12 获取失败: HTTP 0: Connection timed out after 8001 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-12?channelId=7
+  20261212: 无数据
+  [警告] 频道 7 2026-12-13 获取失败: HTTP 0: Connection timed out after 8000 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-13?channelId=7
+  20261213: 无数据
+  [警告] 频道 7 2026-12-14 获取失败: HTTP 0: Connection timed out after 8000 milliseconds，URL: https://appapi.tdm.com.mo/api/v1.0/program-list/2026-12-14?channelId=7
+  20261214: 无数据
+  20261215: 17 条节目
+  20261216: 20 条节目
+  20261217: 17 条节目
+
+正在采集: 澳門-Macau (ID: 8)
+  20261211: 45 条节目
+  20261212: 48 条节目
+  20261213: 47 条节目
+  20261214: 43 条节目
+  20261215: 45 条节目
+  20261216: 46 条节目
+  20261217: 48 条节目
+
+正在生成 XMLTV 文件...
+
+=== 采集完成 ===
+输出文件: /home/runner/work/epg/epg/php/epg_sources/tdm_epg.xml
+频道数: 6
+节目总数: 1212
+带简介节目数: 170
+文件大小: 254.69 KB

@@ -4,19 +4,19 @@
 
 ===== 抓取电视节目单 =====
 ===== 抓取频道 16 | 大同新闻综合 =====
-zone=-1 节目：20条
-zone=0 节目：21条
-zone=1 节目：22条
+zone=-1 节目：21条
+zone=0 节目：22条
+zone=1 节目：19条
 ===== 抓取频道 8 | 大同公共 =====
 zone=-1 节目：14条
-zone=0 节目：14条
-zone=1 节目：16条
+zone=0 节目：16条
+zone=1 节目：14条
 ===== 抓取频道 9 | 大同生活 =====
-zone=-1 节目：13条
-zone=0 节目：11条
+zone=-1 节目：11条
+zone=0 节目：13条
 zone=1 节目：13条
 
-✅ 【epg_datong_tv.xml】生成节目：144 条
+✅ 【epg_datong_tv.xml】生成节目：143 条
 ✅ 文件输出：/home/runner/work/epg/epg/php/epg_sources/epg_datong_tv.xml
 
 ===== 抓取广播节目单 =====
@@ -29,11 +29,11 @@ zone=-1 节目：28条
 zone=0 节目：28条
 zone=1 节目：28条
 ===== 抓取频道 12 | 大同交通广播 =====
-zone=-1 节目：24条
-zone=0 节目：23条
+zone=-1 节目：23条
+zone=0 节目：22条
 zone=1 节目：22条
 
-✅ 【epg_datong_radio.xml】生成节目：207 条
+✅ 【epg_datong_radio.xml】生成节目：205 条
 ✅ 文件输出：/home/runner/work/epg/epg/php/xml/epg_datong_radio.xml
 
 ✅ 电视M3U生成完成：/home/runner/work/epg/epg/php/m3u/datong_tv.m3u

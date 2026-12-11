@@ -12,66 +12,6 @@
     <display-name>大同生活</display-name>
     <icon src="https://img.dtradio.com.cn/58x58/20200805b5f06d439c3d20f87c0a8aac2c21dbb0.png"/>
   </channel>
-  <programme start="20261210070000 +0800" stop="20261210070100 +0800" channel="channel-16">
-    <title>中华人民共和国国歌</title>
-  </programme>
-  <programme start="20261210070100 +0800" stop="20261210072000 +0800" channel="channel-16">
-    <title>民生大同</title>
-  </programme>
-  <programme start="20261210072000 +0800" stop="20261210073000 +0800" channel="channel-16">
-    <title>今日视点</title>
-  </programme>
-  <programme start="20261210073000 +0800" stop="20261210080000 +0800" channel="channel-16">
-    <title>人物周刊</title>
-  </programme>
-  <programme start="20261210080000 +0800" stop="20261210120000 +0800" channel="channel-16">
-    <title>电视剧：情满九道弯29-33</title>
-  </programme>
-  <programme start="20261210120000 +0800" stop="20261210131000 +0800" channel="channel-16">
-    <title>大同新闻联播</title>
-  </programme>
-  <programme start="20261210131000 +0800" stop="20261210175000 +0800" channel="channel-16">
-    <title>电视剧：护卫者 29-33</title>
-  </programme>
-  <programme start="20261210175000 +0800" stop="20261210180000 +0800" channel="channel-16">
-    <title>精神卫生和心理健康科普知识宣传片</title>
-  </programme>
-  <programme start="20261210180000 +0800" stop="20261210182000 +0800" channel="channel-16">
-    <title>民生大同</title>
-  </programme>
-  <programme start="20261210182000 +0800" stop="20261210183000 +0800" channel="channel-16">
-    <title>今日视点</title>
-  </programme>
-  <programme start="20261210183000 +0800" stop="20261210190000 +0800" channel="channel-16">
-    <title>山西新闻联播</title>
-  </programme>
-  <programme start="20261210190000 +0800" stop="20261210193500 +0800" channel="channel-16">
-    <title>CCTV1新闻联播</title>
-  </programme>
-  <programme start="20261210193500 +0800" stop="20261210200800 +0800" channel="channel-16">
-    <title>大同新闻联播</title>
-  </programme>
-  <programme start="20261210200800 +0800" stop="20261210202500 +0800" channel="channel-16">
-    <title>奋晋者说</title>
-  </programme>
-  <programme start="20261210202500 +0800" stop="20261210213100 +0800" channel="channel-16">
-    <title>电视剧：海天雄鹰 2</title>
-  </programme>
-  <programme start="20261210213100 +0800" stop="20261210221900 +0800" channel="channel-16">
-    <title>电视剧：海天雄鹰 3</title>
-  </programme>
-  <programme start="20261210221900 +0800" stop="20261210223000 +0800" channel="channel-16">
-    <title>今日视点</title>
-  </programme>
-  <programme start="20261210223000 +0800" stop="20261210230300 +0800" channel="channel-16">
-    <title>大同新闻联播</title>
-  </programme>
-  <programme start="20261210230300 +0800" stop="20261210231800 +0800" channel="channel-16">
-    <title>民生大同</title>
-  </programme>
-  <programme start="20261210231800 +0800" stop="20261211070000 +0800" channel="channel-16">
-    <title>电视剧：枫叶红了 26-27</title>
-  </programme>
   <programme start="20261211070000 +0800" stop="20261211070100 +0800" channel="channel-16">
     <title>中华人民共和国国歌</title>
   </programme>
@@ -198,50 +138,65 @@
   <programme start="20261212231000 +0800" stop="20261212233000 +0800" channel="channel-16">
     <title>民生大同</title>
   </programme>
-  <programme start="20261212233000 +0800" stop="20261212235959 +0800" channel="channel-16">
+  <programme start="20261212233000 +0800" stop="20261213070000 +0800" channel="channel-16">
     <title>电视剧：枫叶红了 30-31</title>
   </programme>
-  <programme start="20261210070000 +0800" stop="20261210070100 +0800" channel="channel-8">
+  <programme start="20261213070000 +0800" stop="20261213070100 +0800" channel="channel-16">
     <title>中华人民共和国国歌</title>
   </programme>
-  <programme start="20261210070100 +0800" stop="20261210072000 +0800" channel="channel-8">
-    <title>平城新闻</title>
-  </programme>
-  <programme start="20261210072000 +0800" stop="20261210074000 +0800" channel="channel-8">
-    <title>大同新闻联播</title>
-  </programme>
-  <programme start="20261210074000 +0800" stop="20261210080700 +0800" channel="channel-8">
-    <title>奇趣大自然</title>
-  </programme>
-  <programme start="20261210080700 +0800" stop="20261210120000 +0800" channel="channel-8">
-    <title>电视剧：向阳而生（36~40）</title>
-  </programme>
-  <programme start="20261210120000 +0800" stop="20261210125500 +0800" channel="channel-8">
-    <title>平城新闻</title>
-  </programme>
-  <programme start="20261210125500 +0800" stop="20261210173500 +0800" channel="channel-8">
-    <title>电视剧：小女霓裳（30~34）</title>
-  </programme>
-  <programme start="20261210173500 +0800" stop="20261210193000 +0800" channel="channel-8">
-    <title>奇趣大自然</title>
-  </programme>
-  <programme start="20261210193000 +0800" stop="20261210200000 +0800" channel="channel-8">
-    <title>左云新闻</title>
-  </programme>
-  <programme start="20261210200000 +0800" stop="20261210204000 +0800" channel="channel-8">
+  <programme start="20261213070100 +0800" stop="20261213072000 +0800" channel="channel-16">
     <title>民生大同</title>
   </programme>
-  <programme start="20261210204000 +0800" stop="20261210220000 +0800" channel="channel-8">
+  <programme start="20261213072000 +0800" stop="20261213080000 +0800" channel="channel-16">
+    <title>今日视点</title>
+  </programme>
+  <programme start="20261213080000 +0800" stop="20261213120000 +0800" channel="channel-16">
+    <title>电视剧：大道薪火 4-8</title>
+  </programme>
+  <programme start="20261213120000 +0800" stop="20261213131000 +0800" channel="channel-16">
     <title>大同新闻联播</title>
   </programme>
-  <programme start="20261210220000 +0800" stop="20261210225000 +0800" channel="channel-8">
-    <title>电视剧：我的后半生（27）</title>
+  <programme start="20261213131000 +0800" stop="20261213175000 +0800" channel="channel-16">
+    <title>电视剧：什刹海 10-14</title>
   </programme>
-  <programme start="20261210225000 +0800" stop="20261210233000 +0800" channel="channel-8">
-    <title>电视剧：我的后半生（28）</title>
+  <programme start="20261213175000 +0800" stop="20261213180000 +0800" channel="channel-16">
+    <title>精神卫生和心理健康科普知识宣传片</title>
   </programme>
-  <programme start="20261210233000 +0800" stop="20261211070000 +0800" channel="channel-8">
-    <title>奇趣大自然</title>
+  <programme start="20261213180000 +0800" stop="20261213182000 +0800" channel="channel-16">
+    <title>民生大同</title>
+  </programme>
+  <programme start="20261213182000 +0800" stop="20261213183000 +0800" channel="channel-16">
+    <title>今日视点</title>
+  </programme>
+  <programme start="20261213183000 +0800" stop="20261213190000 +0800" channel="channel-16">
+    <title>山西新闻联播</title>
+  </programme>
+  <programme start="20261213190000 +0800" stop="20261213193500 +0800" channel="channel-16">
+    <title>CCTV1新闻联播</title>
+  </programme>
+  <programme start="20261213193500 +0800" stop="20261213203000 +0800" channel="channel-16">
+    <title>大同新闻联播</title>
+  </programme>
+  <programme start="20261213203000 +0800" stop="20261213211000 +0800" channel="channel-16">
+    <title>电视剧：海天雄鹰 8</title>
+  </programme>
+  <programme start="20261213211000 +0800" stop="20261213213000 +0800" channel="channel-16">
+    <title>荧屏三基色</title>
+  </programme>
+  <programme start="20261213213000 +0800" stop="20261213221500 +0800" channel="channel-16">
+    <title>电视剧：海天雄鹰 9</title>
+  </programme>
+  <programme start="20261213221500 +0800" stop="20261213223000 +0800" channel="channel-16">
+    <title>今日视点</title>
+  </programme>
+  <programme start="20261213223000 +0800" stop="20261213231000 +0800" channel="channel-16">
+    <title>大同新闻联播</title>
+  </programme>
+  <programme start="20261213231000 +0800" stop="20261213233000 +0800" channel="channel-16">
+    <title>民生大同</title>
+  </programme>
+  <programme start="20261213233000 +0800" stop="20261213235959 +0800" channel="channel-16">
+    <title>电视剧：枫叶红了 32-33</title>
   </programme>
   <programme start="20261211070000 +0800" stop="20261211072000 +0800" channel="channel-8">
     <title>中华人民共和国国歌</title>
@@ -330,47 +285,50 @@
   <programme start="20261212223000 +0800" stop="20261212231000 +0800" channel="channel-8">
     <title>电视剧：我的后半生（32）</title>
   </programme>
-  <programme start="20261212231000 +0800" stop="20261212235959 +0800" channel="channel-8">
+  <programme start="20261212231000 +0800" stop="20261213070000 +0800" channel="channel-8">
     <title>奇趣大自然</title>
   </programme>
-  <programme start="20261210070000 +0800" stop="20261210070100 +0800" channel="channel-9">
+  <programme start="20261213070000 +0800" stop="20261213070500 +0800" channel="channel-8">
     <title>中华人民共和国国歌</title>
   </programme>
-  <programme start="20261210070100 +0800" stop="20261210075000 +0800" channel="channel-9">
-    <title>人物周刊</title>
+  <programme start="20261213070500 +0800" stop="20261213072000 +0800" channel="channel-8">
+    <title>平城故事</title>
   </programme>
-  <programme start="20261210075000 +0800" stop="20261210120000 +0800" channel="channel-9">
-    <title>短秀新生活</title>
-  </programme>
-  <programme start="20261210120000 +0800" stop="20261210150000 +0800" channel="channel-9">
-    <title>奇趣大自然</title>
-  </programme>
-  <programme start="20261210150000 +0800" stop="20261210180500 +0800" channel="channel-9">
-    <title>纪录片--传奇</title>
-  </programme>
-  <programme start="20261210180500 +0800" stop="20261210182500 +0800" channel="channel-9">
-    <title>七彩乐园</title>
-  </programme>
-  <programme start="20261210182500 +0800" stop="20261210193000 +0800" channel="channel-9">
-    <title>短秀新生活</title>
-  </programme>
-  <programme start="20261210193000 +0800" stop="20261210194700 +0800" channel="channel-9">
-    <title>民生大同</title>
-  </programme>
-  <programme start="20261210194700 +0800" stop="20261210200000 +0800" channel="channel-9">
-    <title>今日视点</title>
-  </programme>
-  <programme start="20261210200000 +0800" stop="20261210211000 +0800" channel="channel-9">
-    <title>奇趣大自然</title>
-  </programme>
-  <programme start="20261210211000 +0800" stop="20261210221000 +0800" channel="channel-9">
-    <title>纪录片--传奇</title>
-  </programme>
-  <programme start="20261210221000 +0800" stop="20261210225000 +0800" channel="channel-9">
+  <programme start="20261213072000 +0800" stop="20261213074000 +0800" channel="channel-8">
     <title>大同新闻联播</title>
   </programme>
-  <programme start="20261210225000 +0800" stop="20261211070000 +0800" channel="channel-9">
-    <title>电视剧：去有风的地方29-30</title>
+  <programme start="20261213074000 +0800" stop="20261213080700 +0800" channel="channel-8">
+    <title>奇趣大自然</title>
+  </programme>
+  <programme start="20261213080700 +0800" stop="20261213125500 +0800" channel="channel-8">
+    <title>电视剧：幸福里的故事（11~15）</title>
+  </programme>
+  <programme start="20261213125500 +0800" stop="20261213173500 +0800" channel="channel-8">
+    <title>电视剧：我们在梦开始的地方（5~9）</title>
+  </programme>
+  <programme start="20261213173500 +0800" stop="20261213200000 +0800" channel="channel-8">
+    <title>奇趣大自然</title>
+  </programme>
+  <programme start="20261213200000 +0800" stop="20261213202000 +0800" channel="channel-8">
+    <title>民生大同</title>
+  </programme>
+  <programme start="20261213202000 +0800" stop="20261213204000 +0800" channel="channel-8">
+    <title>平城故事</title>
+  </programme>
+  <programme start="20261213204000 +0800" stop="20261213211100 +0800" channel="channel-8">
+    <title>大同新闻联播（首播）</title>
+  </programme>
+  <programme start="20261213211100 +0800" stop="20261213215300 +0800" channel="channel-8">
+    <title>电视剧：我的后半生（33）</title>
+  </programme>
+  <programme start="20261213215300 +0800" stop="20261213220700 +0800" channel="channel-8">
+    <title>荧屏三基色</title>
+  </programme>
+  <programme start="20261213220700 +0800" stop="20261213230000 +0800" channel="channel-8">
+    <title>电视剧：我的后半生（34）</title>
+  </programme>
+  <programme start="20261213230000 +0800" stop="20261213235959 +0800" channel="channel-8">
+    <title>奇趣大自然</title>
   </programme>
   <programme start="20261211070000 +0800" stop="20261211075000 +0800" channel="channel-9">
     <title>中华人民共和国国歌</title>
@@ -441,7 +399,46 @@
   <programme start="20261212221000 +0800" stop="20261212225000 +0800" channel="channel-9">
     <title>大同新闻联播</title>
   </programme>
-  <programme start="20261212225000 +0800" stop="20261212235959 +0800" channel="channel-9">
+  <programme start="20261212225000 +0800" stop="20261213070000 +0800" channel="channel-9">
     <title>电视剧：去有风的地方33-34</title>
+  </programme>
+  <programme start="20261213070000 +0800" stop="20261213070100 +0800" channel="channel-9">
+    <title>中华人民共和国国歌</title>
+  </programme>
+  <programme start="20261213070100 +0800" stop="20261213075000 +0800" channel="channel-9">
+    <title>荧屏三基色</title>
+  </programme>
+  <programme start="20261213075000 +0800" stop="20261213120000 +0800" channel="channel-9">
+    <title>短秀新生活</title>
+  </programme>
+  <programme start="20261213120000 +0800" stop="20261213150000 +0800" channel="channel-9">
+    <title>奇趣大自然</title>
+  </programme>
+  <programme start="20261213150000 +0800" stop="20261213180500 +0800" channel="channel-9">
+    <title>纪录片--传奇</title>
+  </programme>
+  <programme start="20261213180500 +0800" stop="20261213182500 +0800" channel="channel-9">
+    <title>七彩乐园</title>
+  </programme>
+  <programme start="20261213182500 +0800" stop="20261213193000 +0800" channel="channel-9">
+    <title>短秀新生活</title>
+  </programme>
+  <programme start="20261213193000 +0800" stop="20261213194700 +0800" channel="channel-9">
+    <title>民生大同</title>
+  </programme>
+  <programme start="20261213194700 +0800" stop="20261213200000 +0800" channel="channel-9">
+    <title>今日视点</title>
+  </programme>
+  <programme start="20261213200000 +0800" stop="20261213211000 +0800" channel="channel-9">
+    <title>奇趣大自然</title>
+  </programme>
+  <programme start="20261213211000 +0800" stop="20261213221000 +0800" channel="channel-9">
+    <title>纪录片--传奇</title>
+  </programme>
+  <programme start="20261213221000 +0800" stop="20261213225000 +0800" channel="channel-9">
+    <title>大同新闻联播</title>
+  </programme>
+  <programme start="20261213225000 +0800" stop="20261213235959 +0800" channel="channel-9">
+    <title>电视剧：去有风的地方35-36</title>
   </programme>
 </tv>
