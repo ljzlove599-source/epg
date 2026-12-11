@@ -2238,7 +2238,11 @@
     <title lang="zh-Hans">凝聚香港</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
-  <programme start="20261212020000 +0800" stop="20261212073000 +0800" channel="tv32">
+  <programme start="20261212020000 +0800" stop="20261212024700 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261212024700 +0800" stop="20261212073000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
   <programme start="20261212073000 +0800" stop="20261212073500 +0800" channel="tv32">
@@ -3759,6 +3763,7 @@
   </programme>
   <programme start="20261214131000 +0800" stop="20261214140000 +0800" channel="tv31">
     <title lang="zh-Hans">精灵一点</title>
+    <desc lang="zh-Hans">精灵一点 12月14日</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/healthpedia_tv</url>
   </programme>
   <programme start="20261214140000 +0800" stop="20261214140500 +0800" channel="tv31">
