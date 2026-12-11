@@ -6,13 +6,13 @@ on:
     # 注：GitHub Actions 的时间是 UTC 时间，北京时间需要减去 8 小时
     - cron: '30 16 * * *'  # 16:30 UTC = 00:30 北京时间
     - cron: '0 0 * * *'   # 00:00 UTC = 08:00 北京时间
-
+    
     # 新增任务：北京时间下午 14:00和19:00
     # 使用 timezone 字段直接指定亚洲/上海时区
     - cron: '0 14 * * *'
       timezone: "Asia/Shanghai"
     - cron: '0 19 * * *'
-      timezone: "Asia/Shanghai"
+      timezone: "Asia/Shanghai"  
   workflow_dispatch:
 
 # 全局统一配置
@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # ---------- 0. 输出 UTC + 本地时间校验 ----------
+      # ---------- 0. 输出 UTC + 本地时间校验的 job ----------
       - name: 输出时间信息
         run: |
           echo "===== GitHub 上下文时间 ====="
@@ -43,7 +43,6 @@ jobs:
           date
           echo "时区详情:"
           cat /etc/timezone || timedatectl show --property=Timezone --value
-
       # ---------- 1. 拉取代码与 Git 配置 ----------
       - name: Checkout code
         uses: actions/checkout@v4
@@ -61,7 +60,7 @@ jobs:
       - name: Install system dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq jq libxml2-utils gzip
+          sudo apt-get install -y -qq jq libxml2-utils gzip curl
 
       - name: Set up PHP environment
         uses: shivammathur/setup-php@v2
@@ -105,10 +104,10 @@ jobs:
           pip install opencc-python-reimplemented curl_cffi beautifulsoup4 requests aiohttp pytz loguru httpx
           echo "所有依赖安装完成"
 
-      # ---------- 3. 清理历史采集产物 ----------
+      # ---------- 3. 清理历史残留文件 ----------
       - name: Clean old output files
         run: |
-          # 清理旧采集产出，此时还没下载 files.json 内容，无冲突
+          # 安全清理：仅当目录存在时执行删除
           if [ -d "${EPG_OUTPUT_DIR}" ]; then
             rm -f ${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/*.xml.gz
           fi
@@ -117,6 +116,38 @@ jobs:
           rm -rf ${LOG_DIR}/
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
+
+      # ---------- 新增：下载 FILES_JSON 里定义的外部 EPG 文件 ----------
+      - name: Download external files from FILES_JSON
+        run: |
+          if [ -z "${{ secrets.FILES_JSON }}" ]; then
+            echo "FILES_JSON secret 未配置，跳过外部文件下载"
+            exit 0
+          fi
+
+          TMP_DIR="./tmp_download"
+          mkdir -p "${TMP_DIR}"
+          echo "${{ secrets.FILES_JSON }}" | jq -c '.[]' | while read -r item; do
+            url=$(echo "$item" | jq -r '.url')
+            name=$(echo "$item" | jq -r '.name')
+            if [ -z "$url" ] || [ -z "$name" ]; then
+              echo "⚠️ 无效条目，跳过: $item"
+              continue
+            fi
+            dest="${EPG_OUTPUT_DIR}/${name}"
+            echo "正在下载: $url -> ${dest}"
+            if curl -fsSL --connect-timeout 15 --max-time 60 "$url" -o "${dest}"; then
+              echo "✅ 下载成功: ${name}"
+              # 如果是 gz，按需解压（你如果不需要自动解压就删掉这一段）
+              if [[ "$name" == *.gz ]]; then
+                echo "  检测为 gz，保留原文件不自动解压"
+              fi
+            else
+              echo "❌ 下载失败: $url"
+            fi
+          done
+          rm -rf "${TMP_DIR}"
+          echo "外部文件下载步骤结束"
 
       # ---------- 4. 运行 Python 采集脚本 ----------
       - name: Run all Python scrapers
@@ -179,11 +210,11 @@ jobs:
             mv -f ${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
             mv -f ${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           fi
-
+          
           # 2. 兼容直接生成在 py 根目录的文件
           mv -f ${PYTHON_SCRIPT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           mv -f ${PYTHON_SCRIPT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-
+          
           echo "Python 生成文件已迁移至输出目录，当前文件列表："
           ls -lh ${EPG_OUTPUT_DIR}/
 
@@ -277,30 +308,13 @@ jobs:
             mv -f ${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
             mv -f ${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           fi
-
+          
           # 2. 兼容直接生成在 php 根目录的文件
           mv -f ${PHP_SCRIPT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           mv -f ${PHP_SCRIPT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-
+          
           echo "PHP生成文件已迁移至输出目录，当前文件列表："
           ls -lh ${EPG_OUTPUT_DIR}/
-
-      # ---------- 新增：files.json 下载，原样保存，不解压 ----------
-      - name: Download files from files.json (no decompress)
-        id: download_files
-        run: |
-          mkdir -p "${EPG_OUTPUT_DIR}"
-          if [ -f "files.json" ]; then
-            echo "开始下载 files.json 定义的文件，原样保存、不解压..."
-            cat files.json | jq -r 'to_entries[] | "\(.key) \(.value)"' | while read -r filename url; do
-              target_path="${EPG_OUTPUT_DIR}/${filename}"
-              echo "下载: ${target_path} <- ${url}"
-              wget -O "${target_path}" "${url}" --retry-connrefused --waitretry=5 --timeout=30 || echo "⚠️ ${filename} 下载失败，跳过"
-            done
-            echo "files.json 下载完成"
-          else
-            echo "files.json 不存在，跳过下载"
-          fi
 
       # ---------- 7. 检查生成的 XML 文件 ----------
       - name: Check generated XML files
