@@ -117,6 +117,52 @@ jobs:
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
 
+      - name: Download external files from FILES_JSON
+        run: |
+          if [ -z "${{ secrets.FILES_JSON }}" ]; then
+            echo "FILES_JSON secret 未配置，跳过外部文件下载"
+            exit 0
+          fi
+
+          tmpjson=$(mktemp)
+          echo "${{ secrets.FILES_JSON }}" | base64 -d > "$tmpjson"
+
+          echo "===== JSON validate ====="
+          jq . "$tmpjson" || {
+            echo "❌ JSON 格式错误！"
+            cat "$tmpjson"
+            rm -f "$tmpjson"
+            exit 1
+          }
+          echo "✅ JSON 合法，开始遍历数组"
+
+          mapfile -t list < <(jq -c '.[]' "$tmpjson")
+          echo "一共解析到 ${#list[@]} 条外部 EPG"
+
+          for entry in "${list[@]}"; do
+            name=$(echo "$entry" | jq -r '.name')
+            url=$(echo "$entry" | jq -r '.url')
+            if [ -z "$name" ] || [ -z "$url" ]; then
+              echo "⚠️ 无效条目：$entry"
+              continue
+            fi
+            dest="${{ env.EPG_OUTPUT_DIR }}/${name}"
+            echo "------------------------------------------------"
+            echo "下载目标：$name"
+            echo "源地址：$url"
+            echo "保存路径：$dest"
+            if curl -fsSL --connect-timeout 15 --max-time 60 "$url" -o "${dest}"; then
+              echo "✅ curl 成功，返回码 $?"
+              ls -lh "${dest}"
+            else
+              echo "❌ curl 失败，返回码 $?"
+            fi
+          done
+          rm -f "$tmpjson"
+          echo "===== 外部下载步骤结束 ====="
+          ls -lh "${{ env.EPG_OUTPUT_DIR }}/"
+
+      
       # ---------- 4. 运行 Python 采集脚本 ----------
       - name: Run all Python scrapers
         id: python_scrapers
