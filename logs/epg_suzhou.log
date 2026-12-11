@@ -1,43 +1,26 @@
 
 ==================================================
-        开始执行时间： 2026-12-11 18:55:06
+        开始执行时间： 2026-12-11 22:26:52
           抓取范围：【周一 ~ 周日 一周完整节目】
 ==================================================
 
 抓取苏州电视一周节目单...
+第 1 次请求失败，HTTP状态：0
+第 2 次请求失败，HTTP状态：0
+❌ 请求最终失败：https://www.csztv.cn/dspd/jmsjb/index.shtml
   正在解析 苏州新闻综合 ...
-    获取到 141 个一周节目
-  正在解析 苏州社会经济 ...
-    获取到 168 个一周节目
-  正在解析 苏州文化生活 ...
-    获取到 91 个一周节目
-  正在解析 苏州电影娱乐 ...
-    获取到 91 个一周节目
-  正在解析 苏州生活资讯 ...
-    获取到 109 个一周节目
+PHP Fatal error:  Uncaught ValueError: DOMDocument::loadHTML(): Argument #1 ($source) must not be empty in /home/runner/work/epg/epg/php/epg_suzhou.php:184
+Stack trace:
+#0 /home/runner/work/epg/epg/php/epg_suzhou.php(184): DOMDocument->loadHTML()
+#1 /home/runner/work/epg/epg/php/epg_suzhou.php(378): extract_tv_programs_week()
+#2 /home/runner/work/epg/epg/php/epg_suzhou.php(439): main()
+#3 {main}
+  thrown in /home/runner/work/epg/epg/php/epg_suzhou.php on line 184
 
-✅ 电视EPG已输出：/home/runner/work/epg/epg/php/epg_sources/epg_suzhou_tv.xml
-
-抓取苏州广播节目单...
-  正在解析 苏州音乐广播 ...
-    获取到 13 个节目
-  正在解析 苏州戏曲广播 ...
-    获取到 20 个节目
-  正在解析 苏州儿童广播 ...
-    获取到 11 个节目
-  正在解析 苏州交通广播 ...
-    获取到 16 个节目
-  正在解析 苏州生活广播 ...
-    获取到 16 个节目
-  正在解析 苏州老年广播 ...
-    获取到 18 个节目
-  正在解析 苏州新闻广播 ...
-    获取到 21 个节目
-  正在解析 苏州综合广播 ...
-    获取到 21 个节目
-
-✅ 广播EPG已输出：/home/runner/work/epg/epg/php/xml/epg_suzhou_radio.xml
-
-🎉 全部抓取完成！总耗时: 4.56 秒
-📺 电视频道：5 个 | 📻 广播频道：8 个
-📝 电视节目：600 条 | 广播节目：136 条
+Fatal error: Uncaught ValueError: DOMDocument::loadHTML(): Argument #1 ($source) must not be empty in /home/runner/work/epg/epg/php/epg_suzhou.php:184
+Stack trace:
+#0 /home/runner/work/epg/epg/php/epg_suzhou.php(184): DOMDocument->loadHTML()
+#1 /home/runner/work/epg/epg/php/epg_suzhou.php(378): extract_tv_programs_week()
+#2 /home/runner/work/epg/epg/php/epg_suzhou.php(439): main()
+#3 {main}
+  thrown in /home/runner/work/epg/epg/php/epg_suzhou.php on line 184

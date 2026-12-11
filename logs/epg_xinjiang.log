@@ -111,32 +111,3 @@
 [重试 1/2] HTTP 403 
 [警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=21&date=2026-12-12+00%3A00%3A00&json=true 
 [重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=23&date=2026-12-12+00%3A00%3A00&json=true 
->> 当前采集日期：2026-12-13
-[重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=1&date=2026-12-13+00%3A00%3A00&json=true 
-[重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=3&date=2026-12-13+00%3A00%3A00&json=true 
-[重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=4&date=2026-12-13+00%3A00%3A00&json=true 
-[重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=16&date=2026-12-13+00%3A00%3A00&json=true 
-[重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=17&date=2026-12-13+00%3A00%3A00&json=true 
-[重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=21&date=2026-12-13+00%3A00%3A00&json=true 
-[重试 0/2] HTTP 403 
-[重试 1/2] HTTP 403 
-[警告] 请求最终失败: https://slstapi.xjtvs.com.cn/api/TVLiveV100/TVGuideList?tvChannelId=23&date=2026-12-13+00%3A00%3A00&json=true 
-
-==================== 采集完成 ====================
-生成文件：/home/runner/work/epg/epg/php/epg_sources/epg_xinjiang.xml
-频道数量：7
-时间范围：前3天 ~ 后2天

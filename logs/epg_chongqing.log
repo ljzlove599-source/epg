@@ -1,14 +1,13 @@
-[2026-12-11 18:55:06] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/logs/
-[2026-12-11 18:55:06] [INFO] 成功获取运行锁
-[2026-12-11 18:55:06] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
-[2026-12-11 18:55:06] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
-[2026-12-11 18:55:06] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
-[2026-12-11 18:55:07] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
-[2026-12-11 18:55:07] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
-[2026-12-11 18:55:07] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
-[2026-12-11 18:55:07] [INFO] 全部源处理完毕，共 1 个唯一频道，103 条节目
-[2026-12-11 18:55:07] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清)
-[2026-12-11 18:55:07] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：16307
-[2026-12-11 18:55:07] [INFO] 任务结束。频道：1，节目：103
-[2026-12-11 18:55:07] [INFO] ====== EPG Filter End ======
+[2026-12-11 22:26:52] [INFO] 成功获取运行锁
+[2026-12-11 22:26:52] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
+[2026-12-11 22:26:52] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
+[2026-12-11 22:26:52] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
+[2026-12-11 22:26:52] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
+[2026-12-11 22:26:52] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
+[2026-12-11 22:26:52] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
+[2026-12-11 22:26:52] [INFO] 全部源处理完毕，共 1 个唯一频道，103 条节目
+[2026-12-11 22:26:52] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清)
+[2026-12-11 22:26:52] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：16307
+[2026-12-11 22:26:52] [INFO] 任务结束。频道：1，节目：103
+[2026-12-11 22:26:52] [INFO] ====== EPG Filter End ======
 
