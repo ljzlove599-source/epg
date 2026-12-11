@@ -104,7 +104,7 @@ jobs:
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
 
-      # ========== 【修改点】兼容 {name:url} 对象 + 调试 ==========
+      # ========== 数组版下载 + 调试 ==========
       - name: Download external files from FILES_JSON
         run: |
           if [ -z "${{ secrets.FILES_JSON }}" ]; then
@@ -119,14 +119,14 @@ jobs:
             echo "❌ JSON 格式错误！"
             exit 1
           }
-          echo "✅ JSON 合法，开始遍历 key-value"
+          echo "✅ JSON 合法，开始遍历数组"
 
-          mapfile -t kv_list < <(echo "${{ secrets.FILES_JSON }}" | jq -c 'to_entries[]')
-          echo "一共解析到 ${#kv_list[@]} 条外部 EPG"
+          mapfile -t list < <(echo "${{ secrets.FILES_JSON }}" | jq -c '.[]')
+          echo "一共解析到 ${#list[@]} 条外部 EPG"
 
-          for entry in "${kv_list[@]}"; do
-            name=$(echo "$entry" | jq -r '.key')
-            url=$(echo "$entry" | jq -r '.value')
+          for entry in "${list[@]}"; do
+            name=$(echo "$entry" | jq -r '.name')
+            url=$(echo "$entry" | jq -r '.url')
             if [ -z "$name" ] || [ -z "$url" ]; then
               echo "⚠️ 无效条目：$entry"
               continue
@@ -294,7 +294,6 @@ jobs:
           echo "PHP生成文件已迁移至输出目录，当前文件列表："
           ls -lh ${EPG_OUTPUT_DIR}/
 
-      # ========== 校验：只校验原生脚本预期列表，外部文件不硬编码 ==========
       - name: Check generated XML files
         id: check_xml
         run: |
@@ -388,3 +387,4 @@ jobs:
             echo "::error::超过 3 个脚本执行失败，请检查日志"
             exit 1
           fi
+
