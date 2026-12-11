@@ -9,23 +9,23 @@ JSON解析失败！
 =====================================
 正在采集：黄河电视台 [SXTV2]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV2.json
-HTTP状态码: 200 
-接口原始节目总数：904
-筛选后保留节目：208 条
+HTTP状态码: 403 
+JSON解析失败！
+【失败】黄河电视台 获取数据异常
 
 =====================================
 正在采集：山西经济与科技 [SXTV3]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV3.json
-HTTP状态码: 200 
-接口原始节目总数：1435
-筛选后保留节目：296 条
+HTTP状态码: 410 
+JSON解析失败！
+【失败】山西经济与科技 获取数据异常
 
 =====================================
 正在采集：山西影视 [SXTV4]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV4.json
-HTTP状态码: 200 
-接口原始节目总数：918
-筛选后保留节目：225 条
+HTTP状态码: 403 
+JSON解析失败！
+【失败】山西影视 获取数据异常
 
 =====================================
 正在采集：山西社会与法治 [SXTV5]
@@ -37,9 +37,9 @@ JSON解析失败！
 =====================================
 正在采集：山西文体生活 [SXTV6]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV6.json
-HTTP状态码: 200 
-接口原始节目总数：674
-筛选后保留节目：178 条
+HTTP状态码: 0 
+CURL错误: Connection timed out after 8002 milliseconds
+【失败】山西文体生活 获取数据异常
 
 =====================================
 正在采集：太原-1 [taiyuan]
@@ -65,5 +65,5 @@ JSON解析失败！
 =====================================
 准备生成文件：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
 文件输出完成：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
-最终有效写入节目：907 条
+最终有效写入节目：0 条
 任务执行完毕！

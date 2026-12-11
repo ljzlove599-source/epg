@@ -1,14 +1,2 @@
-[WARN] POST 重试 0, code:403, err:
-[WARN] POST 重试 1, code:403, err:
-[WARN] POST 重试 2, code:403, err:
-[WARN] 鉴权尝试 0 失败：curl POST 多次失败
-[WARN] POST 重试 0, code:403, err:
-[WARN] POST 重试 1, code:403, err:
-[WARN] POST 重试 2, code:403, err:
-[WARN] 鉴权尝试 1 失败：curl POST 多次失败
-[WARN] POST 重试 0, code:403, err:
-[WARN] POST 重试 1, code:403, err:
-[WARN] POST 重试 2, code:403, err:
-[WARN] 鉴权尝试 2 失败：curl POST 多次失败
-[FATAL] 获取 token 失败：多次重试获取 accessToken 失败
-[WARN] 节目列表为空，跳过写入 XML
+
+【致命错误】curl错误: Connection timed out after 15002 milliseconds

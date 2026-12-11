@@ -1,26 +1,26 @@
-2026-12-11 06:10:11 [INFO] 
+2026-12-11 12:29:26 [INFO] 
 ===== 开始采集 📺 电视频道 =====
-2026-12-11 06:10:12 [INFO] 正在采集：海南卫视 | ID:13 CODE:STHaiNan_channel_lywsgq
-2026-12-11 06:10:13 [INFO] 正在采集：三沙卫视 | ID:5 CODE:STHaiNan_channel_ssws
-2026-12-11 06:10:15 [INFO] 正在采集：海南自贸 | ID:1 CODE:jjpd
-2026-12-11 06:10:16 [INFO] 正在采集：海南新闻 | ID:3 CODE:STHaiNan_channel_xwpd
-2026-12-11 06:10:17 [INFO] 正在采集：海南社会与法 | ID:4 CODE:ggpd
-2026-12-11 06:10:18 [INFO] 正在采集：海南文旅 | ID:6 CODE:wlpd
-2026-12-11 06:10:20 [INFO] 正在采集：海南少儿 | ID:7 CODE:sepd
-2026-12-11 06:10:21 [INFO] ✅ XML文件已保存：/home/runner/work/epg/epg/php/epg_sources/epg_hainan_tv.xml
-2026-12-11 06:10:21 [INFO] 
+2026-12-11 12:29:32 [INFO] 正在采集：海南卫视 | ID:13 CODE:STHaiNan_channel_lywsgq
+2026-12-11 12:29:34 [INFO] 正在采集：三沙卫视 | ID:5 CODE:STHaiNan_channel_ssws
+2026-12-11 12:29:35 [INFO] 正在采集：海南自贸 | ID:1 CODE:jjpd
+2026-12-11 12:29:37 [INFO] 正在采集：海南新闻 | ID:3 CODE:STHaiNan_channel_xwpd
+2026-12-11 12:29:38 [INFO] 正在采集：海南社会与法 | ID:4 CODE:ggpd
+2026-12-11 12:29:40 [INFO] 正在采集：海南文旅 | ID:6 CODE:wlpd
+2026-12-11 12:29:41 [INFO] 正在采集：海南少儿 | ID:7 CODE:sepd
+2026-12-11 12:29:42 [INFO] ✅ XML文件已保存：/home/runner/work/epg/epg/php/epg_sources/epg_hainan_tv.xml
+2026-12-11 12:29:42 [INFO] 
 ===== 开始采集 📻 广播频道 =====
-2026-12-11 06:10:22 [INFO] 正在采集：新闻广播 | ID:9 CODE:STHaiNan_channel_xwgb
-2026-12-11 06:10:23 [INFO] 正在采集：国际旅游岛之声 | ID:11 CODE:STHaiNan_channel_gjlydzs
-2026-12-11 06:10:24 [INFO] 正在采集：海南交通广播 | ID:10 CODE:STHaiNan_channel_jtgb
-2026-12-11 06:10:25 [INFO] 正在采集：音乐广播 | ID:20 CODE:STHaiNan_channel_csgb
-2026-12-11 06:10:26 [INFO] 正在采集：民生广播 | ID:8 CODE:STHaiNan_channel_msgb
-2026-12-11 06:10:28 [INFO] ✅ XML文件已保存：/home/runner/work/epg/epg/php/xml/epg_hainan_fm.xml
-2026-12-11 06:10:28 [INFO] 
+2026-12-11 12:29:44 [INFO] 正在采集：新闻广播 | ID:9 CODE:STHaiNan_channel_xwgb
+2026-12-11 12:29:46 [INFO] 正在采集：国际旅游岛之声 | ID:11 CODE:STHaiNan_channel_gjlydzs
+2026-12-11 12:29:47 [INFO] 正在采集：海南交通广播 | ID:10 CODE:STHaiNan_channel_jtgb
+2026-12-11 12:29:50 [INFO] 正在采集：音乐广播 | ID:20 CODE:STHaiNan_channel_csgb
+2026-12-11 12:29:51 [INFO] 正在采集：民生广播 | ID:8 CODE:STHaiNan_channel_msgb
+2026-12-11 12:29:53 [INFO] ✅ XML文件已保存：/home/runner/work/epg/epg/php/xml/epg_hainan_fm.xml
+2026-12-11 12:29:53 [INFO] 
 ==================== 采集统计 ====================
-2026-12-11 06:10:28 [INFO] 频道总数: 12
-2026-12-11 06:10:28 [INFO] 成功频道: 12
-2026-12-11 06:10:28 [INFO] 节目总条数: 2271
-2026-12-11 06:10:28 [INFO] ==================================================
+2026-12-11 12:29:53 [INFO] 频道总数: 12
+2026-12-11 12:29:53 [INFO] 成功频道: 12
+2026-12-11 12:29:53 [INFO] 节目总条数: 2271
+2026-12-11 12:29:53 [INFO] ==================================================
 
 ✅ 任务执行完毕
