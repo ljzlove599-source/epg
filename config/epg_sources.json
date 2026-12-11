@@ -390,7 +390,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/magihub\/EPG\/main\/epg.xml.gz",
+        "url": "https://raw.githubusercontent.com/magihub/EPG/main/epg.xml.gz",
         "priority": 1,
         "remark": "南通如东镇江源",
         "enabled": true,
@@ -412,7 +412,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/zzzz0317\/beijing-unicom-iptv-playlist\/main\/epg.xml.gz",
+        "url": "https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/main/epg.xml.gz",
         "priority": 2,
         "remark": "北京联通IPTV源",
         "enabled": true,
@@ -480,7 +480,7 @@
         }
     },
     {
-        "url": "https:\/\/tv.evorit.dpdns.org\/epgphp\/t.xml.gz",
+        "url": "https://tv.evorit.dpdns.org/epgphp/t.xml.gz",
         "priority": 2,
         "remark": "mxdyeah",
         "enabled": true,
@@ -516,7 +516,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/plsy1\/epg\/main\/e\/seven-days.xml.gz",
+        "url": "https://raw.githubusercontent.com/plsy1/epg/main/e/seven-days.xml.gz",
         "priority": 4,
         "remark": "plsy1",
         "enabled": true,
@@ -580,7 +580,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/zzq1234567890\/epg\/refs\/heads\/main\/swepg.xml.gz",
+        "url": "https://raw.githubusercontent.com/zzq1234567890/epg/refs/heads/main/swepg.xml.gz",
         "priority": 5,
         "remark": "zzq12345",
         "enabled": true,
@@ -618,7 +618,7 @@
         }
     },
     {
-        "url": "https:\/\/vip.erw.cc\/all.gz?k=Ctf3vUE5Sve9MyLG",
+        "url": "https://vip.erw.cc/all.gz?k=Ctf3vUE5Sve9MyLG",
         "priority": 6,
         "remark": "erw.cc",
         "enabled": true,
@@ -634,7 +634,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/liliu2y\/epg\/main\/epg\/cn.xml.gz",
+        "url": "https://raw.githubusercontent.com/liliu2y/epg/main/epg/cn.xml.gz",
         "priority": 7,
         "remark": "liliu2y",
         "enabled": true,
@@ -646,7 +646,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/880824\/epg\/main\/e.xml.gz",
+        "url": "https://raw.githubusercontent.com/880824/epg/main/e.xml.gz",
         "priority": 10,
         "remark": "880824",
         "enabled": true,
@@ -663,7 +663,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/Li-Xingyu\/ZJ_IPTV_EPG\/main\/epg.xml",
+        "url": "https://raw.githubusercontent.com/Li-Xingyu/ZJ_IPTV_EPG/main/epg.xml",
         "priority": 12,
         "remark": "Li-Xingyu 浙江移动",
         "enabled": true,
@@ -692,7 +692,7 @@
         }
     },
     {
-        "url": "https:\/\/liliu.serv00.net\/epg\/cn.xml.gz",
+        "url": "https://liliu.serv00.net/epg/cn.xml.gz",
         "priority": 14,
         "remark": "liliu",
         "enabled": false,
@@ -707,7 +707,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/zzq12345\/myepg\/main\/epg112114.xml",
+        "url": "https://raw.githubusercontent.com/zzq12345/myepg/main/epg112114.xml",
         "priority": 17,
         "remark": "112114",
         "enabled": false,
@@ -734,7 +734,7 @@
         }
     },
     {
-        "url": "https:\/\/xinman939.github.io\/my-epg\/epg.xml.gz",
+        "url": "https://xinman939.github.io/my-epg/epg.xml.gz",
         "priority": 18,
         "remark": "xinman939",
         "enabled": true,
@@ -749,7 +749,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/sggc\/SD-EPG\/main\/EPG\/sggc-desc.xml.gz",
+        "url": "https://raw.githubusercontent.com/sggc/SD-EPG/main/EPG/sggc-desc.xml.gz",
         "priority": 19,
         "remark": "SD-EPG",
         "enabled": true,
@@ -796,7 +796,7 @@
         }
     },
     {
-        "url": "https:\/\/epg.136605.xyz\/9days.xml.gz",
+        "url": "https://epg.136605.xyz/9days.xml.gz",
         "priority": 19,
         "remark": "136605",
         "enabled": true,
@@ -820,7 +820,7 @@
         }
     },
     {
-        "url": "http:\/\/192.168.25.200\/epg\/epg_sources\/tvmao_all_epg.xml",
+        "url": "./epg/tvmao_all_epg.xml",
         "priority": 20,
         "remark": "电视猫央卫付费源",
         "enabled": true,
@@ -840,7 +840,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/ljzlove599-source\/epg\/main\/epg_sources\/mod_epg.xml",
+        "url": "./epg/mod_epg.xml",
         "priority": 20,
         "remark": "台湾中华电信 MOD 数据源",
         "enabled": true,
@@ -851,7 +851,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/ljzlove599-source\/epg\/main\/epg_sources\/kbro_epg.xml",
+        "url": "./epg/kbro_epg.xml",
         "priority": 20,
         "remark": "台湾大宽频(kbro\/TWM)EPG 数据源",
         "enabled": true,
@@ -862,7 +862,7 @@
         }
     },
     {
-        "url": "https:\/\/gh-proxy.org\/https:\/\/raw.githubusercontent.com\/ljzlove599-source\/epg\/main\/epg_sources\/epg_elta.xml",
+        "url": "./epg/epg_elta.xml",
         "priority": 20,
         "remark": "台湾 ELTA OTT数据源",
         "enabled": true,
