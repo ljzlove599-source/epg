@@ -83249,17 +83249,14 @@ This will be a film of a lifetime.</desc>
   <programme start="20261211213000 +0800" stop="20261211220000 +0800" channel="638">
     <title lang="zh">意甲内部直击 第16集 -比赛日15</title>
   </programme>
-  <programme start="20261211220000 +0800" stop="20261212003000 +0800" channel="638">
+  <programme start="20261211220000 +0800" stop="20261212023000 +0800" channel="638">
     <title lang="zh">2026 职业格斗联盟 第43集 -PFL MENA 12[直播]</title>
   </programme>
-  <programme start="20261212003000 +0800" stop="20261212010000 +0800" channel="638">
+  <programme start="20261212023000 +0800" stop="20261212030500 +0800" channel="638">
+    <title lang="zh">意甲赛事精华 第69集 -祖云达斯 对 乌甸尼斯</title>
+  </programme>
+  <programme start="20261212030500 +0800" stop="20261212033800 +0800" channel="638">
     <title lang="zh">意甲内部直击 第16集 -比赛日15</title>
-  </programme>
-  <programme start="20261212010000 +0800" stop="20261212012000 +0800" channel="638">
-    <title lang="zh">意甲特辑</title>
-  </programme>
-  <programme start="20261212012000 +0800" stop="20261212033800 +0800" channel="638">
-    <title lang="zh">2026/27 德国乙组足球联赛 第127集 -比勒费尔德 对 凯沙罗顿[直播]</title>
   </programme>
   <programme start="20261212033800 +0800" stop="20261212054500 +0800" channel="638">
     <title lang="zh">2026/27 意大利甲组足球联赛 第141集 -乌甸尼斯 对 科仙朗尼[直播]</title>
@@ -83267,29 +83264,23 @@ This will be a film of a lifetime.</desc>
   <programme start="20261212054500 +0800" stop="20261212055500 +0800" channel="638">
     <title lang="zh">意甲经典赛事资料库 第18集 -AC米兰 对 国际米兰 2020/21</title>
   </programme>
-  <programme start="20261212055500 +0800" stop="20261212085500 +0800" channel="638">
-    <title lang="zh">ONE 周五格斗赛 第43集 -OFF 182</title>
-  </programme>
-  <programme start="20261212085500 +0800" stop="20261212104500 +0800" channel="638">
-    <title lang="zh">2026/27 意大利甲组足球联赛 第141集 -乌甸尼斯 对 科仙朗尼</title>
-  </programme>
-  <programme start="20261212104500 +0800" stop="20261212111500 +0800" channel="638">
-    <title lang="zh">Epic Series 越野单车系列赛 第6集</title>
-  </programme>
-  <programme start="20261212111500 +0800" stop="20261212115000 +0800" channel="638">
-    <title lang="zh">2026 世界一级方程式锦标赛精华 第24集 -阿布扎比站</title>
-  </programme>
-  <programme start="20261212115000 +0800" stop="20261212135000 +0800" channel="638">
+  <programme start="20261212055500 +0800" stop="20261212075500 +0800" channel="638">
     <title lang="zh">利物浦电视频道 第16集 -车路士 对 利物浦</title>
   </programme>
-  <programme start="20261212135000 +0800" stop="20261212142000 +0800" channel="638">
+  <programme start="20261212075500 +0800" stop="20261212082500 +0800" channel="638">
     <title lang="zh">利物浦电视精华 第8集 -利物浦 对 新特兰</title>
   </programme>
-  <programme start="20261212142000 +0800" stop="20261212145000 +0800" channel="638">
+  <programme start="20261212082500 +0800" stop="20261212085500 +0800" channel="638">
     <title lang="zh">利物浦潮流杂志 第16集</title>
   </programme>
-  <programme start="20261212145000 +0800" stop="20261212155000 +0800" channel="638">
-    <title lang="zh">2026 国际帆船大奖赛精华 第13集 -阿联酋 阿布扎比</title>
+  <programme start="20261212085500 +0800" stop="20261212132500 +0800" channel="638">
+    <title lang="zh">2026 职业格斗联盟 第1集 -PFL MENA 12</title>
+  </programme>
+  <programme start="20261212132500 +0800" stop="20261212140000 +0800" channel="638">
+    <title lang="zh">2026 世界一级方程式锦标赛精华 第24集 -阿布扎比站</title>
+  </programme>
+  <programme start="20261212140000 +0800" stop="20261212155000 +0800" channel="638">
+    <title lang="zh">2026/27 意大利甲组足球联赛 第141集 -乌甸尼斯 对 科仙朗尼</title>
   </programme>
   <programme start="20261212155000 +0800" stop="20261212162000 +0800" channel="638">
     <title lang="zh">意甲赛事精华 第67集 -科仙朗尼 对 国际米兰</title>
@@ -90912,39 +90903,51 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261211180000 +0800" stop="20261211183000 +0800" channel="711">
     <title lang="zh">NHK News 7</title>
+    <desc lang="zh">NHK's core news program wrapping up the day's events in an easy to understand way.</desc>
   </programme>
   <programme start="20261211183000 +0800" stop="20261211185700 +0800" channel="711">
     <title lang="zh">Tokyo Local Information Netadori!</title>
+    <desc lang="zh">A program probing into the truth behind the news related to the Tokyo Metropolitan area.</desc>
   </programme>
   <programme start="20261211185700 +0800" stop="20261211194300 +0800" channel="711">
     <title lang="zh">Trivia Quizzes--You'll Get Scolded By Chiko-Chan!</title>
+    <desc lang="zh">Let's learn trivia of things we do unconsciously in our daily lives with 'Chiko-chan,' a five-year-old virtual girl who asks adults simple questions one after another!</desc>
   </programme>
   <programme start="20261211194300 +0800" stop="20261211194500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261211194500 +0800" stop="20261211200000 +0800" channel="711">
     <title lang="zh">NHK News 845</title>
+    <desc lang="zh">Today's latest metropolitan area news and weather information program.</desc>
   </programme>
   <programme start="20261211200000 +0800" stop="20261211210000 +0800" channel="711">
     <title lang="zh">News Watch 9</title>
+    <desc lang="zh">NHK's mainstay evening news program.</desc>
   </programme>
   <programme start="20261211210000 +0800" stop="20261211213000 +0800" channel="711">
     <title lang="zh">Document 72 Hours</title>
+    <desc lang="zh">This is an unusual program series that explores human dramas through chance encounters with ordinary people at selected locations.</desc>
   </programme>
   <programme start="20261211213000 +0800" stop="20261211223000 +0800" channel="711">
     <title lang="zh">Somewhere Street 'Parma, Italy'</title>
+    <desc lang="zh">A close-up look at cities worldwide, as seen by a walking tourist. Viewers visit places off the beaten path, meet ordinary people, and enjoy a travel experience that only possible on foot.</desc>
   </programme>
   <programme start="20261211223000 +0800" stop="20261211224000 +0800" channel="711">
     <title lang="zh">News Commentary</title>
+    <desc lang="zh">NHK news commentators give their views on current issues.</desc>
   </programme>
   <programme start="20261211224000 +0800" stop="20261211224500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261211224500 +0800" stop="20261211232900 +0800" channel="711">
     <title lang="zh">International News Report 2026</title>
+    <desc lang="zh">An international news program providing in-depth report on what is happening around the world.  (Dual audio when available)</desc>
   </programme>
   <programme start="20261211232900 +0800" stop="20261211233000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261211233000 +0800" stop="20261212001300 +0800" channel="711">
     <title lang="zh">Samurai Drama Selections 'The Way of Commerce: Gold And Silver 3' 第2集</title>
@@ -90954,33 +90957,42 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261212001500 +0800" stop="20261212004000 +0800" channel="711">
     <title lang="zh">My Gardening</title>
+    <desc lang="zh">Learn useful tips on gardening.</desc>
   </programme>
   <programme start="20261212004000 +0800" stop="20261212011000 +0800" channel="711">
     <title lang="zh">Go Focus</title>
+    <desc lang="zh">An up-to-date information on the recent matches of the Go competitions along with easy to understand explanation on the various moves and techniques.</desc>
   </programme>
   <programme start="20261212011000 +0800" stop="20261212013000 +0800" channel="711">
     <title lang="zh">Chinese Navi</title>
+    <desc lang="zh">If you have any interests in Chinese community, join us to study the Chinese language!</desc>
   </programme>
   <programme start="20261212013000 +0800" stop="20261212014000 +0800" channel="711">
     <title lang="zh">Mimicries--Natural Science For Kids</title>
+    <desc lang="zh">Stimulating children's intellectual curiosity by observing similar animals and plants in nature.</desc>
   </programme>
   <programme start="20261212014000 +0800" stop="20261212014500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261212014500 +0800" stop="20261212020000 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261212020000 +0800" stop="20261212022500 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261212022500 +0800" stop="20261212023000 +0800" channel="711">
     <title lang="zh">Camera-Eyed Japan</title>
   </programme>
   <programme start="20261212023000 +0800" stop="20261212024500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第55集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261212024500 +0800" stop="20261212032700 +0800" channel="711">
     <title lang="zh">Historical Drama 'Brothers In Arms' Talk Show In Osaka City</title>
+    <desc lang="zh">Enjoy a deeper and more entertaining look at the world of the historical drama 'BROTHERS IN ARMS'! Featuring Yoshioka Riho as Chika and Ikeda Tetsuhiro as Niwa Nagahide, this special program brings viewers highlights from a talk event held in Osaka.</desc>
   </programme>
   <programme start="20261212032700 +0800" stop="20261212033200 +0800" channel="711">
     <title lang="zh">Ultra Heavy Machinery 5Min.</title>
@@ -90990,15 +91002,19 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261212033500 +0800" stop="20261212035800 +0800" channel="711">
     <title lang="zh">Delicious Japan!</title>
+    <desc lang="zh">Japan boasts a wide variety of fresh produce and quality food. Find out how and where it's all made. Plus: master chefs reveal their special recipes!</desc>
   </programme>
   <programme start="20261212035800 +0800" stop="20261212040000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261212040000 +0800" stop="20261212041000 +0800" channel="711">
     <title lang="zh">TV Exercise</title>
+    <desc lang="zh">Short program to introduce physical exercise for the young and old.</desc>
   </programme>
   <programme start="20261212041000 +0800" stop="20261212042500 +0800" channel="711">
     <title lang="zh">Natural Grandeur Of The East</title>
+    <desc lang="zh">Enjoy the Japanese natural beauties and the many creatures which habitat there and discover the irreplaceable importance of nature.</desc>
   </programme>
   <programme start="20261212042500 +0800" stop="20261212045000 +0800" channel="711">
     <title lang="zh">NHK Regional Showcases: Savor Every Bit Of The World</title>
@@ -91008,129 +91024,167 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261212045500 +0800" stop="20261212050000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261212050000 +0800" stop="20261212060000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning. Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261212060000 +0800" stop="20261212065900 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning.  Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261212065900 +0800" stop="20261212070000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261212070000 +0800" stop="20261212071500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' Week 11</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261212071500 +0800" stop="20261212080000 +0800" channel="711">
     <title lang="zh">Trivia Quizzes--You'll Get Scolded By Chiko-Chan!</title>
+    <desc lang="zh">Let's learn trivia of things we do unconsciously in our daily lives with 'Chiko-chan,' a five-year-old virtual girl who asks adults simple questions one after another!</desc>
   </programme>
   <programme start="20261212080000 +0800" stop="20261212082800 +0800" channel="711">
     <title lang="zh">Darwin's Amazing Animals 'Golden Eagle'</title>
+    <desc lang="zh">Rarely seen. Up-close with some of the planet's most amazing animals. Enter a world of unique creatures from Asia, Africa and the Americas.</desc>
   </programme>
   <programme start="20261212082800 +0800" stop="20261212083000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261212083000 +0800" stop="20261212090000 +0800" channel="711">
     <title lang="zh">Document 72 Hours</title>
+    <desc lang="zh">This is an unusual program series that explores human dramas through chance encounters with ordinary people at selected locations.</desc>
   </programme>
   <programme start="20261212090000 +0800" stop="20261212090500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261212090500 +0800" stop="20261212093300 +0800" channel="711">
     <title lang="zh">1 Minute Stories</title>
+    <desc lang="zh">Featuring distinguished programs ranging from entertainment shows to documentaries.</desc>
   </programme>
   <programme start="20261212093300 +0800" stop="20261212100600 +0800" channel="711">
     <title lang="zh">The Visualization Entertainment: Go! Kaneo-Kun</title>
+    <desc lang="zh">The show is MC-ed by comedian Ariyoshi Hiroiki, who hosts an NHK program on a regular basis for the first time.  The mascot character 'Kaneo-kun' (voice of Nobu, of comedy duo Chidori), who loves money, visits various places, including popular visiting locations, and looks into different phenomena to learn how money plays a role.  The undertaking help unravel unexpected trends in society.  The program, which can be enjoyed by every member of the family, offers much food for thought.</desc>
   </programme>
   <programme start="20261212100600 +0800" stop="20261212103000 +0800" channel="711">
     <title lang="zh">Delicious Japan!</title>
+    <desc lang="zh">Japan boasts a wide variety of fresh produce and quality food. Find out how and where it's all made. Plus: master chefs reveal their special recipes!</desc>
   </programme>
   <programme start="20261212103000 +0800" stop="20261212105000 +0800" channel="711">
     <title lang="zh">Documentary: 20 Minutes</title>
+    <desc lang="zh">A documentary program targeting the younger generation, who are turning away from TV, produced and directed by young creators.</desc>
   </programme>
   <programme start="20261212105000 +0800" stop="20261212105600 +0800" channel="711">
     <title lang="zh">Songs For Everyone</title>
+    <desc lang="zh">A song program where children can sing along by reading the lyrics on the screen.</desc>
   </programme>
   <programme start="20261212105600 +0800" stop="20261212110000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261212110000 +0800" stop="20261212111500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261212111500 +0800" stop="20261212114000 +0800" channel="711">
     <title lang="zh">Exploring Factories</title>
+    <desc lang="zh">An entertainment program visiting small and large factories to discover the latest science, hidden artisanship, and enthusiastic people that support traditions of Japanese manufacture.</desc>
   </programme>
   <programme start="20261212114000 +0800" stop="20261212114500 +0800" channel="711">
     <title lang="zh">Ramen Japan 5Min.</title>
   </programme>
   <programme start="20261212114500 +0800" stop="20261212120000 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' Week 11</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261212120000 +0800" stop="20261212120500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261212120500 +0800" stop="20261212125000 +0800" channel="711">
     <title lang="zh">Historical Drama 'Brothers In Arms' 第47集</title>
+    <desc lang="zh">Hojo Ujimasa (Tanihara Shosuke) rejects Hideyoshi's ultimatum to submit to the Toyotomi. As Hideyoshi launches a massive campaign against the Hojo clan, his brother Hidenaga, who has overseen the war preparations, falls gravely ill. While Hidenaga spends unexpectedly peaceful days with his family and subjects, the overwhelming Toyotomi army steadily corners the Hojo clan. Yet Ujimasa neither fights nor surrenders. What is the purpose behind his unsettling silence?</desc>
   </programme>
   <programme start="20261212125000 +0800" stop="20261212142000 +0800" channel="711">
     <title lang="zh">Special Drama 'The Little Sparrow Murders' -Part 1</title>
+    <desc lang="zh">A popular singer's return to their hometown of Onikobe Village in Okayama Prefecture triggers a series of murders targeting young women. Each victim's body is adorned with eerie decorations modeled on the lyrics of an old nursery rhyme. As a 23-year-old murder case, hidden blood ties, and a thirst for revenge become increasingly entangled, Kindaichi sets out to uncover the truth behind the killings.</desc>
   </programme>
   <programme start="20261212142000 +0800" stop="20261212153300 +0800" channel="711">
     <title lang="zh">Project X: The Challengers-New Beginnings Extended Edition 'Frozen Mammoth Transport: 4,000 Kilometers'</title>
+    <desc lang="zh">Project X returns for the first time in 18 years. The former series featured people involved in project related to the Japanese industry and contemporary history. The new series focuses on people in the “Lost Era” following the collapse of the bubble economy. In every era, there are always those take on challenges. Even without receiving praise or being in the spotlight, some dedicate themselves to their work. The documentary delivers passion and courage right to you.</desc>
   </programme>
   <programme start="20261212153300 +0800" stop="20261212153500 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261212153500 +0800" stop="20261212162500 +0800" channel="711">
     <title lang="zh">Unsolved Case 'File 20: U.s. Military Incidents In Japan And The Status Of Forces Agreement'</title>
+    <desc lang="zh">Through in-depth investigations, the series explores a wide range of cases-from historic incidents that shook society to mysterious local crimes that cast long shadows over communities, both in Japan and abroad. Each episode reveals the enduring impact of these cases on contemporary society and uncovers valuable lessons for the future.</desc>
   </programme>
   <programme start="20261212162500 +0800" stop="20261212163000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261212163000 +0800" stop="20261212163500 +0800" channel="711">
     <title lang="zh">Songs For Everyone</title>
+    <desc lang="zh">A song program where children can sing along by reading the lyrics on the screen.</desc>
   </programme>
   <programme start="20261212163500 +0800" stop="20261212165900 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261212165900 +0800" stop="20261212170000 +0800" channel="711">
     <title lang="zh">1-Minute Anime: Songs For Sdgs</title>
+    <desc lang="zh">Let's learn about SDGs while singing along!  A selected goal out of 17 will be introduced in each one-minute song with animation.</desc>
   </programme>
   <programme start="20261212170000 +0800" stop="20261212170500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261212170500 +0800" stop="20261212173500 +0800" channel="711">
     <title lang="zh">Tokoro-San's Pursuit Of Truth</title>
+    <desc lang="zh">An informational program that reveals Japan as it is by following incidents posted on local media such as local newspapers and business presses.</desc>
   </programme>
   <programme start="20261212173500 +0800" stop="20261212174500 +0800" channel="711">
     <title lang="zh">Fun With Japanese</title>
+    <desc lang="zh">Each episode focuses on a word as a theme, exploring its meaning and history while discovering the charm of Japanese language. The program also features dance performances of quotes from the world's great figures, visits schools to interact with children, and introduces classical performing arts and songs, making it enjoyable for both children and adults.</desc>
   </programme>
   <programme start="20261212174500 +0800" stop="20261212175500 +0800" channel="711">
     <title lang="zh">Let's Enjoy English And Meets The World</title>
+    <desc lang="zh">Children search for wonders worldwide and challenge themselves to communicate with foreigners in English through puppet shows, games, animation, and more. Have fun and learn English naturally with a witch, Kyary Pamyu Pamyu!</desc>
   </programme>
   <programme start="20261212175500 +0800" stop="20261212180000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261212180000 +0800" stop="20261212183000 +0800" channel="711">
     <title lang="zh">NHK News 7</title>
+    <desc lang="zh">NHK's core news program wrapping up the day's events in an easy to understand way.</desc>
   </programme>
   <programme start="20261212183000 +0800" stop="20261212190700 +0800" channel="711">
     <title lang="zh">Strolling With Tamori</title>
+    <desc lang="zh">Comedian Tamori takes you on a tour across the country to offer a glimpse of history hidden in modern scenes.</desc>
   </programme>
   <programme start="20261212190700 +0800" stop="20261212195300 +0800" channel="711">
     <title lang="zh">Project X: The Challengers-New Beginnings 'The Magical Ballpoint Pen'</title>
+    <desc lang="zh">Project X returns for the first time in 18 years. The former series featured people involved in project related to the Japanese industry and contemporary history. The new series focuses on people in the “Lost Era” following the collapse of the bubble economy. In every era, there are always those take on challenges. Even without receiving praise or being in the spotlight, some dedicate themselves to their work. The documentary delivers passion and courage right to you.</desc>
   </programme>
   <programme start="20261212195300 +0800" stop="20261212195500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261212195500 +0800" stop="20261212200000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261212200000 +0800" stop="20261212210000 +0800" channel="711">
     <title lang="zh">Saturday Watch 9</title>
+    <desc lang="zh">A Saturday night show presents the latest news on domestic and foreign affairs with reliable coverage and innovative presentation.</desc>
   </programme>
   <programme start="20261212210000 +0800" stop="20261212214400 +0800" channel="711">
     <title lang="zh">Saturday Drama 'Nemuri Kyoshiro' -Part 1</title>
+    <desc lang="zh">The blue-eyed ronin Nemuri Kyoshiro (Hasegawa Hiroki) is hired by Takebe Senjuro (Takuma Shin), an aide to Mizuno Tadakuni, to eliminate spies targeting Tadakuni. While investigating them, he encounters the sister of one of the spies, a secret Christian named Kayaba Shizuka (Kuroshima Yuina). However, fearing exposure, her group's leader Bizenya (Jinbo Satoshi) orders Kyoshiro's death. At the same time, Senior Inspector Matsudaira Mondonosho (Bando Yajuro) also orders his retainer to kill him.</desc>
   </programme>
   <programme start="20261212214400 +0800" stop="20261212214900 +0800" channel="711">
     <title lang="zh">The Great Nature 5Min.</title>
@@ -91140,120 +91194,157 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261212215500 +0800" stop="20261212220000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261212220000 +0800" stop="20261212223000 +0800" channel="711">
     <title lang="zh">Venue101</title>
+    <desc lang="zh">This live entertainment show delivers the latest music performances and information, and also connects with the audience making full use of social media.</desc>
   </programme>
   <programme start="20261212223000 +0800" stop="20261213000000 +0800" channel="711">
     <title lang="zh">Special Drama 'The Little Sparrow Murders' -Part 2</title>
+    <desc lang="zh">A popular singer's return to their hometown of Onikobe Village in Okayama Prefecture triggers a series of murders targeting young women. Each victim's body is adorned with eerie decorations modeled on the lyrics of an old nursery rhyme. As a 23-year-old murder case, hidden blood ties, and a thirst for revenge become increasingly entangled, Kindaichi sets out to uncover the truth behind the killings.</desc>
   </programme>
   <programme start="20261213000000 +0800" stop="20261213003000 +0800" channel="711">
     <title lang="zh">NHK Academia 'Okuda Tomoshi' -Part 2</title>
+    <desc lang="zh">This is a lecture program in which top runners in various fields as lecturers speak professionally and uniquely on themes that “must be shared now more than ever”. What is the 'unshakable intellect' that they have arrived at by overcoming the anxieties and setbacks of their youth? Every month, we invite participants to join us for live online lectures.</desc>
   </programme>
   <programme start="20261213003000 +0800" stop="20261213010000 +0800" channel="711">
     <title lang="zh">Japanese Entertainment Encyclopedia</title>
+    <desc lang="zh">Discover the magnetism of charismatic Japanese entertainers.</desc>
   </programme>
   <programme start="20261213010000 +0800" stop="20261213010500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261213010500 +0800" stop="20261213013000 +0800" channel="711">
     <title lang="zh">Go! Go! Cook R'n</title>
+    <desc lang="zh">A dietary education program introducing tips for cooking and knowledge of ingredients while enjoying singing and dancing with humorous animation.</desc>
   </programme>
   <programme start="20261213013000 +0800" stop="20261213020000 +0800" channel="711">
     <title lang="zh">Nyan-Chu! Space! Broadcasting!</title>
+    <desc lang="zh">Nyan-chu, a cat from the earth, introduces human lives and cultures to the aliens in outer space.</desc>
   </programme>
   <programme start="20261213020000 +0800" stop="20261213022500 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261213022500 +0800" stop="20261213023000 +0800" channel="711">
     <title lang="zh">No Art, No Life</title>
+    <desc lang="zh">Self-taught artists are gaining respect globally. In Japan, such artists are making career-defining works, but few art fans or curators know them.</desc>
   </programme>
   <programme start="20261213023000 +0800" stop="20261213024500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' Week 11</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261213024500 +0800" stop="20261213033500 +0800" channel="711">
     <title lang="zh">NHK Special 'Hyper-Ai Society' -Part 2</title>
+    <desc lang="zh">A documentary based on timely subjects famous for its dignity and in-depth reporting.</desc>
   </programme>
   <programme start="20261213033500 +0800" stop="20261213035500 +0800" channel="711">
     <title lang="zh">Documentary: 20 Minutes</title>
+    <desc lang="zh">A documentary program targeting the younger generation, who are turning away from TV, produced and directed by young creators.</desc>
   </programme>
   <programme start="20261213035500 +0800" stop="20261213040000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261213040000 +0800" stop="20261213041000 +0800" channel="711">
     <title lang="zh">Blue &amp; Yellow 10Min</title>
+    <desc lang="zh">As different colors, blue and yellow can make green by getting together, similarly different lives can coexist by helping each other.  This is a program to develop the mind of living together.</desc>
   </programme>
   <programme start="20261213041000 +0800" stop="20261213045600 +0800" channel="711">
     <title lang="zh">Project X: The Challengers-New Beginnings 'The Magical Ballpoint Pen'</title>
+    <desc lang="zh">Project X returns for the first time in 18 years. The former series featured people involved in project related to the Japanese industry and contemporary history. The new series focuses on people in the “Lost Era” following the collapse of the bubble economy. In every era, there are always those take on challenges. Even without receiving praise or being in the spotlight, some dedicate themselves to their work. The documentary delivers passion and courage right to you.</desc>
   </programme>
   <programme start="20261213045600 +0800" stop="20261213050000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261213050000 +0800" stop="20261213051000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261213051000 +0800" stop="20261213055300 +0800" channel="711">
     <title lang="zh">Samurai Drama Selections 'The Way of Commerce: Gold And Silver 3' 第3集</title>
   </programme>
   <programme start="20261213055300 +0800" stop="20261213055500 +0800" channel="711">
     <title lang="zh">Weather</title>
+    <desc lang="zh">The latest up-to-date weather information.</desc>
   </programme>
   <programme start="20261213055500 +0800" stop="20261213060000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261213060000 +0800" stop="20261213064500 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning.  Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261213064500 +0800" stop="20261213065900 +0800" channel="711">
     <title lang="zh">Natural Grandeur Of The East</title>
+    <desc lang="zh">Enjoy the Japanese natural beauties and the many creatures which habitat there and discover the irreplaceable importance of nature.</desc>
   </programme>
   <programme start="20261213065900 +0800" stop="20261213070000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261213070000 +0800" stop="20261213072500 +0800" channel="711">
     <title lang="zh">Gentle Journeys</title>
+    <desc lang="zh">A journey to the different places around Japan.</desc>
   </programme>
   <programme start="20261213072500 +0800" stop="20261213075000 +0800" channel="711">
     <title lang="zh">Dear Japan</title>
+    <desc lang="zh">Amid the issues that regional communities face, local people are rethinking about traditional values and exploring new ways to live together beyond generations.  This is a travel documentary visiting affectionate lives of this country.</desc>
   </programme>
   <programme start="20261213075000 +0800" stop="20261213080000 +0800" channel="711">
     <title lang="zh">Design Ah! Neo</title>
+    <desc lang="zh">Children can learn the enjoyment of designing and the process of envisioning designs.</desc>
   </programme>
   <programme start="20261213080000 +0800" stop="20261213090000 +0800" channel="711">
     <title lang="zh">Sunday Debate</title>
+    <desc lang="zh">Experts in different fields, not restricting to politics or economics, will get to the heart of a certain subject making headline news in Japan.</desc>
   </programme>
   <programme start="20261213090000 +0800" stop="20261213090500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261213090500 +0800" stop="20261213092800 +0800" channel="711">
     <title lang="zh">Ideas To Protect Ourselves From Disasters</title>
+    <desc lang="zh">Introduce selected news and other information programs related to disasters and reconstructions with experts' comments.  The program also focuses on ongoing projects to protect communities from disasters.</desc>
   </programme>
   <programme start="20261213092800 +0800" stop="20261213093000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261213093000 +0800" stop="20261213100000 +0800" channel="711">
     <title lang="zh">Science Zero</title>
+    <desc lang="zh">A scientific information program which explains the latest research, disasters and accidents from scientific aspects with a virtual set in the studio.</desc>
   </programme>
   <programme start="20261213100000 +0800" stop="20261213105000 +0800" channel="711">
     <title lang="zh">Premium Drama “Our Scandals And My Public Image” Encore 第3集</title>
+    <desc lang="zh">The main character is a man working for university in charge of public relations.  He is involved in scandals of university one after another and escapes from them by halfway measures all the time.  The story depicts his days in a comedy taste, reflecting contradictions and injustices of the modern society.</desc>
   </programme>
   <programme start="20261213105000 +0800" stop="20261213105600 +0800" channel="711">
     <title lang="zh">Ukiyoe Edo-Life</title>
+    <desc lang="zh">Let's look into the world of Ukiyoe to learn how people lived in Edo period!</desc>
   </programme>
   <programme start="20261213105600 +0800" stop="20261213110000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261213110000 +0800" stop="20261213111500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261213111500 +0800" stop="20261213120000 +0800" channel="711">
     <title lang="zh">NHK Amateur Singing Contest 'Iwakuni City, Yamaguchi Prefecture'</title>
+    <desc lang="zh">A very popular live program on a Sunday afternoon held at different towns and cities around Japan.   Guest singers will also join in for support.</desc>
   </programme>
   <programme start="20261213120000 +0800" stop="20261213120500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261213120500 +0800" stop="20261213133300 +0800" channel="711">
     <title lang="zh">Songs Of Japanese Spirit</title>
+    <desc lang="zh">This music program features beloved Japanese songs - timeless classics that have captured the nation's hearts and continue to be cherished across generations.</desc>
   </programme>
   <programme start="20261213133300 +0800" stop="20261213133500 +0800" channel="711">
     <title lang="zh">Mini Program</title>
@@ -91263,42 +91354,54 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261213140000 +0800" stop="20261213160000 +0800" channel="711">
     <title lang="zh">The 54Th All Japan Karatedo Championship</title>
+    <desc lang="zh">Live from Nippon Budoka.</desc>
   </programme>
   <programme start="20261213160000 +0800" stop="20261213163000 +0800" channel="711">
     <title lang="zh">The Great Nature 'The Birth Of The Atlantic Ocean'</title>
+    <desc lang="zh">Experience marvelous nature that you have never seen before.  This program introduces ultimate forms of ‘great nature' including ground, ocean, and natural phenomena of the earth that existed from 4.6 billion years ago.</desc>
   </programme>
   <programme start="20261213163000 +0800" stop="20261213170000 +0800" channel="711">
     <title lang="zh">With Father</title>
+    <desc lang="zh">A children's program comprised of fun stories, songs as well as gymnastic exercises which can be enjoyed together with fathers.</desc>
   </programme>
   <programme start="20261213170000 +0800" stop="20261213170500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261213170500 +0800" stop="20261213174300 +0800" channel="711">
     <title lang="zh">The Visualization Entertainment: Go! Kaneo-Kun</title>
+    <desc lang="zh">The show is MC-ed by comedian Ariyoshi Hiroiki, who hosts an NHK program on a regular basis for the first time.  The mascot character 'Kaneo-kun' (voice of Nobu, of comedy duo Chidori), who loves money, visits various places, including popular visiting locations, and looks into different phenomena to learn how money plays a role.  The undertaking help unravel unexpected trends in society.  The program, which can be enjoyed by every member of the family, offers much food for thought.</desc>
   </programme>
   <programme start="20261213174300 +0800" stop="20261213175800 +0800" channel="711">
     <title lang="zh">Nosy's Inspiring Atelier</title>
+    <desc lang="zh">Curious fairies 'Nosy' create unique works using their imaginations, inspired by interesting phenomena and materials they found in the world of humans. Let's express your idea through creation with Nosy, as you think and explore.</desc>
   </programme>
   <programme start="20261213175800 +0800" stop="20261213180000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261213180000 +0800" stop="20261213183000 +0800" channel="711">
     <title lang="zh">NHK News 7</title>
+    <desc lang="zh">NHK's core news program wrapping up the day's events in an easy to understand way.</desc>
   </programme>
   <programme start="20261213183000 +0800" stop="20261213185800 +0800" channel="711">
     <title lang="zh">Darwin's Amazing Animals 'Humpback Whale'</title>
+    <desc lang="zh">Rarely seen. Up-close with some of the planet's most amazing animals. Enter a world of unique creatures from Asia, Africa and the Americas.</desc>
   </programme>
   <programme start="20261213185800 +0800" stop="20261213190000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261213190000 +0800" stop="20261213200000 +0800" channel="711">
     <title lang="zh">Historical Drama 'Brothers In Arms' (Final) 第48集</title>
+    <desc lang="zh">Sensing Hojo Ujimasa's true intentions, Hidenaga pushes through his illness to visit Mori Terumoto (Hama Shogo), whose words and actions reveal Ujimasa's hidden plan. After the Hojo clan is defeated, the Toyotomi brothers finally achieve their dream of unifying the nation. Under the devoted care of Chika and the family, Hidenaga entrusts a final wish to Ieyasu and Toshiie. Then one day, Hideyoshi quietly pays a secret visit to Koriyama Castle in Yamato.</desc>
   </programme>
   <programme start="20261213200000 +0800" stop="20261213201500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261213201500 +0800" stop="20261213210000 +0800" channel="711">
     <title lang="zh">Exquisite Railway Gourmet Trip: Niigata</title>
+    <desc lang="zh">Actor Tokiwa Takako, who has a fascination with iron structures and craftsmanship, travels by train with friends to destinations across Japan. Along the way, she explores seasonal ingredients and the unique food cultures of each region.</desc>
   </programme>
   <programme start="20261213210000 +0800" stop="20261213215000 +0800" channel="711">
     <title lang="zh">Premium Drama “Our Scandals And My Public Image” Encore 第4集</title>
@@ -91308,9 +91411,11 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261213215500 +0800" stop="20261213220000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261213220000 +0800" stop="20261213223000 +0800" channel="711">
     <title lang="zh">HAYAUTA: Songs For Fresh Morning</title>
+    <desc lang="zh">With musical actor Inoue Yoshio as MC, the show highlights versatile talented artists, from enka and pop singers to musical actors.</desc>
   </programme>
   <programme start="20261213223000 +0800" stop="20261213224000 +0800" channel="711">
     <title lang="zh">Darwin's Amazing Animals 10Min.</title>
@@ -91320,795 +91425,1045 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261213224300 +0800" stop="20261213224500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261213224500 +0800" stop="20261213233500 +0800" channel="711">
     <title lang="zh">Sunday Sports News</title>
+    <desc lang="zh">Wraps-up Sunday's sporting events with a guest commentator for an easy-to-understand approach to sports news.</desc>
   </programme>
   <programme start="20261213233500 +0800" stop="20261214002000 +0800" channel="711">
     <title lang="zh">NHK Amateur Singing Contest 'Iwakuni City, Yamaguchi Prefecture'</title>
+    <desc lang="zh">A very popular live program on a Sunday afternoon held at different towns and cities around Japan.   Guest singers will also join in for support.</desc>
   </programme>
   <programme start="20261214002000 +0800" stop="20261214002500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214002500 +0800" stop="20261214003000 +0800" channel="711">
     <title lang="zh">Songs For Everyone</title>
+    <desc lang="zh">A song program where children can sing along by reading the lyrics on the screen.</desc>
   </programme>
   <programme start="20261214003000 +0800" stop="20261214020000 +0800" channel="711">
     <title lang="zh">Solo Trip To Hot Springs 'Hida &amp; Shinshu'</title>
+    <desc lang="zh">Even if you were able to travel, it would often be a rushed trip with limited time... For you, this program is like a solo trip to hot spring resorts, allowing you to fully relax and experience the best of destinations!</desc>
   </programme>
   <programme start="20261214020000 +0800" stop="20261214023000 +0800" channel="711">
     <title lang="zh">What The Villains Have To Say</title>
+    <desc lang="zh">Cockroaches, Carbon dioxide, Unwanted hair... Villains are anathema to the public as being 'dirty, noxious, and ugly.' But even villains have a point they want you to hear! In this program, we look at their amazing abilities revealed by the latest research, as well as the real villains, who are actually a little bit fascinating!</desc>
   </programme>
   <programme start="20261214023000 +0800" stop="20261214030000 +0800" channel="711">
     <title lang="zh">Science Zero</title>
+    <desc lang="zh">A scientific information program which explains the latest research, disasters and accidents from scientific aspects with a virtual set in the studio.</desc>
   </programme>
   <programme start="20261214030000 +0800" stop="20261214033000 +0800" channel="711">
     <title lang="zh">Fish Masters</title>
+    <desc lang="zh">A variety program exploring the mysterious world of fish with the fish expert Sakana-kun.</desc>
   </programme>
   <programme start="20261214033000 +0800" stop="20261214035700 +0800" channel="711">
     <title lang="zh">Tokyo Local Information Netadori!</title>
+    <desc lang="zh">A program probing into the truth behind the news related to the Tokyo Metropolitan area.</desc>
   </programme>
   <programme start="20261214035700 +0800" stop="20261214040000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214040000 +0800" stop="20261214050000 +0800" channel="711">
     <title lang="zh">Historical Drama 'Brothers In Arms' (Final) 第48集</title>
+    <desc lang="zh">Sensing Hojo Ujimasa's true intentions, Hidenaga pushes through his illness to visit Mori Terumoto (Hama Shogo), whose words and actions reveal Ujimasa's hidden plan. After the Hojo clan is defeated, the Toyotomi brothers finally achieve their dream of unifying the nation. Under the devoted care of Chika and the family, Hidenaga entrusts a final wish to Ieyasu and Toshiie. Then one day, Hideyoshi quietly pays a secret visit to Koriyama Castle in Yamato.</desc>
   </programme>
   <programme start="20261214050000 +0800" stop="20261214060000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning. Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261214060000 +0800" stop="20261214070000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning.  Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261214070000 +0800" stop="20261214071500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第56集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261214071500 +0800" stop="20261214085400 +0800" channel="711">
     <title lang="zh">Asaichi</title>
+    <desc lang="zh">Looking into topical information ranging from social issues to entertainment news through the eyes of the general public.</desc>
   </programme>
   <programme start="20261214085400 +0800" stop="20261214085500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214085500 +0800" stop="20261214090000 +0800" channel="711">
     <title lang="zh">Exercise For Everyone</title>
+    <desc lang="zh">An easy-to-do exercise program for everyone from children to the elderly.</desc>
   </programme>
   <programme start="20261214090000 +0800" stop="20261214090500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261214090500 +0800" stop="20261214095100 +0800" channel="711">
     <title lang="zh">Project X: The Challengers-New Beginnings 'The Magical Ballpoint Pen'</title>
+    <desc lang="zh">Project X returns for the first time in 18 years. The former series featured people involved in project related to the Japanese industry and contemporary history. The new series focuses on people in the “Lost Era” following the collapse of the bubble economy. In every era, there are always those take on challenges. Even without receiving praise or being in the spotlight, some dedicate themselves to their work. The documentary delivers passion and courage right to you.</desc>
   </programme>
   <programme start="20261214095100 +0800" stop="20261214100500 +0800" channel="711">
     <title lang="zh">Natural Grandeur Of The East</title>
+    <desc lang="zh">Enjoy the Japanese natural beauties and the many creatures which habitat there and discover the irreplaceable importance of nature.</desc>
   </programme>
   <programme start="20261214100500 +0800" stop="20261214105000 +0800" channel="711">
     <title lang="zh">Drama 10  'Guilty, The Ai Said' (New) -Part 1</title>
+    <desc lang="zh">Starring Yoshine Kyoko, the drama follows Kouenji Madoka, a rookie judge struggling under a heavy caseload when an experimental AI judge system is introduced. While Madoka remains wary of the technology, veteran judge Hiba Katsuhiro-presiding with her over a murder case involving a son accused of killing his father-grows increasingly reliant on the AI's verdict. Determined to uncover the truth on her own, Madoka pursues a conclusion different from the AI's.</desc>
   </programme>
   <programme start="20261214105000 +0800" stop="20261214105500 +0800" channel="711">
     <title lang="zh">Songs For Everyone</title>
+    <desc lang="zh">A song program where children can sing along by reading the lyrics on the screen.</desc>
   </programme>
   <programme start="20261214105500 +0800" stop="20261214110000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214110000 +0800" stop="20261214112000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261214112000 +0800" stop="20261214112800 +0800" channel="711">
     <title lang="zh">Information Worth Knowing From The News Commentator Bureau</title>
+    <desc lang="zh">The commentators present trending news, its background, and engaging information related to daily life in an easy-to –understand manner.</desc>
   </programme>
   <programme start="20261214112800 +0800" stop="20261214113000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261214113000 +0800" stop="20261214114500 +0800" channel="711">
     <title lang="zh">Drama Serial Encore 'Hiyokko' 第91集</title>
+    <desc lang="zh">The 96th Drama Serial is about Mineko, a girl born in Ibaraki Prefecture, who comes up to Tokyo for the mass employment during the high economic growth period.  The story begins in 1964, the year of the Tokyo Olympics, and portrays her eventful life and growth as a person.</desc>
   </programme>
   <programme start="20261214114500 +0800" stop="20261214120000 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第56集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261214120000 +0800" stop="20261214120500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261214120500 +0800" stop="20261214135000 +0800" channel="711">
     <title lang="zh">News Around Japan</title>
+    <desc lang="zh">Program introduces the latest news from all over Japan.</desc>
   </programme>
   <programme start="20261214135000 +0800" stop="20261214135500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214135500 +0800" stop="20261214140000 +0800" channel="711">
     <title lang="zh">World Music Album</title>
+    <desc lang="zh">A 5-minute music program introducing classical music.</desc>
   </programme>
   <programme start="20261214140000 +0800" stop="20261214141000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261214141000 +0800" stop="20261214145500 +0800" channel="711">
     <title lang="zh">Songs Of Our Generation</title>
+    <desc lang="zh">The music program, hosted by Oizumi Yo, presents the greatest hits of J-pop from the 1960s to the present with high-quality sound and footage.</desc>
   </programme>
   <programme start="20261214145500 +0800" stop="20261214154000 +0800" channel="711">
     <title lang="zh">The Fountain Of Ancient Wisdom 'Mogami Yoshiaki'</title>
+    <desc lang="zh">The challenges we face today are similar to what our forerunners went through.  The program searches for clues to solve problems, utilizing the wisdoms of historical figures.</desc>
   </programme>
   <programme start="20261214154000 +0800" stop="20261214161000 +0800" channel="711">
     <title lang="zh">Actor Koyuki And The Fermenting Master, Grandma</title>
+    <desc lang="zh">Actor Koyuki loves fermented food, visits grandmas throughout Japan who are experts in making fermented foods, and learns recipes for local dishes she wants to pass down for the future generations.</desc>
   </programme>
   <programme start="20261214161000 +0800" stop="20261214162000 +0800" channel="711">
     <title lang="zh">Fun With Japanese</title>
+    <desc lang="zh">Each episode focuses on a word as a theme, exploring its meaning and history while discovering the charm of Japanese language. The program also features dance performances of quotes from the world's great figures, visits schools to interact with children, and introduces classical performing arts and songs, making it enjoyable for both children and adults.</desc>
   </programme>
   <programme start="20261214162000 +0800" stop="20261214163500 +0800" channel="711">
     <title lang="zh">Peek-A-Boo</title>
+    <desc lang="zh">Bringing out potential and capability of children aged 0 to 2 years by stimulating their feelings with pictures and sound.</desc>
   </programme>
   <programme start="20261214163500 +0800" stop="20261214165900 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261214165900 +0800" stop="20261214170000 +0800" channel="711">
     <title lang="zh">1-Minute Anime: Songs For Sdgs</title>
+    <desc lang="zh">Let's learn about SDGs while singing along!  A selected goal out of 17 will be introduced in each one-minute song with animation.</desc>
   </programme>
   <programme start="20261214170000 +0800" stop="20261214171000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261214171000 +0800" stop="20261214172500 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261214172500 +0800" stop="20261214175500 +0800" channel="711">
     <title lang="zh">Nyan-Chu! Space! Broadcasting!</title>
+    <desc lang="zh">Nyan-chu, a cat from the earth, introduces human lives and cultures to the aliens in outer space.</desc>
   </programme>
   <programme start="20261214175500 +0800" stop="20261214180000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214180000 +0800" stop="20261214183000 +0800" channel="711">
     <title lang="zh">NHK News 7</title>
+    <desc lang="zh">NHK's core news program wrapping up the day's events in an easy to understand way.</desc>
   </programme>
   <programme start="20261214183000 +0800" stop="20261214185700 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261214185700 +0800" stop="20261214194300 +0800" channel="711">
     <title lang="zh">Tsurube's Salute To Families 'Fujimoto Miki In Hachinohe City, Aomori Prefecture'</title>
+    <desc lang="zh">Veteran rakugo storyteller Shofukutei Tsurube travels across Japan with a personality, introducing families they meet along the way.</desc>
   </programme>
   <programme start="20261214194300 +0800" stop="20261214194500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214194500 +0800" stop="20261214200000 +0800" channel="711">
     <title lang="zh">NHK News 845</title>
+    <desc lang="zh">Today's latest metropolitan area news and weather information program.</desc>
   </programme>
   <programme start="20261214200000 +0800" stop="20261214210000 +0800" channel="711">
     <title lang="zh">News Watch 9</title>
+    <desc lang="zh">NHK's mainstay evening news program.</desc>
   </programme>
   <programme start="20261214210000 +0800" stop="20261214214500 +0800" channel="711">
     <title lang="zh">The Fountain Of Ancient Wisdom</title>
+    <desc lang="zh">The challenges we face today are similar to what our forerunners went through.  The program searches for clues to solve problems, utilizing the wisdoms of historical figures.</desc>
   </programme>
   <programme start="20261214214500 +0800" stop="20261214220000 +0800" channel="711">
     <title lang="zh">Night Drama Serial 'The Blue Flowers And The Ceramic Forest' 第29集</title>
+    <desc lang="zh">In Hasami, Nagasaki Prefecture, ceramics are made through a division of labor among local craftspeople. Aoko (Matsui Rena), who grew up there and works as a porcelain painter, enjoys a quiet life until Tatsuki (Ichinose Hayate), a solitary potter, arrives from Finland. When he declares that his pottery needs no painted decoration, Aoko feels he is rejecting not only her work but her entire community. Yet she gradually finds herself drawn to the beauty of his creations.</desc>
   </programme>
   <programme start="20261214220000 +0800" stop="20261214223000 +0800" channel="711">
     <title lang="zh">Late Night Show With Nitty And Gritty</title>
+    <desc lang="zh">Enjoy an unprecedented interview program hosted by two mole puppets.  Guests who can't show their faces in public will also appear as puppets and answer plainly to delicate questions one after another.</desc>
   </programme>
   <programme start="20261214223000 +0800" stop="20261214224000 +0800" channel="711">
     <title lang="zh">News Commentary</title>
+    <desc lang="zh">NHK news commentators give their views on current issues.</desc>
   </programme>
   <programme start="20261214224000 +0800" stop="20261214224500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261214224500 +0800" stop="20261214232900 +0800" channel="711">
     <title lang="zh">International News Report 2026</title>
+    <desc lang="zh">An international news program providing in-depth report on what is happening around the world.  (Dual audio when available)</desc>
   </programme>
   <programme start="20261214232900 +0800" stop="20261214233000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261214233000 +0800" stop="20261214233500 +0800" channel="711">
     <title lang="zh">Cooking For Beginners</title>
+    <desc lang="zh">Tips on cooking for beginners.</desc>
   </programme>
   <programme start="20261214233500 +0800" stop="20261214234000 +0800" channel="711">
     <title lang="zh">Cooking For Beginners</title>
+    <desc lang="zh">Tips on cooking for beginners.</desc>
   </programme>
   <programme start="20261214234000 +0800" stop="20261214234500 +0800" channel="711">
     <title lang="zh">Cooking For Beginners</title>
+    <desc lang="zh">Tips on cooking for beginners.</desc>
   </programme>
   <programme start="20261214234500 +0800" stop="20261215001500 +0800" channel="711">
     <title lang="zh">Child-Rearing Hints &amp; Tips</title>
+    <desc lang="zh">Experts give advice to the questions and troubles from viewers about child-rearing.</desc>
   </programme>
   <programme start="20261215001500 +0800" stop="20261215004000 +0800" channel="711">
     <title lang="zh">Gretel's Magical Oven</title>
+    <desc lang="zh">Each week, a particular sweet and its recipe will be introduced along with various topics about the sweet.</desc>
   </programme>
   <programme start="20261215004000 +0800" stop="20261215011000 +0800" channel="711">
     <title lang="zh">Japanese Narrative Art</title>
+    <desc lang="zh">A program introducing Japanese comic narratives performed by well-known comic storytellers.</desc>
   </programme>
   <programme start="20261215011000 +0800" stop="20261215013000 +0800" channel="711">
     <title lang="zh">French In A Happy Mood</title>
+    <desc lang="zh">Let's learn simple and easy-to-remember phrases, looking at a modern Europe that cherishes its history and traditions while pursuing a lifestyle that fits its stature. Furthermore, we explore tips for “happiness” and various forms of “joy” through the unique European way of thinking and values behind their languages and lifestyles.</desc>
   </programme>
   <programme start="20261215013000 +0800" stop="20261215014000 +0800" channel="711">
     <title lang="zh">Real-Life Travel English</title>
+    <desc lang="zh">This program is a practical listening course designed to help you understand fast-paced real English that you encounter when traveling abroad.</desc>
   </programme>
   <programme start="20261215014000 +0800" stop="20261215014500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215014500 +0800" stop="20261215020000 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261215020000 +0800" stop="20261215022500 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261215022500 +0800" stop="20261215023000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261215023000 +0800" stop="20261215024500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第56集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261215024500 +0800" stop="20261215031200 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261215031200 +0800" stop="20261215031500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215031500 +0800" stop="20261215040000 +0800" channel="711">
     <title lang="zh">Tsurube's Salute To Families 'Fujimoto Miki In Hachinohe City, Aomori Prefecture'</title>
+    <desc lang="zh">Veteran rakugo storyteller Shofukutei Tsurube travels across Japan with a personality, introducing families they meet along the way.</desc>
   </programme>
   <programme start="20261215040000 +0800" stop="20261215041000 +0800" channel="711">
     <title lang="zh">TV Exercise</title>
+    <desc lang="zh">Short program to introduce physical exercise for the young and old.</desc>
   </programme>
   <programme start="20261215041000 +0800" stop="20261215042500 +0800" channel="711">
     <title lang="zh">Health For Today</title>
+    <desc lang="zh">Difficult to understand medical care is easily explained in this program as well as tips on healthcare.</desc>
   </programme>
   <programme start="20261215042500 +0800" stop="20261215045000 +0800" channel="711">
     <title lang="zh">My Gardening</title>
+    <desc lang="zh">Learn useful tips on gardening.</desc>
   </programme>
   <programme start="20261215045000 +0800" stop="20261215045500 +0800" channel="711">
     <title lang="zh">Kyoto's Hidamariya Garden Shop</title>
+    <desc lang="zh">Offering tips on growing flowers and greens through an animated short story.</desc>
   </programme>
   <programme start="20261215045500 +0800" stop="20261215050000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215050000 +0800" stop="20261215060000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning. Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261215060000 +0800" stop="20261215070000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning.  Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261215070000 +0800" stop="20261215071500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第57集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261215071500 +0800" stop="20261215085400 +0800" channel="711">
     <title lang="zh">Asaichi</title>
+    <desc lang="zh">Looking into topical information ranging from social issues to entertainment news through the eyes of the general public.</desc>
   </programme>
   <programme start="20261215085400 +0800" stop="20261215085500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215085500 +0800" stop="20261215090000 +0800" channel="711">
     <title lang="zh">Exercise For Everyone</title>
+    <desc lang="zh">An easy-to-do exercise program for everyone from children to the elderly.</desc>
   </programme>
   <programme start="20261215090000 +0800" stop="20261215090500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261215090500 +0800" stop="20261215095000 +0800" channel="711">
     <title lang="zh">Tsurube's Salute To Families 'Fujimoto Miki In Hachinohe City, Aomori Prefecture'</title>
+    <desc lang="zh">Veteran rakugo storyteller Shofukutei Tsurube travels across Japan with a personality, introducing families they meet along the way.</desc>
   </programme>
   <programme start="20261215095000 +0800" stop="20261215101700 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261215101700 +0800" stop="20261215102000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261215102000 +0800" stop="20261215105000 +0800" channel="711">
     <title lang="zh">Late Night Show With Nitty And Gritty</title>
+    <desc lang="zh">Enjoy an unprecedented interview program hosted by two mole puppets.  Guests who can't show their faces in public will also appear as puppets and answer plainly to delicate questions one after another.</desc>
   </programme>
   <programme start="20261215105000 +0800" stop="20261215105500 +0800" channel="711">
     <title lang="zh">Songs For Everyone</title>
+    <desc lang="zh">A song program where children can sing along by reading the lyrics on the screen.</desc>
   </programme>
   <programme start="20261215105500 +0800" stop="20261215110000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215110000 +0800" stop="20261215112000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261215112000 +0800" stop="20261215112800 +0800" channel="711">
     <title lang="zh">Information Worth Knowing From The News Commentator Bureau</title>
+    <desc lang="zh">The commentators present trending news, its background, and engaging information related to daily life in an easy-to –understand manner.</desc>
   </programme>
   <programme start="20261215112800 +0800" stop="20261215113000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261215113000 +0800" stop="20261215114500 +0800" channel="711">
     <title lang="zh">Drama Serial Encore 'Hiyokko' 第92集</title>
+    <desc lang="zh">The 96th Drama Serial is about Mineko, a girl born in Ibaraki Prefecture, who comes up to Tokyo for the mass employment during the high economic growth period.  The story begins in 1964, the year of the Tokyo Olympics, and portrays her eventful life and growth as a person.</desc>
   </programme>
   <programme start="20261215114500 +0800" stop="20261215120000 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第57集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261215120000 +0800" stop="20261215120500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261215120500 +0800" stop="20261215135000 +0800" channel="711">
     <title lang="zh">News Around Japan</title>
+    <desc lang="zh">Program introduces the latest news from all over Japan.</desc>
   </programme>
   <programme start="20261215135000 +0800" stop="20261215135500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215135500 +0800" stop="20261215140000 +0800" channel="711">
     <title lang="zh">World Music Album</title>
+    <desc lang="zh">A 5-minute music program introducing classical music.</desc>
   </programme>
   <programme start="20261215140000 +0800" stop="20261215141000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261215141000 +0800" stop="20261215142500 +0800" channel="711">
     <title lang="zh">Health For Today</title>
+    <desc lang="zh">Difficult to understand medical care is easily explained in this program as well as tips on healthcare.</desc>
   </programme>
   <programme start="20261215142500 +0800" stop="20261215144000 +0800" channel="711">
     <title lang="zh">Night Drama Serial 'The Blue Flowers And The Ceramic Forest' 第29集</title>
+    <desc lang="zh">In Hasami, Nagasaki Prefecture, ceramics are made through a division of labor among local craftspeople. Aoko (Matsui Rena), who grew up there and works as a porcelain painter, enjoys a quiet life until Tatsuki (Ichinose Hayate), a solitary potter, arrives from Finland. When he declares that his pottery needs no painted decoration, Aoko feels he is rejecting not only her work but her entire community. Yet she gradually finds herself drawn to the beauty of his creations.</desc>
   </programme>
   <programme start="20261215144000 +0800" stop="20261215145000 +0800" channel="711">
     <title lang="zh">Points At Issue</title>
+    <desc lang="zh">Specialists from different fields will make commentaries on current event issues.</desc>
   </programme>
   <programme start="20261215145000 +0800" stop="20261215152000 +0800" channel="711">
     <title lang="zh">What The Villains Have To Say</title>
+    <desc lang="zh">Cockroaches, Carbon dioxide, Unwanted hair... Villains are anathema to the public as being 'dirty, noxious, and ugly.' But even villains have a point they want you to hear! In this program, we look at their amazing abilities revealed by the latest research, as well as the real villains, who are actually a little bit fascinating!</desc>
   </programme>
   <programme start="20261215152000 +0800" stop="20261215154500 +0800" channel="711">
     <title lang="zh">Gentle Journeys</title>
+    <desc lang="zh">A journey to the different places around Japan.</desc>
   </programme>
   <programme start="20261215154500 +0800" stop="20261215160000 +0800" channel="711">
     <title lang="zh">Nosy's Inspiring Atelier</title>
+    <desc lang="zh">Curious fairies 'Nosy' create unique works using their imaginations, inspired by interesting phenomena and materials they found in the world of humans. Let's express your idea through creation with Nosy, as you think and explore.</desc>
   </programme>
   <programme start="20261215160000 +0800" stop="20261215161000 +0800" channel="711">
     <title lang="zh">Pythagoraswitch</title>
+    <desc lang="zh">There are various interesting laws and rules and philosophies hidden in our daily lives.  This program introduces children to them and how to think.</desc>
   </programme>
   <programme start="20261215161000 +0800" stop="20261215162000 +0800" channel="711">
     <title lang="zh">Let's Enjoy English And Meets The World</title>
+    <desc lang="zh">Children search for wonders worldwide and challenge themselves to communicate with foreigners in English through puppet shows, games, animation, and more. Have fun and learn English naturally with a witch, Kyary Pamyu Pamyu!</desc>
   </programme>
   <programme start="20261215162000 +0800" stop="20261215163500 +0800" channel="711">
     <title lang="zh">Peek-A-Boo</title>
+    <desc lang="zh">Bringing out potential and capability of children aged 0 to 2 years by stimulating their feelings with pictures and sound.</desc>
   </programme>
   <programme start="20261215163500 +0800" stop="20261215165900 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261215165900 +0800" stop="20261215170000 +0800" channel="711">
     <title lang="zh">1-Minute Anime: Songs For Sdgs</title>
+    <desc lang="zh">Let's learn about SDGs while singing along!  A selected goal out of 17 will be introduced in each one-minute song with animation.</desc>
   </programme>
   <programme start="20261215170000 +0800" stop="20261215171000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261215171000 +0800" stop="20261215172500 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261215172500 +0800" stop="20261215175500 +0800" channel="711">
     <title lang="zh">Whiz-Kids TV Grow</title>
+    <desc lang="zh">In this brand-new series, the TV Warriors team up with viewers to raise and help a unique character evolve. Through a variety of challenges, the kids strive not to grow for the sake of someone else, but to grow for themselves.</desc>
   </programme>
   <programme start="20261215175500 +0800" stop="20261215180000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215180000 +0800" stop="20261215183000 +0800" channel="711">
     <title lang="zh">NHK News 7</title>
+    <desc lang="zh">NHK's core news program wrapping up the day's events in an easy to understand way.</desc>
   </programme>
   <programme start="20261215183000 +0800" stop="20261215185700 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261215185700 +0800" stop="20261215194300 +0800" channel="711">
     <title lang="zh">The Complete Medical Checkup of Animals: Gorilla</title>
+    <desc lang="zh">The program features Masu Taichi as the 'chief researcher' of a fictional animal research institute. He and his colleagues conduct a thorough investigation of the bodies of animals, like human periodical health checkups, revealing the numerous 'traces of evolution' left on animal bodies.</desc>
   </programme>
   <programme start="20261215194300 +0800" stop="20261215194500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215194500 +0800" stop="20261215200000 +0800" channel="711">
     <title lang="zh">NHK News 845</title>
+    <desc lang="zh">Today's latest metropolitan area news and weather information program.</desc>
   </programme>
   <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="711">
     <title lang="zh">News Watch 9</title>
+    <desc lang="zh">NHK's mainstay evening news program.</desc>
   </programme>
   <programme start="20261215210000 +0800" stop="20261215214500 +0800" channel="711">
     <title lang="zh">Drama 10 'Guilty, The Ai Said' (Final) -Part 2</title>
   </programme>
   <programme start="20261215214500 +0800" stop="20261215220000 +0800" channel="711">
     <title lang="zh">Night Drama Serial 'The Blue Flowers And The Ceramic Forest' 第30集</title>
+    <desc lang="zh">In Hasami, Nagasaki Prefecture, ceramics are made through a division of labor among local craftspeople. Aoko (Matsui Rena), who grew up there and works as a porcelain painter, enjoys a quiet life until Tatsuki (Ichinose Hayate), a solitary potter, arrives from Finland. When he declares that his pottery needs no painted decoration, Aoko feels he is rejecting not only her work but her entire community. Yet she gradually finds herself drawn to the beauty of his creations.</desc>
   </programme>
   <programme start="20261215220000 +0800" stop="20261215223000 +0800" channel="711">
     <title lang="zh">The Winning Meals Of Great Historical Figures 'Philip II'</title>
+    <desc lang="zh">What kind of meals did the great generals and people who made their marks on history eat? Comedy trio Neptune recreates the dishes with experts, exploring the lifestyle and philosophies of great historical figures of the past and present. In addition, the comedy skits by Neptune are a must-see!</desc>
   </programme>
   <programme start="20261215223000 +0800" stop="20261215224000 +0800" channel="711">
     <title lang="zh">News Commentary</title>
+    <desc lang="zh">NHK news commentators give their views on current issues.</desc>
   </programme>
   <programme start="20261215224000 +0800" stop="20261215224500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261215224500 +0800" stop="20261215232900 +0800" channel="711">
     <title lang="zh">International News Report 2026</title>
+    <desc lang="zh">An international news program providing in-depth report on what is happening around the world.  (Dual audio when available)</desc>
   </programme>
   <programme start="20261215232900 +0800" stop="20261215233000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261215233000 +0800" stop="20261216001500 +0800" channel="711">
     <title lang="zh">Lifestyle Lab For The Prime Generation</title>
+    <desc lang="zh">This high-quality educational program, hosted by Tokiwa Takako, is designed for middle-aged and senior viewers with more free time, exploring ways to enjoy a fulfilling adult life through various topics, including food, health, and lifestyle.</desc>
   </programme>
   <programme start="20261216001500 +0800" stop="20261216004000 +0800" channel="711">
     <title lang="zh">Today's Cooking</title>
+    <desc lang="zh">Cooking instructors will show all there is to know for a good hearty cooking.</desc>
   </programme>
   <programme start="20261216004000 +0800" stop="20261216010500 +0800" channel="711">
     <title lang="zh">Tanka Poetry</title>
+    <desc lang="zh">The program introduces various Tanka created by viewers while learning and having fun with engaging guests.</desc>
   </programme>
   <programme start="20261216010500 +0800" stop="20261216011000 +0800" channel="711">
     <title lang="zh">Camera-Eyed Japan</title>
   </programme>
   <programme start="20261216011000 +0800" stop="20261216013000 +0800" channel="711">
     <title lang="zh">German In A Happy Mood</title>
+    <desc lang="zh">Let's learn simple and easy-to-remember phrases, looking at a modern Europe that cherishes its history and traditions while pursuing a lifestyle that fits its stature. Furthermore, we explore tips for “happiness” and various forms of “joy” through the unique European way of thinking and values behind their languages and lifestyles.</desc>
   </programme>
   <programme start="20261216013000 +0800" stop="20261216014000 +0800" channel="711">
     <title lang="zh">Real-Life Travel English</title>
+    <desc lang="zh">This program is a practical listening course designed to help you understand fast-paced real English that you encounter when traveling abroad.</desc>
   </programme>
   <programme start="20261216014000 +0800" stop="20261216014500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216014500 +0800" stop="20261216020000 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261216020000 +0800" stop="20261216022500 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261216022500 +0800" stop="20261216023000 +0800" channel="711">
     <title lang="zh">Ultra Heavy Machinery 5Min.</title>
   </programme>
   <programme start="20261216023000 +0800" stop="20261216024500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第57集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261216024500 +0800" stop="20261216031200 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261216031200 +0800" stop="20261216031500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216031500 +0800" stop="20261216040000 +0800" channel="711">
     <title lang="zh">The Complete Medical Checkup of Animals: Gorilla</title>
+    <desc lang="zh">The program features Masu Taichi as the 'chief researcher' of a fictional animal research institute. He and his colleagues conduct a thorough investigation of the bodies of animals, like human periodical health checkups, revealing the numerous 'traces of evolution' left on animal bodies.</desc>
   </programme>
   <programme start="20261216040000 +0800" stop="20261216041000 +0800" channel="711">
     <title lang="zh">TV Exercise</title>
+    <desc lang="zh">Short program to introduce physical exercise for the young and old.</desc>
   </programme>
   <programme start="20261216041000 +0800" stop="20261216042500 +0800" channel="711">
     <title lang="zh">Health For Today</title>
+    <desc lang="zh">Difficult to understand medical care is easily explained in this program as well as tips on healthcare.</desc>
   </programme>
   <programme start="20261216042500 +0800" stop="20261216045500 +0800" channel="711">
     <title lang="zh">Ready-To-Use Tips And Tricks</title>
+    <desc lang="zh">This program enhances your daily life and provides useful information you can put into practice tomorrow.</desc>
   </programme>
   <programme start="20261216045500 +0800" stop="20261216050000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216050000 +0800" stop="20261216060000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning. Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261216060000 +0800" stop="20261216070000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning.  Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261216070000 +0800" stop="20261216071500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第58集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261216071500 +0800" stop="20261216085400 +0800" channel="711">
     <title lang="zh">Asaichi</title>
+    <desc lang="zh">Looking into topical information ranging from social issues to entertainment news through the eyes of the general public.</desc>
   </programme>
   <programme start="20261216085400 +0800" stop="20261216085500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216085500 +0800" stop="20261216090000 +0800" channel="711">
     <title lang="zh">Exercise For Everyone</title>
+    <desc lang="zh">An easy-to-do exercise program for everyone from children to the elderly.</desc>
   </programme>
   <programme start="20261216090000 +0800" stop="20261216090500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261216090500 +0800" stop="20261216095000 +0800" channel="711">
     <title lang="zh">The Complete Medical Checkup of Animals: Gorilla</title>
+    <desc lang="zh">The program features Masu Taichi as the 'chief researcher' of a fictional animal research institute. He and his colleagues conduct a thorough investigation of the bodies of animals, like human periodical health checkups, revealing the numerous 'traces of evolution' left on animal bodies.</desc>
   </programme>
   <programme start="20261216095000 +0800" stop="20261216101700 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261216101700 +0800" stop="20261216102000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261216102000 +0800" stop="20261216105000 +0800" channel="711">
     <title lang="zh">The Winning Meals Of Great Historical Figures 'Philip II'</title>
+    <desc lang="zh">What kind of meals did the great generals and people who made their marks on history eat? Comedy trio Neptune recreates the dishes with experts, exploring the lifestyle and philosophies of great historical figures of the past and present. In addition, the comedy skits by Neptune are a must-see!</desc>
   </programme>
   <programme start="20261216105000 +0800" stop="20261216105500 +0800" channel="711">
     <title lang="zh">Songs For Everyone</title>
+    <desc lang="zh">A song program where children can sing along by reading the lyrics on the screen.</desc>
   </programme>
   <programme start="20261216105500 +0800" stop="20261216110000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216110000 +0800" stop="20261216112000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261216112000 +0800" stop="20261216112800 +0800" channel="711">
     <title lang="zh">Information Worth Knowing From The News Commentator Bureau</title>
+    <desc lang="zh">The commentators present trending news, its background, and engaging information related to daily life in an easy-to –understand manner.</desc>
   </programme>
   <programme start="20261216112800 +0800" stop="20261216113000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261216113000 +0800" stop="20261216114500 +0800" channel="711">
     <title lang="zh">Drama Serial Encore 'Hiyokko' 第93集</title>
+    <desc lang="zh">The 96th Drama Serial is about Mineko, a girl born in Ibaraki Prefecture, who comes up to Tokyo for the mass employment during the high economic growth period.  The story begins in 1964, the year of the Tokyo Olympics, and portrays her eventful life and growth as a person.</desc>
   </programme>
   <programme start="20261216114500 +0800" stop="20261216120000 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第58集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261216120000 +0800" stop="20261216120500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261216120500 +0800" stop="20261216135000 +0800" channel="711">
     <title lang="zh">News Around Japan</title>
+    <desc lang="zh">Program introduces the latest news from all over Japan.</desc>
   </programme>
   <programme start="20261216135000 +0800" stop="20261216135500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216135500 +0800" stop="20261216140000 +0800" channel="711">
     <title lang="zh">World Music Album</title>
+    <desc lang="zh">A 5-minute music program introducing classical music.</desc>
   </programme>
   <programme start="20261216140000 +0800" stop="20261216141000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261216141000 +0800" stop="20261216142500 +0800" channel="711">
     <title lang="zh">Health For Today</title>
+    <desc lang="zh">Difficult to understand medical care is easily explained in this program as well as tips on healthcare.</desc>
   </programme>
   <programme start="20261216142500 +0800" stop="20261216144000 +0800" channel="711">
     <title lang="zh">Night Drama Serial 'The Blue Flowers And The Ceramic Forest' 第30集</title>
+    <desc lang="zh">In Hasami, Nagasaki Prefecture, ceramics are made through a division of labor among local craftspeople. Aoko (Matsui Rena), who grew up there and works as a porcelain painter, enjoys a quiet life until Tatsuki (Ichinose Hayate), a solitary potter, arrives from Finland. When he declares that his pottery needs no painted decoration, Aoko feels he is rejecting not only her work but her entire community. Yet she gradually finds herself drawn to the beauty of his creations.</desc>
   </programme>
   <programme start="20261216144000 +0800" stop="20261216145000 +0800" channel="711">
     <title lang="zh">Points At Issue</title>
+    <desc lang="zh">Specialists from different fields will make commentaries on current event issues.</desc>
   </programme>
   <programme start="20261216145000 +0800" stop="20261216153500 +0800" channel="711">
     <title lang="zh">Lifestyle Lab For The Prime Generation</title>
+    <desc lang="zh">This high-quality educational program, hosted by Tokiwa Takako, is designed for middle-aged and senior viewers with more free time, exploring ways to enjoy a fulfilling adult life through various topics, including food, health, and lifestyle.</desc>
   </programme>
   <programme start="20261216153500 +0800" stop="20261216162000 +0800" channel="711">
     <title lang="zh">History Detective 'The Japanese And Beethoven's 9Th Symphony'</title>
+    <desc lang="zh">A historical documentary program starring an actor Sato Jiro as a boss of a history detective agency. Conducting on-site investigations and scientific simulations, Jiro and his detective team dig into and uncover the truth from historic mystery.</desc>
   </programme>
   <programme start="20261216162000 +0800" stop="20261216163500 +0800" channel="711">
     <title lang="zh">Peek-A-Boo</title>
+    <desc lang="zh">Bringing out potential and capability of children aged 0 to 2 years by stimulating their feelings with pictures and sound.</desc>
   </programme>
   <programme start="20261216163500 +0800" stop="20261216165900 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261216165900 +0800" stop="20261216170000 +0800" channel="711">
     <title lang="zh">1-Minute Anime: Songs For Sdgs</title>
+    <desc lang="zh">Let's learn about SDGs while singing along!  A selected goal out of 17 will be introduced in each one-minute song with animation.</desc>
   </programme>
   <programme start="20261216170000 +0800" stop="20261216171000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261216171000 +0800" stop="20261216172500 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261216172500 +0800" stop="20261216175500 +0800" channel="711">
     <title lang="zh">Whiz-Kids TV Grow</title>
+    <desc lang="zh">In this brand-new series, the TV Warriors team up with viewers to raise and help a unique character evolve. Through a variety of challenges, the kids strive not to grow for the sake of someone else, but to grow for themselves.</desc>
   </programme>
   <programme start="20261216175500 +0800" stop="20261216180000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216180000 +0800" stop="20261216183000 +0800" channel="711">
     <title lang="zh">NHK News 7</title>
+    <desc lang="zh">NHK's core news program wrapping up the day's events in an easy to understand way.</desc>
   </programme>
   <programme start="20261216183000 +0800" stop="20261216185700 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261216185700 +0800" stop="20261216194300 +0800" channel="711">
     <title lang="zh">Hidden Doors! Exploring The Unknown World 'Red Algae Gelidium From Morocco'</title>
+    <desc lang="zh">Aiba Masaki hosts a brand‑new overseas travel show like no other. He visits hidden places rarely introduced in Japanese media, guided by local residents, and also travels abroad to thank the people who make the everyday items we rely on. From stunning scenery and unique cuisine to surprising lifestyles and unexpected ties to Japan, the show uncovers the world's hidden secrets.</desc>
   </programme>
   <programme start="20261216194300 +0800" stop="20261216194500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216194500 +0800" stop="20261216200000 +0800" channel="711">
     <title lang="zh">NHK News 845</title>
+    <desc lang="zh">Today's latest metropolitan area news and weather information program.</desc>
   </programme>
   <programme start="20261216200000 +0800" stop="20261216210000 +0800" channel="711">
     <title lang="zh">News Watch 9</title>
+    <desc lang="zh">NHK's mainstay evening news program.</desc>
   </programme>
   <programme start="20261216210000 +0800" stop="20261216214500 +0800" channel="711">
     <title lang="zh">History Detective</title>
+    <desc lang="zh">A historical documentary program starring an actor Sato Jiro as a boss of a history detective agency. Conducting on-site investigations and scientific simulations, Jiro and his detective team dig into and uncover the truth from historic mystery.</desc>
   </programme>
   <programme start="20261216214500 +0800" stop="20261216220000 +0800" channel="711">
     <title lang="zh">Night Drama Serial 'The Blue Flowers And The Ceramic Forest' 第31集</title>
+    <desc lang="zh">In Hasami, Nagasaki Prefecture, ceramics are made through a division of labor among local craftspeople. Aoko (Matsui Rena), who grew up there and works as a porcelain painter, enjoys a quiet life until Tatsuki (Ichinose Hayate), a solitary potter, arrives from Finland. When he declares that his pottery needs no painted decoration, Aoko feels he is rejecting not only her work but her entire community. Yet she gradually finds herself drawn to the beauty of his creations.</desc>
   </programme>
   <programme start="20261216220000 +0800" stop="20261216223000 +0800" channel="711">
     <title lang="zh">Future Prediction Reflections (Final)</title>
+    <desc lang="zh">Throughout history, humans have been fascinated by the idea of predicting the future. Yet such predictions often turn out to be wrong. Why have we so often misjudged the future? This program revisits past predictions, calmly examines why they failed, and explores the unexpected turns that history has taken.</desc>
   </programme>
   <programme start="20261216223000 +0800" stop="20261216224000 +0800" channel="711">
     <title lang="zh">News Commentary</title>
+    <desc lang="zh">NHK news commentators give their views on current issues.</desc>
   </programme>
   <programme start="20261216224000 +0800" stop="20261216224500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261216224500 +0800" stop="20261216232900 +0800" channel="711">
     <title lang="zh">International News Report 2026</title>
+    <desc lang="zh">An international news program providing in-depth report on what is happening around the world.  (Dual audio when available)</desc>
   </programme>
   <programme start="20261216232900 +0800" stop="20261216233000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261216233000 +0800" stop="20261217001500 +0800" channel="711">
     <title lang="zh">Choices On How To Deal With Illness</title>
+    <desc lang="zh">Offering tips on how to take most appropriate option when one becomes ill by referring examples.</desc>
   </programme>
   <programme start="20261217001500 +0800" stop="20261217004000 +0800" channel="711">
     <title lang="zh">Today's Cooking</title>
+    <desc lang="zh">Cooking instructors will show all there is to know for a good hearty cooking.</desc>
   </programme>
   <programme start="20261217004000 +0800" stop="20261217010500 +0800" channel="711">
     <title lang="zh">Haiku Poetry</title>
+    <desc lang="zh">Focusing on enjoying Haiku, the program will introduce the various Haiku created by viewers.</desc>
   </programme>
   <programme start="20261217010500 +0800" stop="20261217011000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261217011000 +0800" stop="20261217013000 +0800" channel="711">
     <title lang="zh">Spanish In A Happy Mood</title>
+    <desc lang="zh">Let's learn simple and easy-to-remember phrases, looking at a modern Europe that cherishes its history and traditions while pursuing a lifestyle that fits its stature. Furthermore, we explore tips for “happiness” and various forms of “joy” through the unique European way of thinking and values behind their languages and lifestyles.</desc>
   </programme>
   <programme start="20261217013000 +0800" stop="20261217014000 +0800" channel="711">
     <title lang="zh">Real-Life Travel English</title>
+    <desc lang="zh">This program is a practical listening course designed to help you understand fast-paced real English that you encounter when traveling abroad.</desc>
   </programme>
   <programme start="20261217014000 +0800" stop="20261217014500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217014500 +0800" stop="20261217020000 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261217020000 +0800" stop="20261217022500 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261217022500 +0800" stop="20261217023000 +0800" channel="711">
     <title lang="zh">Ramen Japan 5Min.</title>
   </programme>
   <programme start="20261217023000 +0800" stop="20261217024500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第58集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261217024500 +0800" stop="20261217031200 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261217031200 +0800" stop="20261217031500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217031500 +0800" stop="20261217040000 +0800" channel="711">
     <title lang="zh">Hidden Doors! Exploring The Unknown World 'Red Algae Gelidium From Morocco'</title>
+    <desc lang="zh">Aiba Masaki hosts a brand‑new overseas travel show like no other. He visits hidden places rarely introduced in Japanese media, guided by local residents, and also travels abroad to thank the people who make the everyday items we rely on. From stunning scenery and unique cuisine to surprising lifestyles and unexpected ties to Japan, the show uncovers the world's hidden secrets.</desc>
   </programme>
   <programme start="20261217040000 +0800" stop="20261217041000 +0800" channel="711">
     <title lang="zh">TV Exercise</title>
+    <desc lang="zh">Short program to introduce physical exercise for the young and old.</desc>
   </programme>
   <programme start="20261217041000 +0800" stop="20261217042500 +0800" channel="711">
     <title lang="zh">Health For Today</title>
+    <desc lang="zh">Difficult to understand medical care is easily explained in this program as well as tips on healthcare.</desc>
   </programme>
   <programme start="20261217042500 +0800" stop="20261217045500 +0800" channel="711">
     <title lang="zh">Hobbies--Sparkle Your Life! Selections Encore</title>
+    <desc lang="zh">Enjoy learning various kinds of hobbies lectured by a master of the field.  A new theme will be introduced every two months.</desc>
   </programme>
   <programme start="20261217045500 +0800" stop="20261217050000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217050000 +0800" stop="20261217060000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning. Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="711">
     <title lang="zh">News: Good Morning, Japan</title>
+    <desc lang="zh">Fresh news and information to start off the morning.  Specialized reporters and anchors will wake up the viewers with this live news program.</desc>
   </programme>
   <programme start="20261217070000 +0800" stop="20261217071500 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第59集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261217071500 +0800" stop="20261217085400 +0800" channel="711">
     <title lang="zh">Asaichi</title>
+    <desc lang="zh">Looking into topical information ranging from social issues to entertainment news through the eyes of the general public.</desc>
   </programme>
   <programme start="20261217085400 +0800" stop="20261217085500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217085500 +0800" stop="20261217090000 +0800" channel="711">
     <title lang="zh">Exercise For Everyone</title>
+    <desc lang="zh">An easy-to-do exercise program for everyone from children to the elderly.</desc>
   </programme>
   <programme start="20261217090000 +0800" stop="20261217090500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261217090500 +0800" stop="20261217095000 +0800" channel="711">
     <title lang="zh">Hidden Doors! Exploring The Unknown World 'Red Algae Gelidium From Morocco'</title>
+    <desc lang="zh">Aiba Masaki hosts a brand‑new overseas travel show like no other. He visits hidden places rarely introduced in Japanese media, guided by local residents, and also travels abroad to thank the people who make the everyday items we rely on. From stunning scenery and unique cuisine to surprising lifestyles and unexpected ties to Japan, the show uncovers the world's hidden secrets.</desc>
   </programme>
   <programme start="20261217095000 +0800" stop="20261217101700 +0800" channel="711">
     <title lang="zh">Today's Close-Up</title>
+    <desc lang="zh">The program flexibly probes into a wide range of topics from the NHK's unique point of view.</desc>
   </programme>
   <programme start="20261217101700 +0800" stop="20261217102000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261217102000 +0800" stop="20261217105000 +0800" channel="711">
     <title lang="zh">Future Prediction Reflections (Final)</title>
+    <desc lang="zh">Throughout history, humans have been fascinated by the idea of predicting the future. Yet such predictions often turn out to be wrong. Why have we so often misjudged the future? This program revisits past predictions, calmly examines why they failed, and explores the unexpected turns that history has taken.</desc>
   </programme>
   <programme start="20261217105000 +0800" stop="20261217105500 +0800" channel="711">
     <title lang="zh">Songs For Everyone</title>
+    <desc lang="zh">A song program where children can sing along by reading the lyrics on the screen.</desc>
   </programme>
   <programme start="20261217105500 +0800" stop="20261217110000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217110000 +0800" stop="20261217112000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261217112000 +0800" stop="20261217112800 +0800" channel="711">
     <title lang="zh">Information Worth Knowing From The News Commentator Bureau</title>
+    <desc lang="zh">The commentators present trending news, its background, and engaging information related to daily life in an easy-to –understand manner.</desc>
   </programme>
   <programme start="20261217112800 +0800" stop="20261217113000 +0800" channel="711">
     <title lang="zh">Mini Program</title>
   </programme>
   <programme start="20261217113000 +0800" stop="20261217114500 +0800" channel="711">
     <title lang="zh">Drama Serial Encore 'Hiyokko' 第94集</title>
+    <desc lang="zh">The 96th Drama Serial is about Mineko, a girl born in Ibaraki Prefecture, who comes up to Tokyo for the mass employment during the high economic growth period.  The story begins in 1964, the year of the Tokyo Olympics, and portrays her eventful life and growth as a person.</desc>
   </programme>
   <programme start="20261217114500 +0800" stop="20261217120000 +0800" channel="711">
     <title lang="zh">Drama Serial 'Blossom' 第59集</title>
+    <desc lang="zh">Inspired by the life of renowned novelist Uno Chiyo, who pursued freedom throughout the Meiji, Taisho, and Showa eras, this drama tells the story of Hano Tama (Ishibashi Shizuka). Born in Yamaguchi Prefecture in 1897, Tama moves to Tokyo and rekindles her childhood dream of becoming a writer. Through disasters, war, turbulent relationships, and financial struggles, she remains true to herself and forges her own path, eventually becoming a celebrated novelist whose life and work inspire generations.</desc>
   </programme>
   <programme start="20261217120000 +0800" stop="20261217120500 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261217120500 +0800" stop="20261217135000 +0800" channel="711">
     <title lang="zh">News Around Japan</title>
+    <desc lang="zh">Program introduces the latest news from all over Japan.</desc>
   </programme>
   <programme start="20261217135000 +0800" stop="20261217135500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217135500 +0800" stop="20261217140000 +0800" channel="711">
     <title lang="zh">World Music Album</title>
+    <desc lang="zh">A 5-minute music program introducing classical music.</desc>
   </programme>
   <programme start="20261217140000 +0800" stop="20261217141000 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261217141000 +0800" stop="20261217142500 +0800" channel="711">
     <title lang="zh">Health For Today</title>
+    <desc lang="zh">Difficult to understand medical care is easily explained in this program as well as tips on healthcare.</desc>
   </programme>
   <programme start="20261217142500 +0800" stop="20261217144000 +0800" channel="711">
     <title lang="zh">Night Drama Serial 'The Blue Flowers And The Ceramic Forest' 第31集</title>
+    <desc lang="zh">In Hasami, Nagasaki Prefecture, ceramics are made through a division of labor among local craftspeople. Aoko (Matsui Rena), who grew up there and works as a porcelain painter, enjoys a quiet life until Tatsuki (Ichinose Hayate), a solitary potter, arrives from Finland. When he declares that his pottery needs no painted decoration, Aoko feels he is rejecting not only her work but her entire community. Yet she gradually finds herself drawn to the beauty of his creations.</desc>
   </programme>
   <programme start="20261217144000 +0800" stop="20261217145000 +0800" channel="711">
     <title lang="zh">Points At Issue</title>
+    <desc lang="zh">Specialists from different fields will make commentaries on current event issues.</desc>
   </programme>
   <programme start="20261217145000 +0800" stop="20261217151500 +0800" channel="711">
     <title lang="zh">Dear Japan</title>
+    <desc lang="zh">Amid the issues that regional communities face, local people are rethinking about traditional values and exploring new ways to live together beyond generations.  This is a travel documentary visiting affectionate lives of this country.</desc>
   </programme>
   <programme start="20261217151500 +0800" stop="20261217154500 +0800" channel="711">
     <title lang="zh">Science Zero</title>
+    <desc lang="zh">A scientific information program which explains the latest research, disasters and accidents from scientific aspects with a virtual set in the studio.</desc>
   </programme>
   <programme start="20261217154500 +0800" stop="20261217155000 +0800" channel="711">
     <title lang="zh">Japan Delish 5Min.</title>
   </programme>
   <programme start="20261217155000 +0800" stop="20261217162000 +0800" channel="711">
     <title lang="zh">Fish Masters</title>
+    <desc lang="zh">A variety program exploring the mysterious world of fish with the fish expert Sakana-kun.</desc>
   </programme>
   <programme start="20261217162000 +0800" stop="20261217163500 +0800" channel="711">
     <title lang="zh">Peek-A-Boo</title>
+    <desc lang="zh">Bringing out potential and capability of children aged 0 to 2 years by stimulating their feelings with pictures and sound.</desc>
   </programme>
   <programme start="20261217163500 +0800" stop="20261217165900 +0800" channel="711">
     <title lang="zh">With Mother</title>
+    <desc lang="zh">This children's program includes a puppet show, cartoon, music, and gymnastics in which children can participate.</desc>
   </programme>
   <programme start="20261217165900 +0800" stop="20261217170000 +0800" channel="711">
     <title lang="zh">1-Minute Anime: Songs For Sdgs</title>
+    <desc lang="zh">Let's learn about SDGs while singing along!  A selected goal out of 17 will be introduced in each one-minute song with animation.</desc>
   </programme>
   <programme start="20261217170000 +0800" stop="20261217171000 +0800" channel="711">
     <title lang="zh">News</title>
+    <desc lang="zh">The latest up-to-date news from Tokyo.</desc>
   </programme>
   <programme start="20261217171000 +0800" stop="20261217172500 +0800" channel="711">
     <title lang="zh">Kid's Discovery</title>
+    <desc lang="zh">In this program, children around the age of 4 can experience the pleasure of playing with friends, the wonder of life, the joy of doing thigs by themselves, and consideration for others, all while having fun through various discoveries.</desc>
   </programme>
   <programme start="20261217172500 +0800" stop="20261217175500 +0800" channel="711">
     <title lang="zh">Whiz-Kids TV Grow</title>
+    <desc lang="zh">In this brand-new series, the TV Warriors team up with viewers to raise and help a unique character evolve. Through a variety of challenges, the kids strive not to grow for the sake of someone else, but to grow for themselves.</desc>
   </programme>
   <programme start="20261217175500 +0800" stop="20261217180000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="711">
     <title lang="zh">NHK News 7</title>
+    <desc lang="zh">NHK's core news program wrapping up the day's events in an easy to understand way.</desc>
   </programme>
   <programme start="20261217183000 +0800" stop="20261217194300 +0800" channel="711">
-    <title lang="zh">Special Program</title>
+    <title lang="zh">The Business Keyhole Year-End Special</title>
+    <desc lang="zh">This program uses familiar topics from Japan and around the world as entry points to delve deep into the hidden workings of various industries. By exploring the behind‑the‑scenes side of business, it uncovers insights and ideas that can help illuminate the path toward tomorrow.</desc>
   </programme>
   <programme start="20261217194300 +0800" stop="20261217194500 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217194500 +0800" stop="20261217200000 +0800" channel="711">
     <title lang="zh">NHK News 845</title>
+    <desc lang="zh">Today's latest metropolitan area news and weather information program.</desc>
   </programme>
   <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="711">
     <title lang="zh">News Watch 9</title>
+    <desc lang="zh">NHK's mainstay evening news program.</desc>
   </programme>
   <programme start="20261217210000 +0800" stop="20261217214500 +0800" channel="711">
     <title lang="zh">Songs Of Our Generation</title>
+    <desc lang="zh">The music program, hosted by Oizumi Yo, presents the greatest hits of J-pop from the 1960s to the present with high-quality sound and footage.</desc>
   </programme>
   <programme start="20261217214500 +0800" stop="20261217220000 +0800" channel="711">
     <title lang="zh">Night Drama Serial 'The Blue Flowers And The Ceramic Forest' (Final) 第32集</title>
+    <desc lang="zh">In Hasami, Nagasaki Prefecture, ceramics are made through a division of labor among local craftspeople. Aoko (Matsui Rena), who grew up there and works as a porcelain painter, enjoys a quiet life until Tatsuki (Ichinose Hayate), a solitary potter, arrives from Finland. When he declares that his pottery needs no painted decoration, Aoko feels he is rejecting not only her work but her entire community. Yet she gradually finds herself drawn to the beauty of his creations.</desc>
   </programme>
   <programme start="20261217220000 +0800" stop="20261217223000 +0800" channel="711">
     <title lang="zh">Tokoro-San's Pursuit Of Truth</title>
+    <desc lang="zh">An informational program that reveals Japan as it is by following incidents posted on local media such as local newspapers and business presses.</desc>
   </programme>
   <programme start="20261217223000 +0800" stop="20261217224000 +0800" channel="711">
     <title lang="zh">News Commentary</title>
+    <desc lang="zh">NHK news commentators give their views on current issues.</desc>
   </programme>
   <programme start="20261217224000 +0800" stop="20261217224500 +0800" channel="711">
     <title lang="zh">News &amp; Weather</title>
+    <desc lang="zh">The latest up-to-date news and nationwide weather information.</desc>
   </programme>
   <programme start="20261217224500 +0800" stop="20261217232900 +0800" channel="711">
     <title lang="zh">International News Report 2026</title>
+    <desc lang="zh">An international news program providing in-depth report on what is happening around the world.  (Dual audio when available)</desc>
   </programme>
   <programme start="20261217232900 +0800" stop="20261217233000 +0800" channel="711">
     <title lang="zh">World Weather</title>
+    <desc lang="zh">Weather information of the different areas around the world.</desc>
   </programme>
   <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="711">
     <title lang="zh">Familiarization With Japanese Traditional Performing Arts</title>
+    <desc lang="zh">The program introduces Japanese Traditional Performing Arts at a polite yet good pace to those who find them hard to approach. Familiarize yourself with the finest Japanese performing arts through talks from a beginner point of view while explaining a theme in an easy-to-understand way each time.</desc>
   </programme>
   <programme start="20261210001600 +0800" stop="20261210004400 +0800" channel="713">
     <title lang="zh">Les Ambassadeurs 第9集 -Sint-Niklaas</title>
