@@ -2,7 +2,7 @@ name: EPG 自动更新程序
 
 on:
   schedule:
-    # 定时触发：使用 Cron 表达式（这里代表每天北京时间 00:30 和 08:00 运行）
+     # 定时触发：使用 Cron 表达式（这里代表每天北京时间 00:30 和 08:00 运行）
     # 注：GitHub Actions 的时间是 UTC 时间，北京时间需要增加 8 小时
     - cron: '30 16 * * *'  # 16:30 UTC = 00:30 北京时间
     - cron: '0 0 * * *'    # 00:00 UTC = 08:00 北京时间
@@ -66,7 +66,7 @@ jobs:
         with:
           php-version: ${{ env.PHP_VERSION }}
           tools: composer
-          extensions: curl, dom, mbstring, zlib, json
+          extensions: curl, dom, mbstring, zlib, json, xml, sqlite3, libxml
 
       - name: Set up Python environment
         uses: actions/setup-python@v5
@@ -376,8 +376,8 @@ jobs:
           done
 
           echo "已生成文件数量: ${#generated_files[@]}"
-          echo "格式合法: $valid_xml 个，格式异常: invalid_xml 个"
-          echo "格式异常: ${invalid_xml} 个"
+          echo "格式合法: $valid_xml 个，格式异常: $invalid_xml 个"
+          echo "格式异常: ${invalid_xml}"
 
           if [ ${#generated_files[@]} -eq 0 ]; then
             echo "generated_xml=" >> $GITHUB_OUTPUT
@@ -388,7 +388,13 @@ jobs:
           echo "valid_xml_count=$valid_xml" >> $GITHUB_OUTPUT
           echo "invalid_xml_count=$invalid_xml" >> $GITHUB_OUTPUT
 
-      # ---------- 11. 提交推送 ----------
+      # ---------- 新增：运行 epg.php（第二个工作流的脚本） ----------
+      - name: Run epg.php
+        run: php epg.php
+        # 如果需要允许它失败不中断，打开下面一行
+        # continue-on-error: true
+
+      # ---------- 11. 提交推送（同时包含 epg_sources、logs、xml、db） ----------
       - name: Commit and push all generated files
         run: |
           git pull --rebase --autostash origin ${{ github.ref_name }} || git reset --hard origin/${{ github.ref_name }}
@@ -396,11 +402,12 @@ jobs:
           shopt -s nullglob
           xml_files=(${EPG_OUTPUT_DIR}/*.xml)
           gz_files=(${EPG_OUTPUT_DIR}/*.xml.gz)
+          shopt -u nullglob
 
           [ ${#xml_files[@]} -gt 0 ] && git add "${xml_files[@]}"
           [ ${#gz_files[@]} -gt 0 ] && git add "${gz_files[@]}"
           [ -d ${LOG_DIR}/ ] && git add ${LOG_DIR}/
-          shopt -u nullglob
+          git add -f xml/ db/ 2>/dev/null || true
 
           if git diff --cached --quiet; then
             echo "无新增变更，跳过提交"
