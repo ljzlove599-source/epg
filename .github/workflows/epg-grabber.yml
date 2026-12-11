@@ -2,26 +2,22 @@ name: EPG 自动更新程序
 
 on:
   schedule:
-    # 定时触发：使用 Cron 表达式（这里代表每天北京时间 00:30 和 08:00 运行）
-    # 注：GitHub Actions 的时间是 UTC 时间，北京时间需要减去 8 小时
+    # 定时触发：UTC 时间
     - cron: '30 16 * * *'  # 16:30 UTC = 00:30 北京时间
-    - cron: '0 0 * * *'   # 00:00 UTC = 08:00 北京时间
-    
-    # 新增任务：北京时间下午 14:00和19:00
-    # 使用 timezone 字段直接指定亚洲/上海时区
+    - cron: '0 0 * * *'    # 00:00 UTC = 08:00 北京时间
+    # 直接指定时区
     - cron: '0 14 * * *'
       timezone: "Asia/Shanghai"
     - cron: '0 19 * * *'
-      timezone: "Asia/Shanghai"  
+      timezone: "Asia/Shanghai"
   workflow_dispatch:
 
-# 全局统一配置
 env:
   TZ: Asia/Shanghai
   EPG_OUTPUT_DIR: epg_sources
   LOG_DIR: logs
-  PHP_SCRIPT_DIR: php     # PHP 脚本统一目录
-  PYTHON_SCRIPT_DIR: py   # Python 脚本统一目录
+  PHP_SCRIPT_DIR: php
+  PYTHON_SCRIPT_DIR: py
   PHP_VERSION: '8.2'
   PYTHON_VERSION: '3.x'
 
@@ -30,7 +26,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # ---------- 0. 输出 UTC + 本地时间校验的 job ----------
       - name: 输出时间信息
         run: |
           echo "===== GitHub 上下文时间 ====="
@@ -43,7 +38,7 @@ jobs:
           date
           echo "时区详情:"
           cat /etc/timezone || timedatectl show --property=Timezone --value
-      # ---------- 1. 拉取代码与 Git 配置 ----------
+
       - name: Checkout code
         uses: actions/checkout@v4
         with:
@@ -56,7 +51,6 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git pull --rebase --autostash origin ${{ github.ref_name }} || git reset --hard origin/${{ github.ref_name }}
 
-      # ---------- 2. 安装系统与语言环境 ----------
       - name: Install system dependencies
         run: |
           sudo apt-get update -qq
@@ -73,16 +67,14 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: ${{ env.PYTHON_VERSION }}
-          cache: 'pip' # 开启 pip 依赖自动缓存
+          cache: 'pip'
 
-      # 缓存 Composer 依赖（兼容无 composer.json 场景）
       - name: Get Composer cache directory
         id: composer-cache
         run: |
           if [ -f "composer.json" ]; then
             echo "dir=$(composer config cache-files-dir)" >> $GITHUB_OUTPUT
           else
-            # 不存在 composer.json 时输出占位目录，避免后续步骤报错
             echo "dir=./.composer_cache" >> $GITHUB_OUTPUT
             echo "未检测到 composer.json，跳过 Composer 缓存配置"
           fi
@@ -96,28 +88,23 @@ jobs:
 
       - name: Install project dependencies
         run: |
-          # PHP 依赖安装
           if [ -f "composer.json" ]; then
             composer install --no-dev --no-progress --no-interaction --prefer-dist
           fi
-          # Python 依赖安装
           pip install opencc-python-reimplemented curl_cffi beautifulsoup4 requests aiohttp pytz loguru httpx
           echo "所有依赖安装完成"
 
-      # ---------- 3. 清理历史残留文件 ----------
       - name: Clean old output files
         run: |
-          # 安全清理：仅当目录存在时执行删除
           if [ -d "${EPG_OUTPUT_DIR}" ]; then
             rm -f ${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/*.xml.gz
           fi
-          # 清理历史残留的时间戳文件
           rm -f *_time.txt time.txt
           rm -rf ${LOG_DIR}/
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
 
-      # ---------- 新增：下载 FILES_JSON 里定义的外部 EPG 文件 ----------
+      # ========== 【修改点】兼容 {name:url} 对象 + 调试 ==========
       - name: Download external files from FILES_JSON
         run: |
           if [ -z "${{ secrets.FILES_JSON }}" ]; then
@@ -125,36 +112,44 @@ jobs:
             exit 0
           fi
 
-          TMP_DIR="./tmp_download"
-          mkdir -p "${TMP_DIR}"
-          echo "${{ secrets.FILES_JSON }}" | jq -c '.[]' | while read -r item; do
-            url=$(echo "$item" | jq -r '.url')
-            name=$(echo "$item" | jq -r '.name')
-            if [ -z "$url" ] || [ -z "$name" ]; then
-              echo "⚠️ 无效条目，跳过: $item"
+          echo "===== DEBUG: FILES_JSON raw ====="
+          echo "${{ secrets.FILES_JSON }}"
+          echo "===== JSON validate ====="
+          echo "${{ secrets.FILES_JSON }}" | jq . || {
+            echo "❌ JSON 格式错误！"
+            exit 1
+          }
+          echo "✅ JSON 合法，开始遍历 key-value"
+
+          mapfile -t kv_list < <(echo "${{ secrets.FILES_JSON }}" | jq -c 'to_entries[]')
+          echo "一共解析到 ${#kv_list[@]} 条外部 EPG"
+
+          for entry in "${kv_list[@]}"; do
+            name=$(echo "$entry" | jq -r '.key')
+            url=$(echo "$entry" | jq -r '.value')
+            if [ -z "$name" ] || [ -z "$url" ]; then
+              echo "⚠️ 无效条目：$entry"
               continue
             fi
             dest="${EPG_OUTPUT_DIR}/${name}"
-            echo "正在下载: $url -> ${dest}"
+            echo "------------------------------------------------"
+            echo "下载目标：$name"
+            echo "源地址：$url"
+            echo "保存路径：$dest"
             if curl -fsSL --connect-timeout 15 --max-time 60 "$url" -o "${dest}"; then
-              echo "✅ 下载成功: ${name}"
-              # 如果是 gz，按需解压（你如果不需要自动解压就删掉这一段）
-              if [[ "$name" == *.gz ]]; then
-                echo "  检测为 gz，保留原文件不自动解压"
-              fi
+              echo "✅ curl 成功，返回码 $?"
+              ls -lh "${dest}"
             else
-              echo "❌ 下载失败: $url"
+              echo "❌ curl 失败，返回码 $?"
             fi
           done
-          rm -rf "${TMP_DIR}"
-          echo "外部文件下载步骤结束"
+          echo "===== 外部下载步骤结束 ====="
+          ls -lh "${EPG_OUTPUT_DIR}/"
 
-      # ---------- 4. 运行 Python 采集脚本 ----------
       - name: Run all Python scrapers
         id: python_scrapers
         continue-on-error: true
         run: |
-          # 封装统一执行函数
           run_python_scraper() {
             local script_name=$1
             local output_file=$2
@@ -172,7 +167,6 @@ jobs:
             python3 ${script_path} ${extra_args} "${EPG_OUTPUT_DIR}/${output_file}"
             local exit_code=$?
 
-            # 兼容多路径输出：优先检查根目录输出，再检查 py 目录下的输出
             local output_found=false
             if [ -f "${EPG_OUTPUT_DIR}/${output_file}" ]; then
               output_found=true
@@ -202,23 +196,17 @@ jobs:
           echo "python_failed_count=${failed_count}" >> $GITHUB_OUTPUT
           echo "Python 脚本执行完成，失败 ${failed_count} 个"
 
-      # ---------- 5. 迁移 Python 输出到统一目录 ----------
       - name: Move Python output to EPG directory
         run: |
-          # 1. 归集 py/epg_sources 子目录下生成的文件
           if [ -d "${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}" ]; then
             mv -f ${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
             mv -f ${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           fi
-          
-          # 2. 兼容直接生成在 py 根目录的文件
           mv -f ${PYTHON_SCRIPT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           mv -f ${PYTHON_SCRIPT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-          
           echo "Python 生成文件已迁移至输出目录，当前文件列表："
           ls -lh ${EPG_OUTPUT_DIR}/
 
-      # ---------- 6. 检查并运行 PHP 采集脚本（并行执行） ----------
       - name: Check PHP scripts existence
         id: check_scripts
         run: |
@@ -262,10 +250,8 @@ jobs:
           pids=()
           start_time=$(date +%s)
 
-          # 切换到 PHP 脚本目录执行，保证相对路径依赖正常加载
           cd "${PHP_SCRIPT_DIR}" || exit 1
 
-          # 后台并行启动所有脚本，日志输出到绝对路径的日志目录
           for script in "${scripts[@]}"; do
             log_name="${script%.php}"
             log_file="${LOG_ABS_PATH}/${log_name}.log"
@@ -274,7 +260,6 @@ jobs:
             pids+=("$!")
           done
 
-          # 等待所有进程结束，统计结果
           failed_count=0
           for i in "${!scripts[@]}"; do
             wait ${pids[$i]}
@@ -296,31 +281,23 @@ jobs:
           total_duration=$((end_time - start_time))
           echo "PHP 脚本执行完成: 成功 $((${#scripts[@]} - failed_count)) 个，失败 ${failed_count} 个，总耗时: ${total_duration}秒"
           echo "php_failed_count=${failed_count}" >> $GITHUB_OUTPUT
-
-          # 关键修复：强制本步骤返回0，不再由最后一个wait的返回码污染，消除255告警
           exit 0
 
-      # 迁移PHP生成的文件到统一输出目录
       - name: Move PHP output to EPG directory
         run: |
-          # 1. 优先归集 PHP 脚本在 php/epg_sources 子目录生成的文件
           if [ -d "${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}" ]; then
             mv -f ${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
             mv -f ${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           fi
-          
-          # 2. 兼容直接生成在 php 根目录的文件
           mv -f ${PHP_SCRIPT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
           mv -f ${PHP_SCRIPT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-          
           echo "PHP生成文件已迁移至输出目录，当前文件列表："
           ls -lh ${EPG_OUTPUT_DIR}/
 
-      # ---------- 7. 检查生成的 XML 文件 ----------
+      # ========== 校验：只校验原生脚本预期列表，外部文件不硬编码 ==========
       - name: Check generated XML files
         id: check_xml
         run: |
-          # 兼容Python+PHP所有实际输出文件名
           declare -a expected_xml=(
             "4g.xml" "epg_51zmt.xml.gz"
             "cntv.xml.gz" "epg_4gtv.xml.gz"  "epg_fenghuang.xml.gz"
@@ -338,56 +315,42 @@ jobs:
             "epg_datong_tv.xml" "epg_nowtv.xml.gz"
           )
 
-          generated_files=()
           valid_xml=0
           invalid_xml=0
-
-          echo "开始检查生成的 XML 文件（目录：${EPG_OUTPUT_DIR}）..."
+          echo "==== 校验原生脚本预期文件 ===="
           for xml_file in "${expected_xml[@]}"; do
             file_path="${EPG_OUTPUT_DIR}/${xml_file}"
             if [ -f "$file_path" ]; then
               filesize=$(stat -c%s "$file_path" 2>/dev/null || wc -c < "$file_path" | awk '{print $1}')
-              echo "✓ 生成文件: $file_path (大小: $filesize bytes)"
-              generated_files+=("$file_path")
-
+              echo "✓ 存在: $file_path ($filesize bytes)"
               if [[ "$xml_file" != *.gz ]]; then
                 if xmllint --noout "$file_path" 2>/dev/null; then
-                  echo "  ✅ XML 格式验证通过"
+                  echo "  ✅ XML 校验通过"
                   valid_xml=$((valid_xml + 1))
                 else
-                  echo "  ❌ XML 格式验证失败！"
+                  echo "  ❌ XML 校验失败"
                   invalid_xml=$((invalid_xml + 1))
                 fi
               fi
             else
-              echo "✗ 未生成文件: $file_path"
+              echo "✗ 缺失: $file_path"
             fi
           done
 
-          echo "已生成文件数量: ${#generated_files[@]}"
-          echo "格式合法: $valid_xml 个，格式异常: $invalid_xml 个"
+          echo -e "\n==== 列出全部文件（含外部下载） ===="
+          ls -lh "${EPG_OUTPUT_DIR}/"
 
-          if [ ${#generated_files[@]} -eq 0 ]; then
-            echo "generated_xml=" >> $GITHUB_OUTPUT
-          else
-            xml_list=$(IFS=,; echo "${generated_files[*]}")
-            echo "generated_xml=$xml_list" >> $GITHUB_OUTPUT
-          fi
           echo "valid_xml_count=$valid_xml" >> $GITHUB_OUTPUT
           echo "invalid_xml_count=$invalid_xml" >> $GITHUB_OUTPUT
 
-      # ---------- 8. 提交结果并推送回仓库 ----------
       - name: Commit and push all generated files
         run: |
-          # 提交前再次同步远端代码，避免冲突
           git pull --rebase --autostash origin ${{ github.ref_name }} || git reset --hard origin/${{ github.ref_name }}
 
           shopt -s nullglob
-          # 收集文件
           xml_files=(${EPG_OUTPUT_DIR}/*.xml)
           gz_files=(${EPG_OUTPUT_DIR}/*.xml.gz)
 
-          # 批量添加
           [ ${#xml_files[@]} -gt 0 ] && git add "${xml_files[@]}"
           [ ${#gz_files[@]} -gt 0 ] && git add "${gz_files[@]}"
           [ -d ${LOG_DIR}/ ] && git add ${LOG_DIR}/
@@ -402,10 +365,8 @@ jobs:
           git push origin ${{ github.ref_name }}
           echo "✅ 所有生成结果已推送回仓库"
 
-      # ---------- 9. 运行结果汇总 ----------
       - name: Run summary
         run: |
-          # 变量兜底，避免步骤未执行时空值导致算术错误
           python_failed="${{ steps.python_scrapers.outputs.python_failed_count }}"
           python_failed=${python_failed:-0}
           php_failed="${{ steps.run_php_scripts.outputs.php_failed_count }}"
@@ -418,8 +379,8 @@ jobs:
           echo "====== EPG 采集任务汇总 ======"
           echo "Python 脚本失败数: ${python_failed}"
           echo "PHP 脚本失败数: ${php_failed}"
-          echo "生成 XML 文件数: ${valid_xml}"
-          echo "XML 格式异常数: ${invalid_xml}"
+          echo "原生脚本合法 XML: ${valid_xml}"
+          echo "原生脚本异常 XML: ${invalid_xml}"
           echo "=============================="
 
           total_failed=$(( python_failed + php_failed ))
