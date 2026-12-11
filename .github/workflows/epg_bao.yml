@@ -60,7 +60,7 @@ jobs:
       - name: Install system dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq jq libxml2-utils gzip
+          sudo apt-get install -y -qq jq libxml2-utils gzip unzip curl
 
       - name: Set up PHP environment
         uses: shivammathur/setup-php@v2
@@ -104,6 +104,48 @@ jobs:
           pip install opencc-python-reimplemented curl_cffi beautifulsoup4 requests aiohttp pytz loguru httpx
           echo "所有依赖安装完成"
 
+      # ========== 新增：读取根目录 files.json 并下载文件 ==========
+      - name: Download files from root files.json
+        run: |
+          if [ ! -f "./files.json" ]; then
+            echo "files.json 不存在，跳过下载步骤"
+            exit 0
+          fi
+          echo "开始读取根目录 files.json"
+          jq -c '.[]' ./files.json | while read -r item; do
+            url=$(echo "$item" | jq -r '.url')
+            dest=$(echo "$item" | jq -r '.dest')
+            type=$(echo "$item" | jq -r '.type // "raw"')
+            if [ -z "$url" ] || [ -z "$dest" ]; then
+              echo "跳过无效条目: $item"
+              continue
+            fi
+            mkdir -p "$(dirname "$dest")"
+            echo "下载: $url -> $dest"
+            curl -L -s -o "$dest" "$url"
+            if [ ! -f "$dest" ]; then
+              echo "下载失败: $url"
+              continue
+            fi
+            case "$type" in
+              gz)
+                echo "解压 gz: $dest"
+                gunzip -f "$dest" || true
+                ;;
+              zip)
+                echo "解压 zip: $dest"
+                unzip -q -o "$dest" -d "$(dirname "$dest")" && rm -f "$dest"
+                ;;
+              raw)
+                echo "原始文件，不解压"
+                ;;
+              *)
+                echo "未知 type，保留原始文件"
+                ;;
+            esac
+          done
+          echo "files.json 下载处理完成"
+
       # ---------- 3. 清理历史残留文件 ----------
       - name: Clean old output files
         run: |
@@ -117,33 +159,6 @@ jobs:
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
 
-      # 第二阶段：文件下载和解压
-      - name: Download and extract files from files.json
-        id: download_files
-        run: |
-          if [ -f "files.json" ]; then
-            echo "开始下载files.json中定义的文件..."
-            cat files.json | jq -r 'to_entries[] | "\(.key) \(.value)"' | while read -r filename url; do
-              echo "下载: $filename <- $url"
-              wget -O "$filename" "$url" --retry-connrefused --waitretry=5 --timeout=30 || echo "$filename 下载失败，跳过"
-              
-              # 如果是.gz文件，自动解压
-              if [[ "$filename" == *.gz ]] && [ -f "$filename" ]; then
-                echo "解压文件: $filename"
-                gunzip -f "$filename" || echo "解压失败或文件已解压: $filename"
-                
-                # 获取解压后的文件名（去掉.gz后缀）
-                extracted_file="${filename%.gz}"
-                if [ -f "$extracted_file" ]; then
-                  echo "✓ 解压成功: $extracted_file"
-                fi
-              fi
-            done
-            echo "文件下载和解压完成"
-          else
-            echo "files.json 不存在，跳过下载步骤"
-          fi
-      
       # ---------- 4. 运行 Python 采集脚本 ----------
       - name: Run all Python scrapers
         id: python_scrapers
@@ -422,3 +437,4 @@ jobs:
             echo "::error::超过 3 个脚本执行失败，请检查日志"
             exit 1
           fi
+
