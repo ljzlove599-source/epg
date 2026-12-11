@@ -2,10 +2,8 @@ name: EPG 自动更新程序
 
 on:
   schedule:
-    # 定时触发：UTC 时间
-    - cron: '30 16 * * *'  # 16:30 UTC = 00:30 北京时间
-    - cron: '0 0 * * *'    # 00:00 UTC = 08:00 北京时间
-    # 直接指定时区
+    - cron: '30 16 * * *'
+    - cron: '0 0 * * *'
     - cron: '0 14 * * *'
       timezone: "Asia/Shanghai"
     - cron: '0 19 * * *'
@@ -104,7 +102,6 @@ jobs:
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
 
-      # ========== 数组版下载 + 调试 ==========
       - name: Download external files from FILES_JSON
         run: |
           if [ -z "${{ secrets.FILES_JSON }}" ]; then
@@ -112,16 +109,19 @@ jobs:
             exit 0
           fi
 
-          echo "===== DEBUG: FILES_JSON raw ====="
-          echo "${{ secrets.FILES_JSON }}"
+          tmpjson=$(mktemp)
+          printf '%s\n' "${{ secrets.FILES_JSON }}" > "$tmpjson"
+
           echo "===== JSON validate ====="
-          echo "${{ secrets.FILES_JSON }}" | jq . || {
+          jq . "$tmpjson" || {
             echo "❌ JSON 格式错误！"
+            cat "$tmpjson"
+            rm -f "$tmpjson"
             exit 1
           }
           echo "✅ JSON 合法，开始遍历数组"
 
-          mapfile -t list < <(echo "${{ secrets.FILES_JSON }}" | jq -c '.[]')
+          mapfile -t list < <(jq -c '.[]' "$tmpjson")
           echo "一共解析到 ${#list[@]} 条外部 EPG"
 
           for entry in "${list[@]}"; do
@@ -143,6 +143,7 @@ jobs:
               echo "❌ curl 失败，返回码 $?"
             fi
           done
+          rm -f "$tmpjson"
           echo "===== 外部下载步骤结束 ====="
           ls -lh "${EPG_OUTPUT_DIR}/"
 
@@ -387,4 +388,5 @@ jobs:
             echo "::error::超过 3 个脚本执行失败，请检查日志"
             exit 1
           fi
+
 
