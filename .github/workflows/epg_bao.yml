@@ -117,50 +117,58 @@ jobs:
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
 
-      - name: Download external files from FILES_JSON
+      # ---------- 2. 下載 files.json（使用 Python 安全下載與解壓） ----------[span_3](start_span)[span_3](end_span)
+      - name: Download and extract files from files.json (via Python)
+        id: download_files
+        env:
+          FILES_JSON: ${{ secrets.FILES_JSON }}
         run: |
-          if [ -z "${{ secrets.FILES_JSON }}" ]; then
-            echo "FILES_JSON secret 未配置，跳过外部文件下载"
-            exit 0
-          fi
+          python3 - <<'EOF'
+          import os
+          import json
+          import urllib.request
+          import gzip
+          import shutil
 
-          tmpjson=$(mktemp)
-          echo "${{ secrets.FILES_JSON }}" | base64 -d > "$tmpjson"
+          files_json_str = os.environ.get('FILES_JSON', '')
+          if not files_json_str:
+              print("錯誤: FILES_JSON secret 未設置，請添加")
+              exit(1)
 
-          echo "===== JSON validate ====="
-          jq . "$tmpjson" || {
-            echo "❌ JSON 格式错误！"
-            cat "$tmpjson"
-            rm -f "$tmpjson"
-            exit 1
-          }
-          echo "✅ JSON 合法，开始遍历数组"
+          try:
+              files_dict = json.loads(files_json_str)
+          except Exception as e:
+              print(f"錯誤: FILES_JSON 解析 JSON 失敗: {e}")
+              exit(1)
 
-          mapfile -t list < <(jq -c '.[]' "$tmpjson")
-          echo "一共解析到 ${#list[@]} 条外部 EPG"
+          print("開始下載 files.json 中定義的文件...")
+          for filename, url in files_dict.items():
+              print(f"下載: {filename} <- {url}")
+              try:
+                  req = urllib.request.Request(
+                      url,
+                      headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
+                  )
+                  with urllib.request.urlopen(req, timeout=30) as response, open(filename, 'wb') as out_file:
+                      shutil.copyfileobj(response, out_file)
+                  print(f"✓ 下載成功: {filename}")
+              except Exception as e:
+                  print(f"⚠️ {filename} 下載失敗，跳過: {e}")
+                  continue
 
-          for entry in "${list[@]}"; do
-            name=$(echo "$entry" | jq -r '.name')
-            url=$(echo "$entry" | jq -r '.url')
-            if [ -z "$name" ] || [ -z "$url" ]; then
-              echo "⚠️ 无效条目：$entry"
-              continue
-            fi
-            dest="${{ env.EPG_OUTPUT_DIR }}/${name}"
-            echo "------------------------------------------------"
-            echo "下载目标：$name"
-            echo "源地址：$url"
-            echo "保存路径：$dest"
-            if curl -fsSL --connect-timeout 15 --max-time 60 "$url" -o "${dest}"; then
-              echo "✅ curl 成功，返回码 $?"
-              ls -lh "${dest}"
-            else
-              echo "❌ curl 失败，返回码 $?"
-            fi
-          done
-          rm -f "$tmpjson"
-          echo "===== 外部下载步骤结束 ====="
-          ls -lh "${{ env.EPG_OUTPUT_DIR }}/"
+              if filename.endswith('.gz') and os.path.exists(filename):
+                  print(f"解壓文件: {filename}")
+                  extracted_file = filename[:-3]
+                  try:
+                      with gzip.open(filename, 'rb') as f_in, open(extracted_file, 'wb') as f_out:
+                          shutil.copyfileobj(f_in, f_out)
+                      if os.path.exists(extracted_file):
+                          print(f"✓ 解壓成功: {extracted_file}")
+                  except Exception as e:
+                      print(f"⚠️ 解壓失敗或文件已解壓: {filename}, 錯誤: {e}")
+
+          print("文件下載和解壓完成")
+          EOF
 
       
       # ---------- 4. 运行 Python 采集脚本 ----------
