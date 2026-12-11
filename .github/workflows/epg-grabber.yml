@@ -28,79 +28,69 @@ jobs:
         run: |
           echo "===== GitHub 上下文时间 ====="
           echo "触发事件时间: ${{ github.event.schedule }}"
-          echo "GITHUB_SERVER_URL: ${{ github.server_url }}"
           echo "===== 系统时间 ====="
-          echo "UTC 时间:"
           date -u
-          echo "Runner 本地时间（TZ=Asia/Shanghai）:"
           date
-          echo "时区详情:"
-          cat /etc/timezone || timedatectl show --property=Timezone --value
 
       - name: Checkout code
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
-          token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Configure Git and sync latest code
+      - name: 配置 Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git pull --rebase --autostash origin ${{ github.ref_name }} || git reset --hard origin/${{ github.ref_name }}
 
-      - name: Install system dependencies
+      - name: 安装系统依赖
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq jq libxml2-utils gzip curl
+          sudo apt-get install -y -qq jq libxml2-utils gzip curl base64
 
-      - name: Set up PHP environment
+      - name: 安装 PHP
         uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ env.PHP_VERSION }}
           tools: composer
           extensions: curl, dom, mbstring, zlib, json
 
-      - name: Set up Python environment
+      - name: 安装 Python
         uses: actions/setup-python@v5
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: 'pip'
 
-      - name: Get Composer cache directory
+      - name: 获取 Composer 缓存目录
         id: composer-cache
         run: |
           if [ -f "composer.json" ]; then
-            echo "dir=$(composer config cache-files-dir)" >> $GITHUB_OUTPUT
+            echo "dir=$(composer config cache-dir)" >> $GITHUB_OUTPUT
           else
             echo "dir=./.composer_cache" >> $GITHUB_OUTPUT
-            echo "未检测到 composer.json，跳过 Composer 缓存配置"
           fi
 
-      - name: Cache Composer dependencies
+      - name: 缓存 Composer
         uses: actions/cache@v4
         with:
           path: ${{ steps.composer-cache.outputs.dir }}
           key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
-          restore-keys: ${{ runner.os }}-composer-
+          restore-keys: |
+            ${{ runner.os }}-composer-
 
-      - name: Install project dependencies
+      - name: 安装项目依赖
         run: |
           if [ -f "composer.json" ]; then
             composer install --no-dev --no-progress --no-interaction --prefer-dist
           fi
           pip install opencc-python-reimplemented curl_cffi beautifulsoup4 requests aiohttp pytz loguru httpx
-          echo "所有依赖安装完成"
 
-      - name: Clean old output files
+      - name: 清理旧输出
         run: |
-          if [ -d "${EPG_OUTPUT_DIR}" ]; then
-            rm -f ${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/*.xml.gz
-          fi
+          mkdir -p ${{ env.EPG_OUTPUT_DIR }} ${{ env.LOG_DIR }}
+          rm -f ${{ env.EPG_OUTPUT_DIR }}/*.xml ${{ env.EPG_OUTPUT_DIR }}/*.xml.gz
           rm -f *_time.txt time.txt
-          rm -rf ${LOG_DIR}/
-          mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
-          echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
+          rm -rf ${{ env.LOG_DIR }}/*
 
       - name: Download external files from FILES_JSON
         run: |
@@ -110,7 +100,7 @@ jobs:
           fi
 
           tmpjson=$(mktemp)
-          printf '%s\n' "${{ secrets.FILES_JSON }}" > "$tmpjson"
+          echo "${{ secrets.FILES_JSON }}" | base64 -d > "$tmpjson"
 
           echo "===== JSON validate ====="
           jq . "$tmpjson" || {
@@ -131,7 +121,7 @@ jobs:
               echo "⚠️ 无效条目：$entry"
               continue
             fi
-            dest="${EPG_OUTPUT_DIR}/${name}"
+            dest="${{ env.EPG_OUTPUT_DIR }}/${name}"
             echo "------------------------------------------------"
             echo "下载目标：$name"
             echo "源地址：$url"
@@ -145,76 +135,52 @@ jobs:
           done
           rm -f "$tmpjson"
           echo "===== 外部下载步骤结束 ====="
-          ls -lh "${EPG_OUTPUT_DIR}/"
+          ls -lh "${{ env.EPG_OUTPUT_DIR }}/"
 
       - name: Run all Python scrapers
         id: python_scrapers
         continue-on-error: true
         run: |
           run_python_scraper() {
-            local script_name=$1
-            local output_file=$2
-            local extra_args=$3
-            local id_name=$4
-            local script_path="${PYTHON_SCRIPT_DIR}/${script_name}"
+            local script_name="$1"
+            local output_file="$2"
+            local extra_args="$3"
+            local script_path="${{ env.PYTHON_SCRIPT_DIR }}/$script_name"
 
-            if [ ! -f "${script_path}" ]; then
-              echo "⚠️ ${script_path} 不存在，跳过"
-              echo "${id_name}_generated=false" >> $GITHUB_OUTPUT
+            if [ ! -f "$script_path" ]; then
+              echo "⚠️ $script_path 不存在，跳过"
               return 0
             fi
 
-            echo "运行 ${script_path} 抓取脚本..."
-            python3 ${script_path} ${extra_args} "${EPG_OUTPUT_DIR}/${output_file}"
-            local exit_code=$?
-
-            local output_found=false
-            if [ -f "${EPG_OUTPUT_DIR}/${output_file}" ]; then
-              output_found=true
-            elif [ -f "${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/${output_file}" ]; then
-              output_found=true
-            elif [ -f "${PYTHON_SCRIPT_DIR}/${output_file}" ]; then
-              output_found=true
-            fi
-
-            if [ ${exit_code} -eq 0 ] && [ "${output_found}" = true ]; then
-              echo "✅ 成功生成 ${output_file}"
-              echo "${id_name}_generated=true" >> $GITHUB_OUTPUT
-              return 0
-            else
-              echo "⚠️ 生成 ${output_file} 失败（退出码：${exit_code}）"
-              echo "${id_name}_generated=false" >> $GITHUB_OUTPUT
-              return 1
-            fi
+            echo "运行 $script_path ..."
+            python3 "$script_path" $extra_args "${{ env.EPG_OUTPUT_DIR }}/$output_file"
           }
 
           failed_count=0
-          run_python_scraper "fourgtv_epg.py" "4g.xml" "" "fourgtv" || failed_count=$((failed_count + 1))
-          run_python_scraper "hami.py" "hami.xml" "$(date '+%Y-%m-%d')" "hami" || failed_count=$((failed_count + 1))
-          run_python_scraper "litv_epg_merged.py" "litv_epg.xml" "$(date '+%Y-%m-%d')" "litv" || failed_count=$((failed_count + 1))
-          run_python_scraper "ofiii_epg.py" "ofiii.xml" "--output" "ofiii" || failed_count=$((failed_count + 1))
+          run_python_scraper "fourgtv_epg.py" "4g.xml" "" || ((failed_count++))
+          run_python_scraper "hami.py" "hami.xml" "$(date +%Y-%m-%d)" || ((failed_count++))
+          run_python_scraper "litv_epg_merged.py" "litv_epg.xml" "$(date +%Y-%m-%d)" || ((failed_count++))
+          run_python_scraper "ofiii_epg.py" "ofiii.xml" "--output ofiii" || ((failed_count++))
 
-          echo "python_failed_count=${failed_count}" >> $GITHUB_OUTPUT
-          echo "Python 脚本执行完成，失败 ${failed_count} 个"
+          echo "python_failed_count=$failed_count" >> $GITHUB_OUTPUT
+          echo "Python 脚本执行完成，失败数量：$failed_count"
 
-      - name: Move Python output to EPG directory
+      - name: Move Python output to EPG dir
         run: |
-          if [ -d "${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}" ]; then
-            mv -f ${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-            mv -f ${PYTHON_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
+          if [ -d "${{ env.PYTHON_SCRIPT_DIR }}/${{ env.EPG_OUTPUT_DIR }}" ]; then
+            mv -f "${{ env.PYTHON_SCRIPT_DIR }}/${{ env.EPG_OUTPUT_DIR }}"/*.xml "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
+            mv -f "${{ env.PYTHON_SCRIPT_DIR }}/${{ env.EPG_OUTPUT_DIR }}"/*.xml.gz "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
           fi
-          mv -f ${PYTHON_SCRIPT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-          mv -f ${PYTHON_SCRIPT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-          echo "Python 生成文件已迁移至输出目录，当前文件列表："
-          ls -lh ${EPG_OUTPUT_DIR}/
+          mv -f "${{ env.PYTHON_SCRIPT_DIR }}"/*.xml "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
+          mv -f "${{ env.PYTHON_SCRIPT_DIR }}"/*.xml.gz "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
+          ls -lh "${{ env.EPG_OUTPUT_DIR }}/"
 
       - name: Check PHP scripts existence
-        id: check_scripts
+        id: check_php_scripts
         run: |
-          echo "检查 PHP 脚本文件（目录：${PHP_SCRIPT_DIR}）..."
-          declare -a scripts=(
+          scripts=(
             "51zmt_epg.php" "cntvepg.php" "epg_4k.php" "epg_elta.php" "epg_baoer.php" "epg_fujian.php"
-            "kbro_epg.php" "mod.php" "nowtv_epg.php" "epg_4gtv.php" "epg_chongqing.php"  "epg_fenghuang.php"
+            "kbro_epg.php" "mod.php" "nowtv_epg.php" "epg_4gtv.php" "epg_chongqing.php" "epg_fenghuang.php"
             "rthk.php" "tdm_epg.php" "zhongtianam.php" "epg_gangtai.php" "epg_guangdong.php" "epg_guangxi.php"
             "epg_hainan.php" "epg_hebei.php" "epg_henan.php" "epg_hoy.php" "epg_jiangsu.php" "epg_jiangxi.php"
             "epg_gitv.php" "epg_migu.php" "epg_qingdao.php" "epg_shaanxi.php" "epg_shandong.php"
@@ -222,171 +188,84 @@ jobs:
             "epg_tvb.php" "epg_xinjiang.php" "epg_yunnan.php" "epg_zhanjiang.php" "epg_zhejiang.php" "epg_asia.php"
             "epg_datong.php" "epg_nowtv.php"
           )
-          existing_scripts=()
-          for script in "${scripts[@]}"; do
-            script_path="${PHP_SCRIPT_DIR}/${script}"
-            if [ -f "$script_path" ]; then
-              echo "✓ 找到文件: $script_path"
-              existing_scripts+=("$script")
-            else
-              echo "✗ 文件不存在: $script_path"
+          found=()
+          for s in "${scripts[@]}"; do
+            if [ -f "${{ env.PHP_SCRIPT_DIR }}/$s" ]; then
+              found+=("$s")
             fi
           done
-          if [ ${#existing_scripts[@]} -eq 0 ]; then
-            echo "警告: 没有找到任何 PHP 脚本文件，跳过 EPG 生成"
-            echo "existing_scripts=" >> $GITHUB_OUTPUT
+          if [ ${#found[@]} -eq 0 ]; then
+            echo "list=" >> $GITHUB_OUTPUT
           else
-            scripts_list=$(IFS=,; echo "${existing_scripts[*]}")
-            echo "existing_scripts=$scripts_list" >> $GITHUB_OUTPUT
+            IFS=,; echo "list=${found[*]}" >> $GITHUB_OUTPUT
           fi
 
-      - name: Run PHP scripts to generate EPG XML (parallel)
-        if: ${{ steps.check_scripts.outputs.existing_scripts != '' }}
-        id: run_php_scripts
+      - name: Run PHP scripts parallel
+        if: ${{ steps.check_php_scripts.outputs.list != '' }}
+        id: run_php
         continue-on-error: true
         run: |
-          WORKDIR=$(pwd)
-          LOG_ABS_PATH="${WORKDIR}/${LOG_DIR}"
-          IFS=',' read -ra scripts <<< "${{ steps.check_scripts.outputs.existing_scripts }}"
+          IFS=, read -ra arr <<< "${{ steps.check_php_scripts.outputs.list }}"
           pids=()
-          start_time=$(date +%s)
-
-          cd "${PHP_SCRIPT_DIR}" || exit 1
-
-          for script in "${scripts[@]}"; do
-            log_name="${script%.php}"
-            log_file="${LOG_ABS_PATH}/${log_name}.log"
-            echo "启动脚本: $script"
-            php "$script" > "$log_file" 2>&1 &
+          for s in "${arr[@]}"; do
+            log="${{ env.LOG_DIR }}/${s%.php}.log"
+            echo "启动 php $s"
+            ( cd "${{ env.PHP_SCRIPT_DIR }}" && php "$s" > "$log" 2>&1 ) &
             pids+=("$!")
           done
-
-          failed_count=0
-          for i in "${!scripts[@]}"; do
-            wait ${pids[$i]}
-            exit_code=$?
-            script=${scripts[$i]}
-            log_name="${script%.php}"
-            if [ ${exit_code} -eq 0 ]; then
-              echo "✓ ${log_name} 执行成功"
-            else
-              echo "✗ ${log_name} 执行失败（退出码：${exit_code}）"
-              echo "--- 最后 20 行日志 ---"
-              tail -n 20 "${LOG_ABS_PATH}/${log_name}.log" 2>/dev/null || echo "无法读取日志文件"
-              echo "----------------------"
-              failed_count=$((failed_count + 1))
-            fi
+          fail=0
+          for pid in "${pids[@]}"; do
+            wait "$pid" || ((fail++))
           done
+          echo "php_failed=$fail" >> $GITHUB_OUTPUT
+          echo "PHP 脚本执行完成，失败数量：$fail"
 
-          end_time=$(date +%s)
-          total_duration=$((end_time - start_time))
-          echo "PHP 脚本执行完成: 成功 $((${#scripts[@]} - failed_count)) 个，失败 ${failed_count} 个，总耗时: ${total_duration}秒"
-          echo "php_failed_count=${failed_count}" >> $GITHUB_OUTPUT
-          exit 0
-
-      - name: Move PHP output to EPG directory
+      - name: Move PHP output to EPG dir
         run: |
-          if [ -d "${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}" ]; then
-            mv -f ${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-            mv -f ${PHP_SCRIPT_DIR}/${EPG_OUTPUT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
+          if [ -d "${{ env.PHP_SCRIPT_DIR }}/${{ env.EPG_OUTPUT_DIR }}" ]; then
+            mv -f "${{ env.PHP_SCRIPT_DIR }}/${{ env.EPG_OUTPUT_DIR }}"/*.xml "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
+            mv -f "${{ env.PHP_SCRIPT_DIR }}/${{ env.EPG_OUTPUT_DIR }}"/*.xml.gz "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
           fi
-          mv -f ${PHP_SCRIPT_DIR}/*.xml ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-          mv -f ${PHP_SCRIPT_DIR}/*.xml.gz ${EPG_OUTPUT_DIR}/ 2>/dev/null || true
-          echo "PHP生成文件已迁移至输出目录，当前文件列表："
-          ls -lh ${EPG_OUTPUT_DIR}/
+          mv -f "${{ env.PHP_SCRIPT_DIR }}"/*.xml "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
+          mv -f "${{ env.PHP_SCRIPT_DIR }}"/*.xml.gz "${{ env.EPG_OUTPUT_DIR }}/" 2>/dev/null || true
+          ls -lh "${{ env.EPG_OUTPUT_DIR }}/"
 
-      - name: Check generated XML files
-        id: check_xml
+      - name: Validate XML files
         run: |
-          declare -a expected_xml=(
-            "4g.xml" "epg_51zmt.xml.gz"
-            "cntv.xml.gz" "epg_4gtv.xml.gz"  "epg_fenghuang.xml.gz"
-            "epg_4k.xml" "epg_elta.xml" "epg_fujian_tv.xml" "epg_hoy.xml.gz"
-            "epg_nowtv.xml" "hami.xml" "epg_gangtai.xml.gz"
-            "epg_zhongtianam.xml" "baoer.xml" "epg_guangxi.xml"
-            "litv_epg.xml" "epg_chongqing.xml.gz" "epg_guangdong.xml.gz"
-            "ofiii.xml" "epg_hainan_tv.xml" "epg_hebei.xml.gz" "epg_henan_tv.xml"
-            "epg_rthk_tv.xml" "epg_jiangsu.xml" "epg_jiangxi.xml" "epg_gitv.xml.gz"
-            "kbro_epg.xml" "epg_migu.xml" "epg_qingdao.xml"
-            "mod_epg.xml" "epg_shaanxi_tv.xml" "epg_iqilu.xml" "epg_shanghai.xml.gz"
-            "tdm_epg.xml" "epg_shanxi.xml" "epg_sichuan.xml.gz" "epg_suzhou_tv.xml"
-            "epg_sz4k.xml" "epg_tbc.xml.gz" "epg_tvb.xml.gz" "epg_xinjiang.xml"
-            "epg_yunnan.xml" "epg_zhanjiang.xml" "epg_zhejiang.xml.gz" "epg_asia.xml"
-            "epg_datong_tv.xml" "epg_nowtv.xml.gz"
-          )
-
-          valid_xml=0
-          invalid_xml=0
-          echo "==== 校验原生脚本预期文件 ===="
-          for xml_file in "${expected_xml[@]}"; do
-            file_path="${EPG_OUTPUT_DIR}/${xml_file}"
-            if [ -f "$file_path" ]; then
-              filesize=$(stat -c%s "$file_path" 2>/dev/null || wc -c < "$file_path" | awk '{print $1}')
-              echo "✓ 存在: $file_path ($filesize bytes)"
-              if [[ "$xml_file" != *.gz ]]; then
-                if xmllint --noout "$file_path" 2>/dev/null; then
-                  echo "  ✅ XML 校验通过"
-                  valid_xml=$((valid_xml + 1))
-                else
-                  echo "  ❌ XML 校验失败"
-                  invalid_xml=$((invalid_xml + 1))
-                fi
-              fi
+          valid=0
+          invalid=0
+          for f in "${{ env.EPG_OUTPUT_DIR }}"/*.xml; do
+            [ -f "$f" ] || continue
+            if xmllint --noout "$f" 2>/dev/null; then
+              ((valid++))
             else
-              echo "✗ 缺失: $file_path"
+              echo "❌ 校验失败：$f"
+              ((invalid++))
             fi
           done
+          echo "valid_count=$valid" >> $GITHUB_OUTPUT
+          echo "invalid_count=$invalid" >> $GITHUB_OUTPUT
 
-          echo -e "\n==== 列出全部文件（含外部下载） ===="
-          ls -lh "${EPG_OUTPUT_DIR}/"
-
-          echo "valid_xml_count=$valid_xml" >> $GITHUB_OUTPUT
-          echo "invalid_xml_count=$invalid_xml" >> $GITHUB_OUTPUT
-
-      - name: Commit and push all generated files
+      - name: Commit & Push
         run: |
-          git pull --rebase --autostash origin ${{ github.ref_name }} || git reset --hard origin/${{ github.ref_name }}
-
-          shopt -s nullglob
-          xml_files=(${EPG_OUTPUT_DIR}/*.xml)
-          gz_files=(${EPG_OUTPUT_DIR}/*.xml.gz)
-
-          [ ${#xml_files[@]} -gt 0 ] && git add "${xml_files[@]}"
-          [ ${#gz_files[@]} -gt 0 ] && git add "${gz_files[@]}"
-          [ -d ${LOG_DIR}/ ] && git add ${LOG_DIR}/
-          shopt -u nullglob
-
+          git add "${{ env.EPG_OUTPUT_DIR }}" "${{ env.LOG_DIR }}"
           if git diff --cached --quiet; then
-            echo "无新增变更，跳过提交"
+            echo "没有变更，跳过提交"
             exit 0
           fi
-
-          git commit -m "bot: 更新 EPG 数据 $(date '+%Y-%m-%d %H:%M')"
+          git commit -m "auto update epg $(date +'%Y-%m-%d %H:%M')"
           git push origin ${{ github.ref_name }}
-          echo "✅ 所有生成结果已推送回仓库"
 
-      - name: Run summary
+      - name: Summary
         run: |
-          python_failed="${{ steps.python_scrapers.outputs.python_failed_count }}"
-          python_failed=${python_failed:-0}
-          php_failed="${{ steps.run_php_scripts.outputs.php_failed_count }}"
-          php_failed=${php_failed:-0}
-          valid_xml="${{ steps.check_xml.outputs.valid_xml_count }}"
-          valid_xml=${valid_xml:-0}
-          invalid_xml="${{ steps.check_xml.outputs.invalid_xml_count }}"
-          invalid_xml=${invalid_xml:-0}
-
-          echo "====== EPG 采集任务汇总 ======"
-          echo "Python 脚本失败数: ${python_failed}"
-          echo "PHP 脚本失败数: ${php_failed}"
-          echo "原生脚本合法 XML: ${valid_xml}"
-          echo "原生脚本异常 XML: ${invalid_xml}"
-          echo "=============================="
-
-          total_failed=$(( python_failed + php_failed ))
-          if [ ${total_failed} -ge 3 ]; then
-            echo "::error::超过 3 个脚本执行失败，请检查日志"
+          echo "====== 汇总 ======"
+          echo "Python 失败：${{ steps.python_scrapers.outputs.python_failed_count }}"
+          echo "PHP 失败：${{ steps.run_php.outputs.php_failed }}"
+          echo "XML 有效：${{ steps.validate_xml.outputs.valid_count }}"
+          echo "XML 无效：${{ steps.validate_xml.outputs.invalid_count }}"
+          total_err=$(( ${{ steps.python_scrapers.outputs.python_failed_count }} + ${{ steps.run_php.outputs.php_failed }} ))
+          if [ "$total_err" -ge 3 ]; then
+            echo "::error::累计失败 >=3，请检查日志"
             exit 1
           fi
-
 
