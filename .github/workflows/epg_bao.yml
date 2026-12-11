@@ -18,8 +18,8 @@ env:
   TZ: Asia/Shanghai
   EPG_OUTPUT_DIR: epg_sources
   LOG_DIR: logs
-  PHP_SCRIPT_DIR: php
-  PYTHON_SCRIPT_DIR: py
+  PHP_SCRIPT_DIR: php     # PHP 脚本统一目录
+  PYTHON_SCRIPT_DIR: py   # Python 脚本统一目录
   PHP_VERSION: '8.2'
   PYTHON_VERSION: '3.x'
 
