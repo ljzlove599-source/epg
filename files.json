@@ -1,17 +1,73 @@
-{
-  "epg_nantong.xml.gz" : "https://raw.githubusercontent.com/magihub/EPG/main/epg.xml.gz",
-  "epgg_bjiptv.xml.gz":"https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/main/epg.xml.gz",
-  "epg_mxdyeah.xml.gz": "https://tv.evorit.dpdns.org/epgphp/t.xml.gz",
-  "epg_plsy1.xml.gz": "https://raw.githubusercontent.com/plsy1/epg/main/e/seven-days.xml.gz",
-  "epg_zzq12345.xml.gz": "https://raw.githubusercontent.com/zzq1234567890/epg/refs/heads/main/swepg.xml.gz",
-  "ep_erwcc.xml.gz": "https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz",
-  "epg_liliu2y.xml.gz":"https://raw.githubusercontent.com/liliu2y/epg/main/epg/cn.xml.gz",
-  "epg_880824.xml.gz":"https://raw.githubusercontent.com/880824/epg/main/e.xml.gz",
-  "epg_lixingyu.xml.gz":"https://raw.githubusercontent.com/Li-Xingyu/ZJ_IPTV_EPG/main/epg.xml",
-  "epg_liliu.xml.gz": "https://liliu.serv00.net/epg/cn.xml.gz",
-  "epg_112114.xml.gz":"https://raw.githubusercontent.com/zzq12345/myepg/main/epg112114.xml",
-  "epg_xinman939.xml.gz":"https://xinman939.github.io/my-epg/epg.xml.gz",
-  "epg_sdepg.xml.gz":"https://raw.githubusercontent.com/sggc/SD-EPG/main/EPG/sggc-desc.xml.gz",
-  "epg_136605.xml.gz":"https://epg.136605.xyz/9days.xml.gz",
- 
-}
+[
+  {
+    "url": "https://raw.githubusercontent.com/magihub/EPG/main/epg.xml.gz",
+    "dest": "./epg_sources/epg_nantong.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/main/epg.xml.gz",
+    "dest": "./epg_sources/epg_bjiptv.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://tv.evorit.dpdns.org/epgphp/t.xml.gz",
+    "dest": "./epg_sources/epg_mxdyeah.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/plsy1/epg/main/e/seven-days.xml.gz",
+    "dest": "./epg_sources/epg_plsy1.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/zzq1234567890/epg/refs/heads/main/swepg.xml.gz",
+    "dest": "./epg_sources/epg_zzq12345.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://vip.erw.cc/all.gz?k=Ctf3vUE5Sve9MyLG",
+    "dest": "./epg_sources/ep_erwcc.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/liliu2y/epg/main/epg/cn.xml.gz",
+    "dest": "./epg_sources/epg_liliu2y.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/880824/epg/main/e.xml.gz",
+    "dest": "./epg_sources/epg_880824.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Li-Xingyu/ZJ_IPTV_EPG/main/epg.xml",
+    "dest": "./epg_sources/epg_lixingyu.xml",
+    "type": "raw"
+  },
+  {
+    "url": "https://liliu.serv00.net/epg/cn.xml.gz",
+    "dest": "./epg_sources/epg_liliu.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/zzq12345/myepg/main/epg112114.xml",
+    "dest": "./epg_sources/epg_112114.xml",
+    "type": "raw"
+  },
+  {
+    "url": "https://xinman939.github.io/my-epg/epg.xml.gz",
+    "dest": "./epg_sources/epg_xinman939.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sggc/SD-EPG/main/EPG/sggc-desc.xml.gz",
+    "dest": "./epg_sources/epg_sdepg.xml.gz",
+    "type": "gz"
+  },
+  {
+    "url": "https://epg.136605.xyz/9days.xml.gz",
+    "dest": "./epg_sources/epg_136605.xml.gz",
+    "type": "gz"
+  }
+]
+
