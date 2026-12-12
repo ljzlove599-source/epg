@@ -37,9 +37,9 @@ JSON解析失败！
 =====================================
 正在采集：山西文体生活 [SXTV6]
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV6.json
-HTTP状态码: 403 
-JSON解析失败！
-【失败】山西文体生活 获取数据异常
+HTTP状态码: 200 
+接口原始节目总数：743
+筛选后保留节目：223 条
 
 =====================================
 正在采集：太原-1 [taiyuan]
@@ -65,5 +65,5 @@ JSON解析失败！
 =====================================
 准备生成文件：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
 文件输出完成：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
-最终有效写入节目：0 条
+最终有效写入节目：223 条
 任务执行完毕！
