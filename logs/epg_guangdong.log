@@ -1,203 +1,195 @@
-[2026-12-13 14:52:31] [INFO] ====== 广东三源 EPG 采集启动 ======
-[2026-12-13 14:52:31] [INFO] 运行模式：auto
-[2026-12-13 14:52:31] [INFO] 自动创建目录: /home/runner/work/epg/epg/php/epg_cache/
-[2026-12-13 14:52:31] [INFO] 成功获取运行锁
-[2026-12-13 14:52:31] [INFO] 三源合并：API > 官网直采 > 远程
-[2026-12-13 14:52:31] [INFO] 【官方API】开始采集
-[2026-12-13 14:52:31] [INFO] 【官方API】筛选频道数：14
-[2026-12-13 14:52:31] [INFO] 【官方API】采集 广东卫视 PK:43
-[2026-12-13 14:52:32] [INFO] 【官方API】广东卫视 节目 155 条
-[2026-12-13 14:52:32] [INFO] 【官方API】采集 广东珠江 PK:44
-[2026-12-13 14:52:33] [INFO] 【官方API】广东珠江 节目 87 条
-[2026-12-13 14:52:33] [INFO] 【官方API】采集 广东新闻 PK:45
-[2026-12-13 14:52:34] [INFO] 【官方API】广东新闻 节目 90 条
-[2026-12-13 14:52:34] [INFO] 【官方API】采集 广东民生 PK:48
-[2026-12-13 14:52:34] [INFO] 【官方API】广东民生 节目 129 条
-[2026-12-13 14:52:34] [INFO] 【官方API】采集 广东体育 PK:47
-[2026-12-13 14:52:35] [INFO] 【官方API】广东体育 节目 203 条
-[2026-12-13 14:52:35] [INFO] 【官方API】采集 广东大湾区卫视 PK:51
-[2026-12-13 14:52:36] [INFO] 【官方API】广东大湾区卫视 节目 144 条
-[2026-12-13 14:52:36] [INFO] 【官方API】采集 广东大湾区卫视海外版 PK:46
-[2026-12-13 14:52:37] [INFO] 【官方API】广东大湾区卫视海外版 节目 124 条
-[2026-12-13 14:52:37] [INFO] 【官方API】采集 广东影视 PK:53
-[2026-12-13 14:52:38] [INFO] 【官方API】广东影视 节目 8 条
-[2026-12-13 14:52:38] [INFO] 【官方API】采集 广东4K超高清 PK:16
-[2026-12-13 14:52:39] [INFO] 【官方API】广东4K超高清 节目 132 条
-[2026-12-13 14:52:39] [INFO] 【官方API】采集 广东少儿 PK:54
-[2026-12-13 14:52:39] [INFO] 【官方API】广东少儿 节目 52 条
-[2026-12-13 14:52:39] [INFO] 【官方API】采集 广东嘉佳卡通 PK:66
-[2026-12-13 14:52:40] [INFO] 【官方API】广东嘉佳卡通 节目 50 条
-[2026-12-13 14:52:40] [INFO] 【官方API】采集 广东岭南戏曲 PK:15
-[2026-12-13 14:52:41] [INFO] 【官方API】广东岭南戏曲 节目 63 条
-[2026-12-13 14:52:41] [INFO] 【官方API】采集 广东移动 PK:74
-[2026-12-13 14:52:42] [INFO] 【官方API】广东移动 节目 420 条
-[2026-12-13 14:52:42] [INFO] 【官方API】采集 GRTN生活频道 PK:102
-[2026-12-13 14:52:43] [INFO] 【官方API】GRTN生活频道 节目 1608 条
-[2026-12-13 14:52:43] [INFO] 【官方API】合计节目 3265
-[2026-12-13 14:52:43] [INFO] 【官网直采】开始
-[2026-12-13 14:52:44] [INFO] 【官网直采】筛选频道数：14
-[2026-12-13 14:52:44] [INFO] 【官网直采】采集日期：2026-12-13 ~ 2026-12-20
-[2026-12-13 14:52:44] [INFO] 【官网直采】采集 广东卫视4K ID:34
-[2026-12-13 14:52:51] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/34/2026-12-18.xml
-[2026-12-13 14:52:58] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-18.xml
-[2026-12-13 14:53:05] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-18.xml
-[2026-12-13 14:53:10] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-19.xml
-[2026-12-13 14:53:17] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-19.xml
-[2026-12-13 14:53:21] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/34/2026-12-19.xml
-[2026-12-13 14:53:22] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/34/2026-12-20.xml
-[2026-12-13 14:53:29] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-20.xml
-[2026-12-13 14:53:36] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-20.xml
-[2026-12-13 14:53:36] [INFO] 【官网直采】广东卫视4K 节目 155 条
-[2026-12-13 14:53:36] [INFO] 【官网直采】采集 广东卫视 ID:1
-[2026-12-13 14:53:44] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-18.xml
-[2026-12-13 14:53:51] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-18.xml
-[2026-12-13 14:53:58] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-18.xml
-[2026-12-13 14:54:03] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-19.xml
-[2026-12-13 14:54:10] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-19.xml
-[2026-12-13 14:54:13] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-19.xml
-[2026-12-13 14:54:13] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-20.xml
-[2026-12-13 14:54:16] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-20.xml
-[2026-12-13 14:54:20] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-20.xml
-[2026-12-13 14:54:20] [INFO] 【官网直采】广东卫视 节目 155 条
-[2026-12-13 14:54:20] [INFO] 【官网直采】采集 广东珠江 ID:2
-[2026-12-13 14:54:26] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-15.xml
-[2026-12-13 14:54:33] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-15.xml
-[2026-12-13 14:54:40] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-15.xml
-[2026-12-13 14:54:45] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-16.xml
-[2026-12-13 14:54:52] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-19.xml
-[2026-12-13 14:54:55] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-19.xml
-[2026-12-13 14:54:57] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-19.xml
-[2026-12-13 14:54:58] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-20.xml
-[2026-12-13 14:55:02] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-20.xml
-[2026-12-13 14:55:09] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-20.xml
-[2026-12-13 14:55:09] [INFO] 【官网直采】广东珠江 节目 73 条
-[2026-12-13 14:55:09] [INFO] 【官网直采】采集 广东新闻 ID:6
-[2026-12-13 14:55:14] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/6/2026-12-14.xml
-[2026-12-13 14:55:21] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-15.xml
-[2026-12-13 14:55:25] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-15.xml
-[2026-12-13 14:55:28] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-15.xml
-[2026-12-13 14:55:31] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-16.xml
-[2026-12-13 14:55:34] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-16.xml
-[2026-12-13 14:55:36] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-16.xml
-[2026-12-13 14:55:38] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-17.xml
-[2026-12-13 14:55:45] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/6/2026-12-17.xml
-[2026-12-13 14:55:48] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-17.xml
-[2026-12-13 14:55:49] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-18.xml
-[2026-12-13 14:55:53] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-18.xml
-[2026-12-13 14:55:57] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-18.xml
-[2026-12-13 14:56:02] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/6/2026-12-19.xml
-[2026-12-13 14:56:05] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-19.xml
-[2026-12-13 14:56:08] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-19.xml
-[2026-12-13 14:56:09] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-20.xml
-[2026-12-13 14:56:12] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-20.xml
-[2026-12-13 14:56:16] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-20.xml
-[2026-12-13 14:56:16] [INFO] 【官网直采】广东新闻 节目 90 条
-[2026-12-13 14:56:16] [INFO] 【官网直采】采集 广东民生 ID:4
-[2026-12-13 14:56:21] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/4/2026-12-13.xml
-[2026-12-13 14:56:29] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5001 milliseconds url=https://epg.gdtv.cn/f/4/2026-12-14.xml
-[2026-12-13 14:56:36] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5003 milliseconds url=https://epg.gdtv.cn/f/4/2026-12-14.xml
-[2026-12-13 14:56:47] [INFO] 【官网直采】广东民生 节目 240 条
-[2026-12-13 14:56:47] [INFO] 【官网直采】采集 广东体育 ID:3
-[2026-12-13 14:56:59] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-18.xml
-[2026-12-13 14:57:06] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5001 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-18.xml
-[2026-12-13 14:57:13] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-18.xml
-[2026-12-13 14:57:18] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-19.xml
-[2026-12-13 14:57:22] [INFO] 【官网直采】广东体育 节目 176 条
-[2026-12-13 14:57:22] [INFO] 【官网直采】采集 大湾区卫视 ID:14
-[2026-12-13 14:57:33] [INFO] 【官网直采】大湾区卫视 节目 144 条
-[2026-12-13 14:57:33] [INFO] 【官网直采】采集 大湾区卫视（海外版） ID:8
-[2026-12-13 14:57:41] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/8/2026-12-15.xml
-[2026-12-13 14:57:50] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/8/2026-12-16.xml
-[2026-12-13 14:58:00] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/8/2026-12-19.xml
-[2026-12-13 14:58:04] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/8/2026-12-19.xml
-[2026-12-13 14:58:11] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/8/2026-12-19.xml
-[2026-12-13 14:58:16] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/8/2026-12-20.xml
-[2026-12-13 14:58:19] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/8/2026-12-20.xml
-[2026-12-13 14:58:22] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/8/2026-12-20.xml
-[2026-12-13 14:58:22] [INFO] 【官网直采】大湾区卫视（海外版） 节目 124 条
-[2026-12-13 14:58:22] [INFO] 【官网直采】采集 广东影视 ID:17
-[2026-12-13 14:58:26] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-14.xml
-[2026-12-13 14:58:33] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-14.xml
-[2026-12-13 14:58:36] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-14.xml
-[2026-12-13 14:58:37] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-15.xml
-[2026-12-13 14:58:44] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-15.xml
-[2026-12-13 14:58:46] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-15.xml
-[2026-12-13 14:58:48] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-16.xml
-[2026-12-13 14:58:50] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-16.xml
-[2026-12-13 14:58:53] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-16.xml
-[2026-12-13 14:58:54] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-17.xml
-[2026-12-13 14:58:56] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-17.xml
-[2026-12-13 14:58:59] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-17.xml
-[2026-12-13 14:58:59] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-18.xml
-[2026-12-13 14:59:03] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-18.xml
-[2026-12-13 14:59:07] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-18.xml
-[2026-12-13 14:59:12] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-19.xml
-[2026-12-13 14:59:19] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-19.xml
-[2026-12-13 14:59:22] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-19.xml
-[2026-12-13 14:59:22] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-20.xml
-[2026-12-13 14:59:29] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-20.xml
-[2026-12-13 14:59:36] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-20.xml
-[2026-12-13 14:59:36] [INFO] 【官网直采】广东影视 节目 8 条
-[2026-12-13 14:59:36] [INFO] 【官网直采】采集 广东4K超高清 ID:16
-[2026-12-13 14:59:41] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/16/2026-12-13.xml
-[2026-12-13 14:59:53] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/16/2026-12-17.xml
-[2026-12-13 15:00:01] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/16/2026-12-18.xml
-[2026-12-13 15:00:08] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/16/2026-12-18.xml
-[2026-12-13 15:00:16] [INFO] 【官网直采】广东4K超高清 节目 132 条
-[2026-12-13 15:00:16] [INFO] 【官网直采】采集 广东少儿 ID:18
-[2026-12-13 15:00:23] [INFO] 【官网直采】广东少儿 节目 52 条
-[2026-12-13 15:00:23] [INFO] 【官网直采】采集 嘉佳卡通 ID:7
-[2026-12-13 15:00:27] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-16.xml
-[2026-12-13 15:00:34] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-16.xml
-[2026-12-13 15:00:38] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-16.xml
-[2026-12-13 15:00:40] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-17.xml
-[2026-12-13 15:00:43] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-17.xml
-[2026-12-13 15:00:46] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-17.xml
-[2026-12-13 15:00:46] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-18.xml
-[2026-12-13 15:00:53] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-18.xml
-[2026-12-13 15:00:56] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-18.xml
-[2026-12-13 15:01:01] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-19.xml
-[2026-12-13 15:01:04] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-19.xml
-[2026-12-13 15:01:07] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-19.xml
-[2026-12-13 15:01:12] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-20.xml
-[2026-12-13 15:01:19] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-20.xml
-[2026-12-13 15:01:22] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-20.xml
-[2026-12-13 15:01:22] [INFO] 【官网直采】嘉佳卡通 节目 50 条
-[2026-12-13 15:01:22] [INFO] 【官网直采】采集 岭南戏曲 ID:33
-[2026-12-13 15:01:24] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-15.xml
-[2026-12-13 15:01:31] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-15.xml
-[2026-12-13 15:01:33] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-15.xml
-[2026-12-13 15:01:35] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-16.xml
-[2026-12-13 15:01:42] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-16.xml
-[2026-12-13 15:01:49] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-16.xml
-[2026-12-13 15:01:55] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-17.xml
-[2026-12-13 15:01:58] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-17.xml
-[2026-12-13 15:02:01] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-17.xml
-[2026-12-13 15:02:02] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-18.xml
-[2026-12-13 15:02:05] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-18.xml
-[2026-12-13 15:02:11] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-18.xml
-[2026-12-13 15:02:13] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-19.xml
-[2026-12-13 15:02:16] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-19.xml
-[2026-12-13 15:02:20] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-19.xml
-[2026-12-13 15:02:21] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-20.xml
-[2026-12-13 15:02:28] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-20.xml
-[2026-12-13 15:02:30] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-20.xml
-[2026-12-13 15:02:30] [INFO] 【官网直采】岭南戏曲 节目 63 条
-[2026-12-13 15:02:30] [INFO] 【官网直采】采集 广东移动 ID:32
-[2026-12-13 15:02:36] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-14.xml
-[2026-12-13 15:02:43] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-14.xml
-[2026-12-13 15:02:54] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-18.xml
-[2026-12-13 15:03:01] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5003 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-18.xml
-[2026-12-13 15:03:09] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-19.xml
-[2026-12-13 15:03:18] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-20.xml
-[2026-12-13 15:03:22] [INFO] 【官网直采】广东移动 节目 420 条
-[2026-12-13 15:03:22] [INFO] 【官网直采】合计节目 1882
-[2026-12-13 15:03:22] [INFO] 【远程源】开始
-[2026-12-13 15:03:22] [INFO] 下载成功 https://gh-proxy.com/https://raw.githubusercontent.com/litiande03/epg/master/pl.xml.gz -> /tmp/epg_remote_3550.gz size:1990305
-[2026-12-13 15:03:22] [INFO] 【远程源】匹配频道 48
-[2026-12-13 15:03:23] [INFO] 【远程源】节目 12708 条
-[2026-12-13 15:03:23] [INFO] 【合并】频道 75，节目 17855
-[2026-12-13 15:03:23] [INFO] 输出 gz：/home/runner/work/epg/epg/php/epg_sources/epg_guangdong.xml.gz 大小 226409
-[2026-12-13 15:03:23] [INFO] 执行完成，耗时 652.217 s，内存峰值 45.84 MB
-[2026-12-13 15:03:23] [INFO] ====== 结束 ======
+[2026-12-13 20:33:31] [INFO] ====== 广东三源 EPG 采集启动 ======
+[2026-12-13 20:33:31] [INFO] 运行模式：auto
+[2026-12-13 20:33:32] [INFO] 成功获取运行锁
+[2026-12-13 20:33:32] [INFO] 三源合并：API > 官网直采 > 远程
+[2026-12-13 20:33:32] [INFO] 【官方API】开始采集
+[2026-12-13 20:33:32] [INFO] 【官方API】筛选频道数：14
+[2026-12-13 20:33:32] [INFO] 【官方API】采集 广东卫视 PK:43
+[2026-12-13 20:33:33] [INFO] 【官方API】广东卫视 节目 155 条
+[2026-12-13 20:33:33] [INFO] 【官方API】采集 广东珠江 PK:44
+[2026-12-13 20:33:33] [INFO] 【官方API】广东珠江 节目 87 条
+[2026-12-13 20:33:33] [INFO] 【官方API】采集 广东新闻 PK:45
+[2026-12-13 20:33:34] [INFO] 【官方API】广东新闻 节目 90 条
+[2026-12-13 20:33:34] [INFO] 【官方API】采集 广东民生 PK:48
+[2026-12-13 20:33:35] [INFO] 【官方API】广东民生 节目 129 条
+[2026-12-13 20:33:35] [INFO] 【官方API】采集 广东体育 PK:47
+[2026-12-13 20:33:36] [INFO] 【官方API】广东体育 节目 203 条
+[2026-12-13 20:33:36] [INFO] 【官方API】采集 广东大湾区卫视 PK:51
+[2026-12-13 20:33:37] [INFO] 【官方API】广东大湾区卫视 节目 144 条
+[2026-12-13 20:33:37] [INFO] 【官方API】采集 广东大湾区卫视海外版 PK:46
+[2026-12-13 20:33:38] [INFO] 【官方API】广东大湾区卫视海外版 节目 124 条
+[2026-12-13 20:33:38] [INFO] 【官方API】采集 广东影视 PK:53
+[2026-12-13 20:33:38] [INFO] 【官方API】广东影视 节目 8 条
+[2026-12-13 20:33:38] [INFO] 【官方API】采集 广东4K超高清 PK:16
+[2026-12-13 20:33:39] [INFO] 【官方API】广东4K超高清 节目 132 条
+[2026-12-13 20:33:39] [INFO] 【官方API】采集 广东少儿 PK:54
+[2026-12-13 20:33:40] [INFO] 【官方API】广东少儿 节目 52 条
+[2026-12-13 20:33:40] [INFO] 【官方API】采集 广东嘉佳卡通 PK:66
+[2026-12-13 20:33:41] [INFO] 【官方API】广东嘉佳卡通 节目 50 条
+[2026-12-13 20:33:41] [INFO] 【官方API】采集 广东岭南戏曲 PK:15
+[2026-12-13 20:33:41] [INFO] 【官方API】广东岭南戏曲 节目 63 条
+[2026-12-13 20:33:41] [INFO] 【官方API】采集 广东移动 PK:74
+[2026-12-13 20:33:42] [INFO] 【官方API】广东移动 节目 420 条
+[2026-12-13 20:33:42] [INFO] 【官方API】采集 GRTN生活频道 PK:102
+[2026-12-13 20:33:44] [INFO] 【官方API】GRTN生活频道 节目 1608 条
+[2026-12-13 20:33:44] [INFO] 【官方API】合计节目 3265
+[2026-12-13 20:33:44] [INFO] 【官网直采】开始
+[2026-12-13 20:33:45] [INFO] 【官网直采】筛选频道数：14
+[2026-12-13 20:33:45] [INFO] 【官网直采】采集日期：2026-12-13 ~ 2026-12-20
+[2026-12-13 20:33:45] [INFO] 【官网直采】采集 广东卫视4K ID:34
+[2026-12-13 20:33:51] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/34/2026-12-18.xml
+[2026-12-13 20:33:58] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-18.xml
+[2026-12-13 20:34:05] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-18.xml
+[2026-12-13 20:34:10] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-19.xml
+[2026-12-13 20:34:17] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-19.xml
+[2026-12-13 20:34:23] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/34/2026-12-19.xml
+[2026-12-13 20:34:24] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/34/2026-12-20.xml
+[2026-12-13 20:34:31] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/34/2026-12-20.xml
+[2026-12-13 20:34:33] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/34/2026-12-20.xml
+[2026-12-13 20:34:33] [INFO] 【官网直采】广东卫视4K 节目 155 条
+[2026-12-13 20:34:33] [INFO] 【官网直采】采集 广东卫视 ID:1
+[2026-12-13 20:34:43] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-18.xml
+[2026-12-13 20:34:46] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-18.xml
+[2026-12-13 20:34:53] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-18.xml
+[2026-12-13 20:34:58] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-19.xml
+[2026-12-13 20:35:01] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-19.xml
+[2026-12-13 20:35:08] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-19.xml
+[2026-12-13 20:35:13] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/1/2026-12-20.xml
+[2026-12-13 20:35:16] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-20.xml
+[2026-12-13 20:35:19] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/1/2026-12-20.xml
+[2026-12-13 20:35:19] [INFO] 【官网直采】广东卫视 节目 155 条
+[2026-12-13 20:35:19] [INFO] 【官网直采】采集 广东珠江 ID:2
+[2026-12-13 20:35:29] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-18.xml
+[2026-12-13 20:35:38] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5001 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-19.xml
+[2026-12-13 20:35:45] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-19.xml
+[2026-12-13 20:35:48] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-19.xml
+[2026-12-13 20:35:53] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/2/2026-12-20.xml
+[2026-12-13 20:36:00] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-20.xml
+[2026-12-13 20:36:03] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/2/2026-12-20.xml
+[2026-12-13 20:36:03] [INFO] 【官网直采】广东珠江 节目 87 条
+[2026-12-13 20:36:03] [INFO] 【官网直采】采集 广东新闻 ID:6
+[2026-12-13 20:36:06] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-15.xml
+[2026-12-13 20:36:08] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-15.xml
+[2026-12-13 20:36:11] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-15.xml
+[2026-12-13 20:36:12] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-16.xml
+[2026-12-13 20:36:16] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-16.xml
+[2026-12-13 20:36:19] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-16.xml
+[2026-12-13 20:36:20] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-17.xml
+[2026-12-13 20:36:27] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/6/2026-12-17.xml
+[2026-12-13 20:36:34] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/6/2026-12-17.xml
+[2026-12-13 20:36:39] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/6/2026-12-18.xml
+[2026-12-13 20:36:42] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-18.xml
+[2026-12-13 20:36:49] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/6/2026-12-18.xml
+[2026-12-13 20:36:50] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-19.xml
+[2026-12-13 20:36:54] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-19.xml
+[2026-12-13 20:36:57] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-19.xml
+[2026-12-13 20:36:59] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-20.xml
+[2026-12-13 20:37:02] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-20.xml
+[2026-12-13 20:37:08] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/6/2026-12-20.xml
+[2026-12-13 20:37:08] [INFO] 【官网直采】广东新闻 节目 90 条
+[2026-12-13 20:37:08] [INFO] 【官网直采】采集 广东民生 ID:4
+[2026-12-13 20:37:14] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/4/2026-12-14.xml
+[2026-12-13 20:37:22] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5001 milliseconds url=https://epg.gdtv.cn/f/4/2026-12-15.xml
+[2026-12-13 20:37:29] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/4/2026-12-15.xml
+[2026-12-13 20:37:38] [INFO] 【官网直采】广东民生 节目 240 条
+[2026-12-13 20:37:38] [INFO] 【官网直采】采集 广东体育 ID:3
+[2026-12-13 20:37:43] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-13.xml
+[2026-12-13 20:37:50] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-14.xml
+[2026-12-13 20:37:59] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-15.xml
+[2026-12-13 20:38:10] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-18.xml
+[2026-12-13 20:38:19] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/3/2026-12-20.xml
+[2026-12-13 20:38:23] [INFO] 【官网直采】广东体育 节目 203 条
+[2026-12-13 20:38:23] [INFO] 【官网直采】采集 大湾区卫视 ID:14
+[2026-12-13 20:38:29] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/14/2026-12-14.xml
+[2026-12-13 20:38:40] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/14/2026-12-17.xml
+[2026-12-13 20:38:47] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/14/2026-12-17.xml
+[2026-12-13 20:38:53] [INFO] 【官网直采】大湾区卫视 节目 144 条
+[2026-12-13 20:38:53] [INFO] 【官网直采】采集 大湾区卫视（海外版） ID:8
+[2026-12-13 20:38:58] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/8/2026-12-19.xml
+[2026-12-13 20:39:00] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/8/2026-12-19.xml
+[2026-12-13 20:39:03] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/8/2026-12-19.xml
+[2026-12-13 20:39:08] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/8/2026-12-20.xml
+[2026-12-13 20:39:15] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/8/2026-12-20.xml
+[2026-12-13 20:39:22] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/8/2026-12-20.xml
+[2026-12-13 20:39:22] [INFO] 【官网直采】大湾区卫视（海外版） 节目 124 条
+[2026-12-13 20:39:22] [INFO] 【官网直采】采集 广东影视 ID:17
+[2026-12-13 20:39:27] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-13.xml
+[2026-12-13 20:39:31] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-14.xml
+[2026-12-13 20:39:35] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-14.xml
+[2026-12-13 20:39:38] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-14.xml
+[2026-12-13 20:39:39] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-15.xml
+[2026-12-13 20:39:41] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-15.xml
+[2026-12-13 20:39:44] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-15.xml
+[2026-12-13 20:39:44] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-16.xml
+[2026-12-13 20:39:47] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-16.xml
+[2026-12-13 20:39:50] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-16.xml
+[2026-12-13 20:39:52] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-17.xml
+[2026-12-13 20:39:55] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-17.xml
+[2026-12-13 20:39:58] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-17.xml
+[2026-12-13 20:40:03] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-18.xml
+[2026-12-13 20:40:09] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-18.xml
+[2026-12-13 20:40:12] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-18.xml
+[2026-12-13 20:40:17] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-19.xml
+[2026-12-13 20:40:21] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-19.xml
+[2026-12-13 20:40:23] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-19.xml
+[2026-12-13 20:40:24] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/17/2026-12-20.xml
+[2026-12-13 20:40:31] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-20.xml
+[2026-12-13 20:40:38] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/17/2026-12-20.xml
+[2026-12-13 20:40:38] [INFO] 【官网直采】广东影视 节目 8 条
+[2026-12-13 20:40:38] [INFO] 【官网直采】采集 广东4K超高清 ID:16
+[2026-12-13 20:40:50] [INFO] 【官网直采】广东4K超高清 节目 132 条
+[2026-12-13 20:40:50] [INFO] 【官网直采】采集 广东少儿 ID:18
+[2026-12-13 20:40:56] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/18/2026-12-15.xml
+[2026-12-13 20:41:08] [INFO] 【官网直采】广东少儿 节目 52 条
+[2026-12-13 20:41:08] [INFO] 【官网直采】采集 嘉佳卡通 ID:7
+[2026-12-13 20:41:11] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-16.xml
+[2026-12-13 20:41:14] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-16.xml
+[2026-12-13 20:41:21] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-16.xml
+[2026-12-13 20:41:26] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-17.xml
+[2026-12-13 20:41:33] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-17.xml
+[2026-12-13 20:41:37] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-17.xml
+[2026-12-13 20:41:38] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-18.xml
+[2026-12-13 20:41:40] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-18.xml
+[2026-12-13 20:41:44] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-18.xml
+[2026-12-13 20:41:46] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-19.xml
+[2026-12-13 20:41:53] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-19.xml
+[2026-12-13 20:42:00] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/7/2026-12-19.xml
+[2026-12-13 20:42:04] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-20.xml
+[2026-12-13 20:42:07] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-20.xml
+[2026-12-13 20:42:10] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/7/2026-12-20.xml
+[2026-12-13 20:42:10] [INFO] 【官网直采】嘉佳卡通 节目 50 条
+[2026-12-13 20:42:10] [INFO] 【官网直采】采集 岭南戏曲 ID:33
+[2026-12-13 20:42:18] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-15.xml
+[2026-12-13 20:42:21] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-15.xml
+[2026-12-13 20:42:28] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-15.xml
+[2026-12-13 20:42:29] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-16.xml
+[2026-12-13 20:42:32] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-16.xml
+[2026-12-13 20:42:36] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-16.xml
+[2026-12-13 20:42:37] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-17.xml
+[2026-12-13 20:42:44] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-17.xml
+[2026-12-13 20:42:48] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-17.xml
+[2026-12-13 20:42:49] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-18.xml
+[2026-12-13 20:42:56] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-18.xml
+[2026-12-13 20:42:58] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-18.xml
+[2026-12-13 20:43:00] [WARN] HTTP GET 重试 1/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-19.xml
+[2026-12-13 20:43:04] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-19.xml
+[2026-12-13 20:43:08] [WARN] HTTP GET 重试 3/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-19.xml
+[2026-12-13 20:43:13] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5001 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-20.xml
+[2026-12-13 20:43:15] [WARN] HTTP GET 重试 2/3 code=502 err= url=https://epg.gdtv.cn/f/33/2026-12-20.xml
+[2026-12-13 20:43:22] [WARN] HTTP GET 重试 3/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/33/2026-12-20.xml
+[2026-12-13 20:43:22] [INFO] 【官网直采】岭南戏曲 节目 63 条
+[2026-12-13 20:43:22] [INFO] 【官网直采】采集 广东移动 ID:32
+[2026-12-13 20:43:28] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-14.xml
+[2026-12-13 20:43:35] [WARN] HTTP GET 重试 2/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-14.xml
+[2026-12-13 20:43:46] [WARN] HTTP GET 重试 1/3 code=0 err=Connection timed out after 5002 milliseconds url=https://epg.gdtv.cn/f/32/2026-12-19.xml
+[2026-12-13 20:43:50] [INFO] 【官网直采】广东移动 节目 420 条
+[2026-12-13 20:43:50] [INFO] 【官网直采】合计节目 1923
+[2026-12-13 20:43:50] [INFO] 【远程源】开始
+[2026-12-13 20:43:50] [INFO] 下载成功 https://gh-proxy.com/https://raw.githubusercontent.com/litiande03/epg/master/pl.xml.gz -> /tmp/epg_remote_4097.gz size:1990305
+[2026-12-13 20:43:51] [INFO] 【远程源】匹配频道 48
+[2026-12-13 20:43:51] [INFO] 【远程源】节目 12708 条
+[2026-12-13 20:43:51] [INFO] 【合并】频道 75，节目 17896
+[2026-12-13 20:43:51] [INFO] 输出 gz：/home/runner/work/epg/epg/php/epg_sources/epg_guangdong.xml.gz 大小 226957
+[2026-12-13 20:43:51] [INFO] 执行完成，耗时 619.732 s，内存峰值 45.84 MB
+[2026-12-13 20:43:51] [INFO] ====== 结束 ======
 
