@@ -1428,10 +1428,10 @@
   <programme channel="CCTV4中文国际" start="20261216070000 +0800" stop="20261216073000 +0800">
     <title>中国新闻</title>
   </programme>
-  <programme channel="CCTV4中文国际" start="20261216073000 +0800" stop="20261216080000 +0800">
+  <programme channel="CCTV4中文国际" start="20261216073000 +0800" stop="20261216080100 +0800">
     <title>今日关注</title>
   </programme>
-  <programme channel="CCTV4中文国际" start="20261216080000 +0800" stop="20261216090000 +0800">
+  <programme channel="CCTV4中文国际" start="20261216080100 +0800" stop="20261216090000 +0800">
     <title>今日环球</title>
   </programme>
   <programme channel="CCTV4中文国际" start="20261216090000 +0800" stop="20261216093100 +0800">
@@ -1737,10 +1737,10 @@
   <programme channel="CCTV5体育" start="20261216053000 +0800" stop="20261216060000 +0800">
     <title>实况录像-精品赛事记录-2026年射箭世界杯墨西哥站 中国队金牌2</title>
   </programme>
-  <programme channel="CCTV5体育" start="20261216060000 +0800" stop="20261216063000 +0800">
+  <programme channel="CCTV5体育" start="20261216060000 +0800" stop="20261216063100 +0800">
     <title>2026/2027英格兰足球超级联赛-第8轮集锦（4K）</title>
   </programme>
-  <programme channel="CCTV5体育" start="20261216063000 +0800" stop="20261216070000 +0800">
+  <programme channel="CCTV5体育" start="20261216063100 +0800" stop="20261216070000 +0800">
     <title>健身动起来</title>
   </programme>
   <programme channel="CCTV5体育" start="20261216070000 +0800" stop="20261216080300 +0800">
@@ -2118,62 +2118,71 @@
   <programme channel="CCTV6电影" start="20261215230000 +0800" stop="20261215230100 +0800">
     <title>中国体育彩票阳光开奖2026-12-15</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261215230100 +0800" stop="20261216014600 +0800">
+  <programme channel="CCTV6电影" start="20261215230100 +0800" stop="20261216001200 +0800">
     <title>少林寺（银都）（下）</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261215230100 +0800" stop="20261216014600 +0800">
+  <programme channel="CCTV6电影" start="20261215230100 +0800" stop="20261216001200 +0800">
     <title>少林寺（银都）（下）</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216014600 +0800" stop="20261216031700 +0800">
+  <programme channel="CCTV6电影" start="20261216001200 +0800" stop="20261216015600 +0800">
+    <title>我是医生</title>
+  </programme>
+  <programme channel="CCTV6电影" start="20261216015600 +0800" stop="20261216032600 +0800">
     <title>整编岁月</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216031700 +0800" stop="20261216080500 +0800">
+  <programme channel="CCTV6电影" start="20261216032600 +0800" stop="20261216050700 +0800">
     <title>无间行动</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216080500 +0800" stop="20261216094300 +0800">
+  <programme channel="CCTV6电影" start="20261216050700 +0800" stop="20261216071300 +0800">
+    <title>抓娃娃</title>
+  </programme>
+  <programme channel="CCTV6电影" start="20261216071300 +0800" stop="20261216084800 +0800">
     <title>郓城攻坚战</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216094300 +0800" stop="20261216111600 +0800">
+  <programme channel="CCTV6电影" start="20261216084800 +0800" stop="20261216102000 +0800">
     <title>雷霆追击</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216111600 +0800" stop="20261216125900 +0800">
+  <programme channel="CCTV6电影" start="20261216102000 +0800" stop="20261216120400 +0800">
     <title>终极硬汉</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216125900 +0800" stop="20261216130500 +0800">
+  <programme channel="CCTV6电影" start="20261216120400 +0800" stop="20261216121000 +0800">
     <title>音乐电影欣赏</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216130500 +0800" stop="20261216145000 +0800">
+  <programme channel="CCTV6电影" start="20261216121000 +0800" stop="20261216135100 +0800">
     <title>狼皮袄</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216145000 +0800" stop="20261216163400 +0800">
-    <title>狂蟒之灾 2:搜寻血兰</title>
+  <programme channel="CCTV6电影" start="20261216135100 +0800" stop="20261216142100 +0800">
+    <title>我和我的祖国：前夜</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216163400 +0800" stop="20261216182200 +0800">
+  <programme channel="CCTV6电影" start="20261216142100 +0800" stop="20261216163500 +0800">
+    <title>跳舞吧！爸爸</title>
+  </programme>
+  <programme channel="CCTV6电影" start="20261216163500 +0800" stop="20261216182100 +0800">
     <title>枪响之后</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216182200 +0800" stop="20261216201400 +0800">
+  <programme channel="CCTV6电影" start="20261216182100 +0800" stop="20261216201100 +0800">
     <title>中国蓝盔</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216201400 +0800" stop="20261216220000 +0800">
+  <programme channel="CCTV6电影" start="20261216201100 +0800" stop="20261216220000 +0800">
     <title>黄金搭档：千金杀手</title>
   </programme>
   <programme channel="CCTV6电影" start="20261216220000 +0800" stop="20261216221800 +0800">
     <title>中国电影报道2026-350</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216221800 +0800" stop="20261216222300 +0800">
+  <programme channel="CCTV6电影" start="20261216221800 +0800" stop="20261216222400 +0800">
     <title>中国福利彩票阳光开奖2026-12-16</title>
   </programme>
-  <programme channel="CCTV6电影" start="20261216222300 +0800" stop="20261216230000 +0800">
-    <title>地狱男爵：血皇后崛起（上）</title>
+  <programme channel="CCTV6电影" start="20261216222400 +0800" stop="20261216230000 +0800">
+    <title>绿山高谷（上）</title>
   </programme>
   <programme channel="CCTV6电影" start="20261216230000 +0800" stop="20261216230100 +0800">
     <title>中国体育彩票阳光开奖2026-12-16</title>
   </programme>
   <programme channel="CCTV6电影" start="20261216230100 +0800" stop="20261217002000 +0800">
-    <title>地狱男爵：血皇后崛起（下）</title>
+    <title>绿山高谷（下）</title>
   </programme>
   <programme channel="CCTV6电影" start="20261216230100 +0800" stop="20261217002000 +0800">
-    <title>地狱男爵：血皇后崛起（下）</title>
+    <title>绿山高谷（下）</title>
   </programme>
   <programme channel="CCTV6电影" start="20261217002000 +0800" stop="20261217020300 +0800">
     <title>刻在石磨上的勋章</title>
@@ -4038,10 +4047,10 @@
   <programme channel="CCTV13新闻" start="20261216110000 +0800" stop="20261216120000 +0800">
     <title>新闻直播间</title>
   </programme>
-  <programme channel="CCTV13新闻" start="20261216120000 +0800" stop="20261216123300 +0800">
+  <programme channel="CCTV13新闻" start="20261216120000 +0800" stop="20261216123500 +0800">
     <title>新闻30分</title>
   </programme>
-  <programme channel="CCTV13新闻" start="20261216123300 +0800" stop="20261216130000 +0800">
+  <programme channel="CCTV13新闻" start="20261216123500 +0800" stop="20261216130000 +0800">
     <title>法治在线</title>
   </programme>
   <programme channel="CCTV13新闻" start="20261216130000 +0800" stop="20261216140000 +0800">
