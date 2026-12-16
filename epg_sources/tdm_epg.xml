@@ -723,14 +723,14 @@
   <programme start="20261220090000 +0800" stop="20261220090200 +0800" channel="1">
     <title lang="zh-CN">TDM 新视点</title>
   </programme>
-  <programme start="20261220090200 +0800" stop="20261220094800 +0800" channel="1">
-    <title lang="zh-CN">吃‧东西 2</title>
-    <desc lang="zh-CN">过去和现在，世界各地的食物历经文化转型。从食物和食材下手，节目对东西方饮食文化进行有趣的比较。为什么东方人喜欢豆腐，西方人却不喜欢？为什么欧亚人和游牧民族喜欢起司，汉人却不喜欢呢？</desc>
+  <programme start="20261220090200 +0800" stop="20261220092400 +0800" channel="1">
+    <title lang="zh-CN">口述澳门历史名人堂 II</title>
+    <desc lang="zh-CN">澳门，这个座落在南海之滨的小城巿，是祖国的一颗掌上明珠，也是东西方文化交织相融之地，曾有不少历史名人在此驻足停留，对后世影响深远。《口述澳门历史名人堂2》将延续第一季节目的精神，与观众一起探寻历史名人们留下过的足迹，并以光影为墨、以镜头为笔，发掘珍贵文献素材，结合专家学者们的深度分享，记录先贤们的卓越贡献，打造值得代代相传的文化经典。</desc>
   </programme>
-  <programme start="20261220094800 +0800" stop="20261220100000 +0800" channel="1">
+  <programme start="20261220092400 +0800" stop="20261220093000 +0800" channel="1">
     <title lang="zh-CN">5亿年，岩石里的生命奇迹</title>
   </programme>
-  <programme start="20261220100000 +0800" stop="20261220103000 +0800" channel="1">
+  <programme start="20261220093000 +0800" stop="20261220103000 +0800" channel="1">
     <title lang="zh-CN">新闻报道</title>
   </programme>
   <programme start="20261220103000 +0800" stop="20261220111000 +0800" channel="1">
@@ -2185,7 +2185,7 @@
     <title lang="zh-CN">新闻报道</title>
   </programme>
   <programme start="20261218111200 +0800" stop="20261218112000 +0800" channel="5">
-    <title lang="zh-CN">横琴攻略</title>
+    <title lang="zh-CN">璀璨明珠 活力澳门 第二集 机遇之门——多元发展 乘势而上</title>
   </programme>
   <programme start="20261218112000 +0800" stop="20261218120000 +0800" channel="5">
     <title lang="zh-CN">重播风火台</title>
@@ -2194,7 +2194,7 @@
     <title lang="zh-CN">新闻报道</title>
   </programme>
   <programme start="20261218122000 +0800" stop="20261218122700 +0800" channel="5">
-    <title lang="zh-CN">横琴攻略</title>
+    <title lang="zh-CN">璀璨明珠 活力澳门 第二集 机遇之门——多元发展 乘势而上</title>
   </programme>
   <programme start="20261218122700 +0800" stop="20261218123000 +0800" channel="5">
     <title lang="zh-CN">街市情报</title>
@@ -2209,7 +2209,7 @@
     <title lang="zh-CN">新闻报道</title>
   </programme>
   <programme start="20261218131700 +0800" stop="20261218132400 +0800" channel="5">
-    <title lang="zh-CN">横琴攻略</title>
+    <title lang="zh-CN">璀璨明珠 活力澳门 第二集 机遇之门——多元发展 乘势而上</title>
   </programme>
   <programme start="20261218132400 +0800" stop="20261218133000 +0800" channel="5">
     <title lang="zh-CN">午间天气报告</title>
@@ -2245,7 +2245,7 @@
     <title lang="zh-CN">新闻报道</title>
   </programme>
   <programme start="20261218175000 +0800" stop="20261218180000 +0800" channel="5">
-    <title lang="zh-CN">横琴攻略</title>
+    <title lang="zh-CN">璀璨明珠 活力澳门 第二集 机遇之门——多元发展 乘势而上</title>
   </programme>
   <programme start="20261218180000 +0800" stop="20261218180500 +0800" channel="5">
     <title lang="zh-CN">新闻报道</title>
@@ -2417,7 +2417,7 @@
     <title lang="zh-CN">新闻报道</title>
   </programme>
   <programme start="20261219174200 +0800" stop="20261219175000 +0800" channel="5">
-    <title lang="zh-CN">横琴攻略</title>
+    <title lang="zh-CN">璀璨明珠 活力澳门 第二集 机遇之门——多元发展 乘势而上</title>
   </programme>
   <programme start="20261219175000 +0800" stop="20261219180000 +0800" channel="5">
     <title lang="zh-CN">2026世界大事记</title>
@@ -2504,14 +2504,10 @@
   <programme start="20261220085500 +0800" stop="20261220090000 +0800" channel="5">
     <title lang="zh-CN">“你问我答”粤澳法律直播间 </title>
   </programme>
-  <programme start="20261220090000 +0800" stop="20261220092400 +0800" channel="5">
+  <programme start="20261220090000 +0800" stop="20261220093000 +0800" channel="5">
     <title lang="zh-CN">录播新闻报道</title>
   </programme>
-  <programme start="20261220092400 +0800" stop="20261220100000 +0800" channel="5">
-    <title lang="zh-CN">丝路时间U Silk : 中国之极</title>
-    <desc lang="zh-CN">中国九百六十万平方公里;五千年历史; 五十六个民族;亦是全球生物多样性最丰富的国家之一。通过一系列节目，展现中国人文景观、壮观的更迭四季景色，珍稀野生动物，中国广袤边疆地区坚韧、蓬勃生命精神。</desc>
-  </programme>
-  <programme start="20261220100000 +0800" stop="20261220103000 +0800" channel="5">
+  <programme start="20261220093000 +0800" stop="20261220103000 +0800" channel="5">
     <title lang="zh-CN">新闻报道</title>
   </programme>
   <programme start="20261220103000 +0800" stop="20261220110000 +0800" channel="5">

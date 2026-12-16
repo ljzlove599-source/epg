@@ -21701,13 +21701,19 @@
   <programme start="20261217000000 +0800" stop="20261217010000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261217010000 +0800" stop="20261217030000 +0800" channel="51">
+  <programme start="20261217010000 +0800" stop="20261217020000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261217020000 +0800" stop="20261217030000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261217030000 +0800" stop="20261217040000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261217040000 +0800" stop="20261217060000 +0800" channel="51">
+  <programme start="20261217040000 +0800" stop="20261217050000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261217050000 +0800" stop="20261217060000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261217060000 +0800" stop="20261217090000 +0800" channel="51">
@@ -21716,31 +21722,64 @@
   <programme start="20261217090000 +0800" stop="20261217100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261217100000 +0800" stop="20261217150000 +0800" channel="51">
+  <programme start="20261217100000 +0800" stop="20261217110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261217110000 +0800" stop="20261217120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261217130000 +0800" stop="20261217140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261217150000 +0800" stop="20261217160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261217160000 +0800" stop="20261217200000 +0800" channel="51">
+  <programme start="20261217160000 +0800" stop="20261217170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261217200000 +0800" stop="20261217220000 +0800" channel="51">
+  <programme start="20261217170000 +0800" stop="20261217180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261217220000 +0800" stop="20261218000000 +0800" channel="51">
+  <programme start="20261217210000 +0800" stop="20261217220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261218000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261218000000 +0800" stop="20261218010000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261218010000 +0800" stop="20261218030000 +0800" channel="51">
+  <programme start="20261218010000 +0800" stop="20261218020000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261218020000 +0800" stop="20261218030000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261218030000 +0800" stop="20261218040000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261218040000 +0800" stop="20261218060000 +0800" channel="51">
+  <programme start="20261218040000 +0800" stop="20261218050000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261218050000 +0800" stop="20261218060000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261218060000 +0800" stop="20261218090000 +0800" channel="51">
@@ -21749,19 +21788,46 @@
   <programme start="20261218090000 +0800" stop="20261218100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261218100000 +0800" stop="20261218150000 +0800" channel="51">
+  <programme start="20261218100000 +0800" stop="20261218110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261218110000 +0800" stop="20261218120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261218120000 +0800" stop="20261218130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261218130000 +0800" stop="20261218140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261218140000 +0800" stop="20261218150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261218150000 +0800" stop="20261218160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261218160000 +0800" stop="20261218200000 +0800" channel="51">
+  <programme start="20261218160000 +0800" stop="20261218170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261218200000 +0800" stop="20261218220000 +0800" channel="51">
+  <programme start="20261218170000 +0800" stop="20261218180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261218180000 +0800" stop="20261218190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261218190000 +0800" stop="20261218200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261218220000 +0800" stop="20261219000000 +0800" channel="51">
+  <programme start="20261218210000 +0800" stop="20261218220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261218220000 +0800" stop="20261218230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261218230000 +0800" stop="20261219000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261219000000 +0800" stop="20261219010000 +0800" channel="51">
@@ -21903,7 +21969,7 @@
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
   <programme start="20261221010000 +0800" stop="20261221020000 +0800" channel="51">
-    <title lang="zh-CN">全球GPT</title>
+    <title lang="zh-CN">东森夜线新闻</title>
   </programme>
   <programme start="20261221020000 +0800" stop="20261221030000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
@@ -21911,7 +21977,10 @@
   <programme start="20261221030000 +0800" stop="20261221040000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261221040000 +0800" stop="20261221060000 +0800" channel="51">
+  <programme start="20261221040000 +0800" stop="20261221050000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261221050000 +0800" stop="20261221060000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261221060000 +0800" stop="20261221090000 +0800" channel="51">
@@ -21920,31 +21989,64 @@
   <programme start="20261221090000 +0800" stop="20261221100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261221100000 +0800" stop="20261221150000 +0800" channel="51">
+  <programme start="20261221100000 +0800" stop="20261221110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261221120000 +0800" stop="20261221130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261221130000 +0800" stop="20261221140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261221140000 +0800" stop="20261221150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261221150000 +0800" stop="20261221160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261221160000 +0800" stop="20261221200000 +0800" channel="51">
+  <programme start="20261221160000 +0800" stop="20261221170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261221200000 +0800" stop="20261221220000 +0800" channel="51">
+  <programme start="20261221170000 +0800" stop="20261221180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261221180000 +0800" stop="20261221190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261221220000 +0800" stop="20261222000000 +0800" channel="51">
+  <programme start="20261221210000 +0800" stop="20261221220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261221220000 +0800" stop="20261221230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261221230000 +0800" stop="20261222000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261222000000 +0800" stop="20261222010000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261222010000 +0800" stop="20261222030000 +0800" channel="51">
+  <programme start="20261222010000 +0800" stop="20261222020000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222030000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261222030000 +0800" stop="20261222040000 +0800" channel="51">
     <title lang="zh-CN">东森夜线新闻</title>
   </programme>
-  <programme start="20261222040000 +0800" stop="20261222060000 +0800" channel="51">
+  <programme start="20261222040000 +0800" stop="20261222050000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222060000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
   <programme start="20261222060000 +0800" stop="20261222090000 +0800" channel="51">
@@ -21953,19 +22055,46 @@
   <programme start="20261222090000 +0800" stop="20261222100000 +0800" channel="51">
     <title lang="zh-CN">东森新闻</title>
   </programme>
-  <programme start="20261222100000 +0800" stop="20261222150000 +0800" channel="51">
+  <programme start="20261222100000 +0800" stop="20261222110000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222120000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222130000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222140000 +0800" channel="51">
+    <title lang="zh-CN">东森午安新闻</title>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="51">
     <title lang="zh-CN">东森午安新闻</title>
   </programme>
   <programme start="20261222150000 +0800" stop="20261222160000 +0800" channel="51">
     <title lang="zh-CN">东森大社会</title>
   </programme>
-  <programme start="20261222160000 +0800" stop="20261222200000 +0800" channel="51">
+  <programme start="20261222160000 +0800" stop="20261222170000 +0800" channel="51">
     <title lang="zh-CN">东森晚间新闻</title>
   </programme>
-  <programme start="20261222200000 +0800" stop="20261222220000 +0800" channel="51">
+  <programme start="20261222170000 +0800" stop="20261222180000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222190000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222200000 +0800" channel="51">
+    <title lang="zh-CN">东森晚间新闻</title>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222210000 +0800" channel="51">
     <title lang="zh-CN">东森世界日报</title>
   </programme>
-  <programme start="20261222220000 +0800" stop="20261223000000 +0800" channel="51">
+  <programme start="20261222210000 +0800" stop="20261222220000 +0800" channel="51">
+    <title lang="zh-CN">东森世界日报</title>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222230000 +0800" channel="51">
+    <title lang="zh-CN">关键时刻</title>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="51">
     <title lang="zh-CN">关键时刻</title>
   </programme>
   <programme start="20261216010000 +0800" stop="20261216020000 +0800" channel="53">
@@ -58253,8 +58382,11 @@
   <programme start="20261217070000 +0800" stop="20261217090000 +0800" channel="210">
     <title lang="zh-CN">西甲</title>
   </programme>
-  <programme start="20261217090000 +0800" stop="20261217120000 +0800" channel="210">
+  <programme start="20261217090000 +0800" stop="20261217113000 +0800" channel="210">
     <title lang="zh-CN">澳洲职棒</title>
+  </programme>
+  <programme start="20261217113000 +0800" stop="20261217120000 +0800" channel="210">
+    <title lang="zh-CN">键盘球探</title>
   </programme>
   <programme start="20261217120000 +0800" stop="20261217130000 +0800" channel="210">
     <title lang="zh-CN">麻将大师</title>
@@ -69977,29 +70109,32 @@
   <programme start="20261216213000 +0800" stop="20261217000000 +0800" channel="242">
     <title lang="zh-CN">2026布鲁塞尔男网赛 4强 FIL vs STR</title>
   </programme>
-  <programme start="20261217000000 +0800" stop="20261217020000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第一天</title>
+  <programme start="20261217000000 +0800" stop="20261217013000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第一天 SAK vs KUM</title>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217043000 +0800" channel="242">
+  <programme start="20261217013000 +0800" stop="20261217040000 +0800" channel="242">
     <title lang="zh-CN">2026 ATP年终赛 决赛 ARE/PAV vs ARR/OLI</title>
   </programme>
-  <programme start="20261217043000 +0800" stop="20261217070000 +0800" channel="242">
+  <programme start="20261217040000 +0800" stop="20261217063000 +0800" channel="242">
     <title lang="zh-CN">2026布鲁塞尔男网赛 4强 FIL vs STR</title>
   </programme>
-  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="242">
-    <title lang="zh-CN">网球杂志</title>
+  <programme start="20261217063000 +0800" stop="20261217073000 +0800" channel="242">
+    <title lang="zh-CN">2026巴黎大师赛精华</title>
   </programme>
-  <programme start="20261217073000 +0800" stop="20261217093000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第一天</title>
+  <programme start="20261217073000 +0800" stop="20261217090000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第一天 SAK vs KUM</title>
   </programme>
-  <programme start="20261217093000 +0800" stop="20261217120000 +0800" channel="242">
+  <programme start="20261217090000 +0800" stop="20261217113000 +0800" channel="242">
     <title lang="zh-CN">2026 ATP年终赛 决赛 ARE/PAV vs ARR/OLI</title>
   </programme>
-  <programme start="20261217120000 +0800" stop="20261217143000 +0800" channel="242">
+  <programme start="20261217113000 +0800" stop="20261217140000 +0800" channel="242">
     <title lang="zh-CN">2026布鲁塞尔男网赛 4强 FIL vs STR</title>
   </programme>
-  <programme start="20261217143000 +0800" stop="20261217163000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第一天</title>
+  <programme start="20261217140000 +0800" stop="20261217150000 +0800" channel="242">
+    <title lang="zh-CN">2026巴黎大师赛精华</title>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217163000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第一天 SAK vs KUM</title>
   </programme>
   <programme start="20261217163000 +0800" stop="20261217190000 +0800" channel="242">
     <title lang="zh-CN">2026 ATP年终赛 决赛 ARE/PAV vs ARR/OLI</title>
@@ -70010,71 +70145,68 @@
   <programme start="20261217220000 +0800" stop="20261218003000 +0800" channel="242">
     <title lang="zh-CN">2026布鲁塞尔男网赛 决赛 STR vs GRI</title>
   </programme>
-  <programme start="20261218003000 +0800" stop="20261218023000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第一天</title>
+  <programme start="20261218003000 +0800" stop="20261218020000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第一天 LAN vs SCH</title>
   </programme>
-  <programme start="20261218023000 +0800" stop="20261218053000 +0800" channel="242">
+  <programme start="20261218020000 +0800" stop="20261218050000 +0800" channel="242">
     <title lang="zh-CN">2026 ATP年终赛 决赛 ZVE vs ALC</title>
   </programme>
-  <programme start="20261218053000 +0800" stop="20261218060000 +0800" channel="242">
-    <title lang="zh-CN">网球杂志</title>
-  </programme>
-  <programme start="20261218060000 +0800" stop="20261218083000 +0800" channel="242">
+  <programme start="20261218050000 +0800" stop="20261218073000 +0800" channel="242">
     <title lang="zh-CN">2026布鲁塞尔男网赛 决赛 STR vs GRI</title>
   </programme>
-  <programme start="20261218083000 +0800" stop="20261218103000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第一天</title>
+  <programme start="20261218073000 +0800" stop="20261218090000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第一天 LAN vs SCH</title>
   </programme>
-  <programme start="20261218103000 +0800" stop="20261218110000 +0800" channel="242">
-    <title lang="zh-CN">网球杂志</title>
-  </programme>
-  <programme start="20261218110000 +0800" stop="20261218140000 +0800" channel="242">
+  <programme start="20261218090000 +0800" stop="20261218120000 +0800" channel="242">
     <title lang="zh-CN">2026 ATP年终赛 决赛 ZVE vs ALC</title>
   </programme>
-  <programme start="20261218140000 +0800" stop="20261218163000 +0800" channel="242">
+  <programme start="20261218120000 +0800" stop="20261218143000 +0800" channel="242">
     <title lang="zh-CN">2026布鲁塞尔男网赛 决赛 STR vs GRI</title>
   </programme>
-  <programme start="20261218163000 +0800" stop="20261218170000 +0800" channel="242">
-    <title lang="zh-CN">网球杂志</title>
+  <programme start="20261218143000 +0800" stop="20261218160000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第一天 LAN vs SCH</title>
   </programme>
-  <programme start="20261218170000 +0800" stop="20261218190000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第一天</title>
+  <programme start="20261218160000 +0800" stop="20261218190000 +0800" channel="242">
+    <title lang="zh-CN">2026 ATP年终赛 决赛 ZVE vs ALC</title>
   </programme>
-  <programme start="20261218190000 +0800" stop="20261218210000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261218190000 +0800" stop="20261218203000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 SAK vs BAS</title>
   </programme>
-  <programme start="20261218210000 +0800" stop="20261218233000 +0800" channel="242">
+  <programme start="20261218203000 +0800" stop="20261218230000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MUS vs HUM</title>
   </programme>
-  <programme start="20261218233000 +0800" stop="20261219013000 +0800" channel="242">
+  <programme start="20261218230000 +0800" stop="20261219010000 +0800" channel="242">
     <title lang="zh-CN">2026维也纳男网赛 16强 BAS vs ALC</title>
   </programme>
-  <programme start="20261219013000 +0800" stop="20261219033000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261219010000 +0800" stop="20261219023000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 SAK vs BAS</title>
   </programme>
-  <programme start="20261219033000 +0800" stop="20261219060000 +0800" channel="242">
+  <programme start="20261219023000 +0800" stop="20261219050000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MUS vs HUM</title>
   </programme>
-  <programme start="20261219060000 +0800" stop="20261219080000 +0800" channel="242">
+  <programme start="20261219050000 +0800" stop="20261219070000 +0800" channel="242">
     <title lang="zh-CN">2026维也纳男网赛 16强 BAS vs ALC</title>
   </programme>
-  <programme start="20261219080000 +0800" stop="20261219100000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261219070000 +0800" stop="20261219083000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 SAK vs BAS</title>
   </programme>
-  <programme start="20261219100000 +0800" stop="20261219123000 +0800" channel="242">
+  <programme start="20261219083000 +0800" stop="20261219110000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MUS vs HUM</title>
   </programme>
-  <programme start="20261219123000 +0800" stop="20261219143000 +0800" channel="242">
+  <programme start="20261219110000 +0800" stop="20261219130000 +0800" channel="242">
     <title lang="zh-CN">2026维也纳男网赛 16强 BAS vs ALC</title>
   </programme>
-  <programme start="20261219143000 +0800" stop="20261219163000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261219130000 +0800" stop="20261219143000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 SAK vs BAS</title>
   </programme>
-  <programme start="20261219163000 +0800" stop="20261219190000 +0800" channel="242">
+  <programme start="20261219143000 +0800" stop="20261219170000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MUS vs HUM</title>
+  </programme>
+  <programme start="20261219170000 +0800" stop="20261219190000 +0800" channel="242">
+    <title lang="zh-CN">2026维也纳男网赛 16强 BAS vs ALC</title>
   </programme>
   <programme start="20261219190000 +0800" stop="20261219210000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+    <title lang="zh-CN">2026新生代总决赛 第二天 CIN vs SCH</title>
   </programme>
   <programme start="20261219210000 +0800" stop="20261219230000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MIC vs TAB</title>
@@ -70083,7 +70215,7 @@
     <title lang="zh-CN">2026维也纳男网赛 16强 NOR vs MED</title>
   </programme>
   <programme start="20261220013000 +0800" stop="20261220033000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+    <title lang="zh-CN">2026新生代总决赛 第二天 CIN vs SCH</title>
   </programme>
   <programme start="20261220033000 +0800" stop="20261220053000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MIC vs TAB</title>
@@ -70092,7 +70224,7 @@
     <title lang="zh-CN">2026维也纳男网赛 16强 NOR vs MED</title>
   </programme>
   <programme start="20261220080000 +0800" stop="20261220100000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+    <title lang="zh-CN">2026新生代总决赛 第二天 CIN vs SCH</title>
   </programme>
   <programme start="20261220100000 +0800" stop="20261220120000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MIC vs TAB</title>
@@ -70104,49 +70236,46 @@
     <title lang="zh-CN">2026维也纳男网赛 16强 NOR vs MED</title>
   </programme>
   <programme start="20261220150000 +0800" stop="20261220170000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+    <title lang="zh-CN">2026新生代总决赛 第二天 CIN vs SCH</title>
   </programme>
   <programme start="20261220170000 +0800" stop="20261220190000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 MIC vs TAB</title>
   </programme>
-  <programme start="20261220190000 +0800" stop="20261220210000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261220190000 +0800" stop="20261220203000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 KOU vs KUM</title>
   </programme>
-  <programme start="20261220210000 +0800" stop="20261221000000 +0800" channel="242">
+  <programme start="20261220203000 +0800" stop="20261220233000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 TIR vs SHE</title>
   </programme>
-  <programme start="20261221000000 +0800" stop="20261221020000 +0800" channel="242">
+  <programme start="20261220233000 +0800" stop="20261221013000 +0800" channel="242">
     <title lang="zh-CN">2026维也纳男网赛 16强 ZVE vs GRI</title>
   </programme>
-  <programme start="20261221020000 +0800" stop="20261221040000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261221013000 +0800" stop="20261221030000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 KOU vs KUM</title>
   </programme>
-  <programme start="20261221040000 +0800" stop="20261221043000 +0800" channel="242">
-    <title lang="zh-CN">网球杂志</title>
-  </programme>
-  <programme start="20261221043000 +0800" stop="20261221073000 +0800" channel="242">
+  <programme start="20261221030000 +0800" stop="20261221060000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 TIR vs SHE</title>
   </programme>
-  <programme start="20261221073000 +0800" stop="20261221093000 +0800" channel="242">
+  <programme start="20261221060000 +0800" stop="20261221080000 +0800" channel="242">
     <title lang="zh-CN">2026维也纳男网赛 16强 ZVE vs GRI</title>
   </programme>
-  <programme start="20261221093000 +0800" stop="20261221113000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261221080000 +0800" stop="20261221093000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 KOU vs KUM</title>
   </programme>
-  <programme start="20261221113000 +0800" stop="20261221143000 +0800" channel="242">
+  <programme start="20261221093000 +0800" stop="20261221123000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 TIR vs SHE</title>
   </programme>
-  <programme start="20261221143000 +0800" stop="20261221163000 +0800" channel="242">
+  <programme start="20261221123000 +0800" stop="20261221143000 +0800" channel="242">
     <title lang="zh-CN">2026维也纳男网赛 16强 ZVE vs GRI</title>
   </programme>
-  <programme start="20261221163000 +0800" stop="20261221183000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第二天</title>
+  <programme start="20261221143000 +0800" stop="20261221160000 +0800" channel="242">
+    <title lang="zh-CN">2026新生代总决赛 第二天 KOU vs KUM</title>
   </programme>
-  <programme start="20261221183000 +0800" stop="20261221190000 +0800" channel="242">
-    <title lang="zh-CN">网球杂志</title>
+  <programme start="20261221160000 +0800" stop="20261221190000 +0800" channel="242">
+    <title lang="zh-CN">2026斯德哥尔摩男网赛 8强 TIR vs SHE</title>
   </programme>
   <programme start="20261221190000 +0800" stop="20261221210000 +0800" channel="242">
-    <title lang="zh-CN">2026新生代总决赛 第三天</title>
+    <title lang="zh-CN">2026新生代总决赛 第三天 BLA vs SCH</title>
   </programme>
   <programme start="20261221210000 +0800" stop="20261221230000 +0800" channel="242">
     <title lang="zh-CN">2026斯德哥尔摩男网赛 4强 TAB vs TIR</title>
@@ -70242,7 +70371,7 @@
     <title lang="zh-CN">2026亚洲杯女足A组小组赛(5)澳洲vs韩国</title>
   </programme>
   <programme start="20261217080000 +0800" stop="20261217100000 +0800" channel="243">
-    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第14轮库内奥 vs 科内利亚诺</title>
+    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺</title>
   </programme>
   <programme start="20261217100000 +0800" stop="20261217120000 +0800" channel="243">
     <title lang="zh-CN">2026-27欧洲篮球联赛第17轮马卡比 vs 考纳斯绿林</title>
@@ -70335,7 +70464,7 @@
     <title lang="zh-CN">2026亚洲杯女足B组小组赛(2)中国vs孟加拉</title>
   </programme>
   <programme start="20261219200000 +0800" stop="20261219220000 +0800" channel="243">
-    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第14轮库内奥 vs 科内利亚诺</title>
+    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺</title>
   </programme>
   <programme start="20261219220000 +0800" stop="20261220000000 +0800" channel="243">
     <title lang="zh-CN">2026-27欧洲篮球联赛第18轮特拉维夫 vs 考纳斯绿林</title>
@@ -70344,7 +70473,7 @@
     <title lang="zh-CN">2026亚洲杯女足B组小组赛(2)中国vs孟加拉</title>
   </programme>
   <programme start="20261220020000 +0800" stop="20261220040000 +0800" channel="243">
-    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第14轮库内奥 vs 科内利亚诺</title>
+    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺</title>
   </programme>
   <programme start="20261220040000 +0800" stop="20261220060000 +0800" channel="243">
     <title lang="zh-CN">2026-27欧洲篮球联赛第18轮特拉维夫 vs 考纳斯绿林</title>
@@ -70353,7 +70482,7 @@
     <title lang="zh-CN">2026亚洲杯女足B组小组赛(2)中国vs孟加拉</title>
   </programme>
   <programme start="20261220080000 +0800" stop="20261220100000 +0800" channel="243">
-    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第14轮库内奥 vs 科内利亚诺</title>
+    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺</title>
   </programme>
   <programme start="20261220100000 +0800" stop="20261220120000 +0800" channel="243">
     <title lang="zh-CN">2026-27欧洲篮球联赛第18轮特拉维夫 vs 考纳斯绿林</title>
@@ -70362,7 +70491,7 @@
     <title lang="zh-CN">2026亚洲杯女足B组小组赛(2)中国vs孟加拉</title>
   </programme>
   <programme start="20261220140000 +0800" stop="20261220160000 +0800" channel="243">
-    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第14轮库内奥 vs 科内利亚诺</title>
+    <title lang="zh-CN">2026-27义大利甲级女子排球联赛第13轮布雷西亚 vs 科内利亚诺</title>
   </programme>
   <programme start="20261220160000 +0800" stop="20261220180000 +0800" channel="243">
     <title lang="zh-CN">2026-27欧洲篮球联赛第18轮特拉维夫 vs 考纳斯绿林</title>
@@ -116885,8 +117014,11 @@
   <programme start="20261217030000 +0800" stop="20261217033000 +0800" channel="1098">
     <title lang="zh-CN">键盘球探</title>
   </programme>
-  <programme start="20261217033000 +0800" stop="20261217060000 +0800" channel="1098">
+  <programme start="20261217033000 +0800" stop="20261217054500 +0800" channel="1098">
     <title lang="zh-CN">2026中信杯黑豹旗</title>
+  </programme>
+  <programme start="20261217054500 +0800" stop="20261217060000 +0800" channel="1098">
+    <title lang="zh-CN">一起DA球啦!</title>
   </programme>
   <programme start="20261217060000 +0800" stop="20261217090000 +0800" channel="1098">
     <title lang="zh-CN">2026日本职棒</title>
