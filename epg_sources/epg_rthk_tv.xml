@@ -2126,7 +2126,11 @@
     <title lang="zh-Hans">凝聚香港</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
-  <programme start="20261218020000 +0800" stop="20261218073500 +0800" channel="tv32">
+  <programme start="20261218020000 +0800" stop="20261218030600 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261218030600 +0800" stop="20261218073500 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
   <programme start="20261218073500 +0800" stop="20261218074000 +0800" channel="tv32">
@@ -2985,6 +2989,7 @@
   </programme>
   <programme start="20261219073000 +0800" stop="20261219073500 +0800" channel="tv32">
     <title lang="zh-Hans">盛事传城</title>
+    <desc lang="zh-Hans">盛事传城 - Merry Balloon HK</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/megaeventsmegahk2026_eng</url>
   </programme>
   <programme start="20261219073500 +0800" stop="20261219074000 +0800" channel="tv32">
@@ -5308,6 +5313,7 @@
   </programme>
   <programme start="20261222080000 +0800" stop="20261222080500 +0800" channel="tv31">
     <title lang="zh-Hans">盛事传城</title>
+    <desc lang="zh-Hans">盛事传城 - Merry Balloon HK</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/megaeventsmegahk2026</url>
   </programme>
   <programme start="20261222080500 +0800" stop="20261222100000 +0800" channel="tv31">
