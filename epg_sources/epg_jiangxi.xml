@@ -20,72 +20,6 @@
   <display-name>江西新闻</display-name>
 </channel>
 
-<programme start="20261216010000 +0800" stop="20261216012000 +0800" channel="jsp_87">
-  <title>自办栏目</title>
-</programme>
-<programme start="20261216012000 +0800" stop="20261216060000 +0800" channel="jsp_87">
-  <title>停机检修</title>
-</programme>
-<programme start="20261216060000 +0800" stop="20261216060100 +0800" channel="jsp_87">
-  <title>晨曲</title>
-</programme>
-<programme start="20261216060100 +0800" stop="20261216065000 +0800" channel="jsp_87">
-  <title>晨光剧场</title>
-</programme>
-<programme start="20261216065000 +0800" stop="20261216070000 +0800" channel="jsp_87">
-  <title>纪录片栏目</title>
-</programme>
-<programme start="20261216070000 +0800" stop="20261216070100 +0800" channel="jsp_87">
-  <title>中华人民共和国国歌</title>
-</programme>
-<programme start="20261216070100 +0800" stop="20261216072800 +0800" channel="jsp_87">
-  <title>江西新闻联播</title>
-</programme>
-<programme start="20261216072800 +0800" stop="20261216075800 +0800" channel="jsp_87">
-  <title>动画片</title>
-</programme>
-<programme start="20261216075800 +0800" stop="20261216083000 +0800" channel="jsp_87">
-  <title>美味人生</title>
-</programme>
-<programme start="20261216083000 +0800" stop="20261216123100 +0800" channel="jsp_87">
-  <title>上午剧场</title>
-</programme>
-<programme start="20261216123100 +0800" stop="20261216130200 +0800" channel="jsp_87">
-  <title>食不相瞒</title>
-</programme>
-<programme start="20261216130200 +0800" stop="20261216140500 +0800" channel="jsp_87">
-  <title>金牌调解</title>
-</programme>
-<programme start="20261216140500 +0800" stop="20261216181800 +0800" channel="jsp_87">
-  <title>下午剧场</title>
-</programme>
-<programme start="20261216181800 +0800" stop="20261216183000 +0800" channel="jsp_87">
-  <title>社会传真</title>
-</programme>
-<programme start="20261216183000 +0800" stop="20261216190000 +0800" channel="jsp_87">
-  <title>江西新闻联播</title>
-</programme>
-<programme start="20261216190000 +0800" stop="20261216193500 +0800" channel="jsp_87">
-  <title>转播中央台新闻联播</title>
-</programme>
-<programme start="20261216193500 +0800" stop="20261216211400 +0800" channel="jsp_87">
-  <title>冰雨火</title>
-</programme>
-<programme start="20261216211400 +0800" stop="20261216213000 +0800" channel="jsp_87">
-  <title>情暖短剧场</title>
-</programme>
-<programme start="20261216213000 +0800" stop="20261216220000 +0800" channel="jsp_87">
-  <title>传奇故事</title>
-</programme>
-<programme start="20261216220000 +0800" stop="20261216224000 +0800" channel="jsp_87">
-  <title>金牌调解</title>
-</programme>
-<programme start="20261216224000 +0800" stop="20261216232000 +0800" channel="jsp_87">
-  <title>新闻夜航</title>
-</programme>
-<programme start="20261216232000 +0800" stop="20261217000000 +0800" channel="jsp_87">
-  <title>精品剧场</title>
-</programme>
 <programme start="20261217011500 +0800" stop="20261217023500 +0800" channel="jsp_87">
   <title>深夜剧场</title>
 </programme>
@@ -335,53 +269,71 @@
 <programme start="20261220232000 +0800" stop="20261221000000 +0800" channel="jsp_87">
   <title>精品剧场</title>
 </programme>
-<programme start="20261216005000 +0800" stop="20261216060000 +0800" channel="jsp_86">
-  <title>通宵剧场</title>
+<programme start="20261221011500 +0800" stop="20261221023500 +0800" channel="jsp_87">
+  <title>深夜剧场</title>
 </programme>
-<programme start="20261216060000 +0800" stop="20261216070000 +0800" channel="jsp_86">
-  <title>寻味江西</title>
+<programme start="20261221023500 +0800" stop="20261221030500 +0800" channel="jsp_87">
+  <title>自办栏目</title>
 </programme>
-<programme start="20261216070000 +0800" stop="20261216080000 +0800" channel="jsp_86">
-  <title>都市现场</title>
+<programme start="20261221030500 +0800" stop="20261221064000 +0800" channel="jsp_87">
+  <title>晨光剧场</title>
 </programme>
-<programme start="20261216080000 +0800" stop="20261216114000 +0800" channel="jsp_86">
-  <title>经典剧场</title>
+<programme start="20261221064000 +0800" stop="20261221070000 +0800" channel="jsp_87">
+  <title>纪录片栏目</title>
 </programme>
-<programme start="20261216114000 +0800" stop="20261216130000 +0800" channel="jsp_86">
-  <title>都市现场</title>
+<programme start="20261221070000 +0800" stop="20261221070100 +0800" channel="jsp_87">
+  <title>中华人民共和国国歌</title>
 </programme>
-<programme start="20261216130000 +0800" stop="20261216140000 +0800" channel="jsp_86">
-  <title>谁是赢家</title>
+<programme start="20261221070100 +0800" stop="20261221072500 +0800" channel="jsp_87">
+  <title>江西新闻联播</title>
 </programme>
-<programme start="20261216140000 +0800" stop="20261216143000 +0800" channel="jsp_86">
-  <title>都市情缘</title>
+<programme start="20261221072500 +0800" stop="20261221073500 +0800" channel="jsp_87">
+  <title>国宝时刻Ⅱ</title>
 </programme>
-<programme start="20261216143000 +0800" stop="20261216170000 +0800" channel="jsp_86">
-  <title>热播剧场</title>
+<programme start="20261221073500 +0800" stop="20261221080000 +0800" channel="jsp_87">
+  <title>动画片</title>
 </programme>
-<programme start="20261216170000 +0800" stop="20261216173000 +0800" channel="jsp_86">
-  <title>快乐生活一点通</title>
+<programme start="20261221080000 +0800" stop="20261221083000 +0800" channel="jsp_87">
+  <title>美味人生</title>
 </programme>
-<programme start="20261216173000 +0800" stop="20261216180000 +0800" channel="jsp_86">
-  <title>地宝当家</title>
+<programme start="20261221083000 +0800" stop="20261221123100 +0800" channel="jsp_87">
+  <title>上午剧场</title>
 </programme>
-<programme start="20261216180000 +0800" stop="20261216193000 +0800" channel="jsp_86">
-  <title>都市现场</title>
+<programme start="20261221123100 +0800" stop="20261221130200 +0800" channel="jsp_87">
+  <title>食不相瞒</title>
 </programme>
-<programme start="20261216193000 +0800" stop="20261216200000 +0800" channel="jsp_86">
-  <title>都市情缘</title>
+<programme start="20261221130200 +0800" stop="20261221140500 +0800" channel="jsp_87">
+  <title>金牌调解</title>
 </programme>
-<programme start="20261216200000 +0800" stop="20261216202000 +0800" channel="jsp_86">
-  <title>晚间800</title>
+<programme start="20261221140500 +0800" stop="20261221181800 +0800" channel="jsp_87">
+  <title>下午剧场</title>
 </programme>
-<programme start="20261216202000 +0800" stop="20261216211000 +0800" channel="jsp_86">
-  <title>都市剧场</title>
+<programme start="20261221181800 +0800" stop="20261221183000 +0800" channel="jsp_87">
+  <title>社会传真</title>
 </programme>
-<programme start="20261216211000 +0800" stop="20261216215500 +0800" channel="jsp_86">
-  <title>都市剧场</title>
+<programme start="20261221183000 +0800" stop="20261221190000 +0800" channel="jsp_87">
+  <title>江西新闻联播</title>
 </programme>
-<programme start="20261216215500 +0800" stop="20261217000000 +0800" channel="jsp_86">
-  <title>都市剧场</title>
+<programme start="20261221190000 +0800" stop="20261221193500 +0800" channel="jsp_87">
+  <title>转播中央台新闻联播</title>
+</programme>
+<programme start="20261221193500 +0800" stop="20261221213000 +0800" channel="jsp_87">
+  <title>太平年</title>
+</programme>
+<programme start="20261221213000 +0800" stop="20261221215500 +0800" channel="jsp_87">
+  <title>传奇故事</title>
+</programme>
+<programme start="20261221215500 +0800" stop="20261221220200 +0800" channel="jsp_87">
+  <title>国宝时刻Ⅱ</title>
+</programme>
+<programme start="20261221220200 +0800" stop="20261221224000 +0800" channel="jsp_87">
+  <title>金牌调解</title>
+</programme>
+<programme start="20261221224000 +0800" stop="20261221232000 +0800" channel="jsp_87">
+  <title>新闻夜航</title>
+</programme>
+<programme start="20261221232000 +0800" stop="20261222000000 +0800" channel="jsp_87">
+  <title>精品剧场</title>
 </programme>
 <programme start="20261217005000 +0800" stop="20261217060000 +0800" channel="jsp_86">
   <title>通宵剧场</title>
@@ -575,23 +527,53 @@
 <programme start="20261220215500 +0800" stop="20261221000000 +0800" channel="jsp_86">
   <title>都市剧场</title>
 </programme>
-<programme start="20261216063000 +0800" stop="20261216093000 +0800" channel="jsp_153">
-  <title>晨光剧场</title>
+<programme start="20261221005000 +0800" stop="20261221060000 +0800" channel="jsp_86">
+  <title>通宵剧场</title>
 </programme>
-<programme start="20261216093000 +0800" stop="20261216130200 +0800" channel="jsp_153">
+<programme start="20261221060000 +0800" stop="20261221070000 +0800" channel="jsp_86">
+  <title>寻味江西</title>
+</programme>
+<programme start="20261221070000 +0800" stop="20261221080000 +0800" channel="jsp_86">
+  <title>都市现场</title>
+</programme>
+<programme start="20261221080000 +0800" stop="20261221114000 +0800" channel="jsp_86">
   <title>经典剧场</title>
 </programme>
-<programme start="20261216130200 +0800" stop="20261216184800 +0800" channel="jsp_153">
-  <title>情感剧场</title>
+<programme start="20261221114000 +0800" stop="20261221130000 +0800" channel="jsp_86">
+  <title>都市现场</title>
 </programme>
-<programme start="20261216184800 +0800" stop="20261216190000 +0800" channel="jsp_153">
-  <title>江西房地产</title>
+<programme start="20261221130000 +0800" stop="20261221140000 +0800" channel="jsp_86">
+  <title>谁是赢家</title>
 </programme>
-<programme start="20261216190000 +0800" stop="20261216203000 +0800" channel="jsp_153">
-  <title>天天健康</title>
+<programme start="20261221140000 +0800" stop="20261221143000 +0800" channel="jsp_86">
+  <title>都市情缘</title>
 </programme>
-<programme start="20261216203000 +0800" stop="20261217000000 +0800" channel="jsp_153">
+<programme start="20261221143000 +0800" stop="20261221170000 +0800" channel="jsp_86">
   <title>热播剧场</title>
+</programme>
+<programme start="20261221170000 +0800" stop="20261221173000 +0800" channel="jsp_86">
+  <title>快乐生活一点通</title>
+</programme>
+<programme start="20261221173000 +0800" stop="20261221180000 +0800" channel="jsp_86">
+  <title>地宝当家</title>
+</programme>
+<programme start="20261221180000 +0800" stop="20261221193000 +0800" channel="jsp_86">
+  <title>都市现场</title>
+</programme>
+<programme start="20261221193000 +0800" stop="20261221200000 +0800" channel="jsp_86">
+  <title>都市情缘</title>
+</programme>
+<programme start="20261221200000 +0800" stop="20261221202000 +0800" channel="jsp_86">
+  <title>晚间800</title>
+</programme>
+<programme start="20261221202000 +0800" stop="20261221211000 +0800" channel="jsp_86">
+  <title>都市剧场</title>
+</programme>
+<programme start="20261221211000 +0800" stop="20261221215500 +0800" channel="jsp_86">
+  <title>都市剧场</title>
+</programme>
+<programme start="20261221215500 +0800" stop="20261222000000 +0800" channel="jsp_86">
+  <title>都市剧场</title>
 </programme>
 <programme start="20261217063000 +0800" stop="20261217093000 +0800" channel="jsp_153">
   <title>晨光剧场</title>
@@ -662,80 +644,23 @@
 <programme start="20261220203000 +0800" stop="20261221000000 +0800" channel="jsp_153">
   <title>热播剧场</title>
 </programme>
-<programme start="20261216002000 +0800" stop="20261216053000 +0800" channel="jsp_83">
-  <title>结束</title>
+<programme start="20261221063000 +0800" stop="20261221093000 +0800" channel="jsp_153">
+  <title>晨光剧场</title>
 </programme>
-<programme start="20261216053000 +0800" stop="20261216060500 +0800" channel="jsp_83">
-  <title>乡村大视界</title>
+<programme start="20261221093000 +0800" stop="20261221130200 +0800" channel="jsp_153">
+  <title>经典剧场</title>
 </programme>
-<programme start="20261216060500 +0800" stop="20261216061500 +0800" channel="jsp_83">
-  <title>晚高峰</title>
+<programme start="20261221130200 +0800" stop="20261221184800 +0800" channel="jsp_153">
+  <title>情感剧场</title>
 </programme>
-<programme start="20261216061500 +0800" stop="20261216063500 +0800" channel="jsp_83">
-  <title>稻花香里</title>
+<programme start="20261221184800 +0800" stop="20261221190000 +0800" channel="jsp_153">
+  <title>健康江西联播</title>
 </programme>
-<programme start="20261216063500 +0800" stop="20261216065000 +0800" channel="jsp_83">
-  <title>三农头条</title>
+<programme start="20261221190000 +0800" stop="20261221203000 +0800" channel="jsp_153">
+  <title>天天健康</title>
 </programme>
-<programme start="20261216065000 +0800" stop="20261216082500 +0800" channel="jsp_83">
-  <title>乡村栏目剧场</title>
-</programme>
-<programme start="20261216082500 +0800" stop="20261216103000 +0800" channel="jsp_83">
-  <title>上午剧场</title>
-</programme>
-<programme start="20261216103000 +0800" stop="20261216121000 +0800" channel="jsp_83">
-  <title>乡村栏目剧场</title>
-</programme>
-<programme start="20261216121000 +0800" stop="20261216123000 +0800" channel="jsp_83">
-  <title>稻花香里</title>
-</programme>
-<programme start="20261216123000 +0800" stop="20261216131500 +0800" channel="jsp_83">
-  <title>乡村栏目剧场</title>
-</programme>
-<programme start="20261216131500 +0800" stop="20261216133500 +0800" channel="jsp_83">
-  <title>稻花香里</title>
-</programme>
-<programme start="20261216133500 +0800" stop="20261216154000 +0800" channel="jsp_83">
-  <title>下午剧场</title>
-</programme>
-<programme start="20261216154000 +0800" stop="20261216155000 +0800" channel="jsp_83">
-  <title>晚高峰</title>
-</programme>
-<programme start="20261216155000 +0800" stop="20261216162000 +0800" channel="jsp_83">
-  <title>乡村大视界</title>
-</programme>
-<programme start="20261216162000 +0800" stop="20261216164500 +0800" channel="jsp_83">
-  <title>美丽江西在行动</title>
-</programme>
-<programme start="20261216164500 +0800" stop="20261216173000 +0800" channel="jsp_83">
-  <title>乡村大视界</title>
-</programme>
-<programme start="20261216173000 +0800" stop="20261216190000 +0800" channel="jsp_83">
-  <title>乡村栏目剧场</title>
-</programme>
-<programme start="20261216190000 +0800" stop="20261216191000 +0800" channel="jsp_83">
-  <title>晚高峰</title>
-</programme>
-<programme start="20261216191000 +0800" stop="20261216193000 +0800" channel="jsp_83">
-  <title>稻花香里</title>
-</programme>
-<programme start="20261216193000 +0800" stop="20261216194000 +0800" channel="jsp_83">
-  <title>三农头条</title>
-</programme>
-<programme start="20261216194000 +0800" stop="20261216203000 +0800" channel="jsp_83">
-  <title>乡村栏目剧场</title>
-</programme>
-<programme start="20261216203000 +0800" stop="20261216215000 +0800" channel="jsp_83">
-  <title>黄金剧场</title>
-</programme>
-<programme start="20261216215000 +0800" stop="20261216232500 +0800" channel="jsp_83">
-  <title>乡村栏目剧场</title>
-</programme>
-<programme start="20261216232500 +0800" stop="20261216235500 +0800" channel="jsp_83">
-  <title>乡村大视界</title>
-</programme>
-<programme start="20261216235500 +0800" stop="20261217000000 +0800" channel="jsp_83">
-  <title>自办栏目</title>
+<programme start="20261221203000 +0800" stop="20261222000000 +0800" channel="jsp_153">
+  <title>热播剧场</title>
 </programme>
 <programme start="20261217002000 +0800" stop="20261217053000 +0800" channel="jsp_83">
   <title>结束</title>
@@ -1037,50 +962,80 @@
 <programme start="20261220235500 +0800" stop="20261221000000 +0800" channel="jsp_83">
   <title>自办栏目</title>
 </programme>
-<programme start="20261216060000 +0800" stop="20261216072000 +0800" channel="jsp_82">
-  <title>哈尼卡通屋：猪猪侠系列</title>
+<programme start="20261221002000 +0800" stop="20261221053000 +0800" channel="jsp_83">
+  <title>结束</title>
 </programme>
-<programme start="20261216072000 +0800" stop="20261216100000 +0800" channel="jsp_82">
-  <title>熊出没系列</title>
+<programme start="20261221053000 +0800" stop="20261221060500 +0800" channel="jsp_83">
+  <title>乡村大视界</title>
 </programme>
-<programme start="20261216100000 +0800" stop="20261216110000 +0800" channel="jsp_82">
-  <title>快乐动画剧场</title>
+<programme start="20261221060500 +0800" stop="20261221061500 +0800" channel="jsp_83">
+  <title>晚高峰</title>
 </programme>
-<programme start="20261216110000 +0800" stop="20261216120000 +0800" channel="jsp_82">
-  <title>百变校巴系列</title>
+<programme start="20261221061500 +0800" stop="20261221063500 +0800" channel="jsp_83">
+  <title>美丽江西在行动</title>
 </programme>
-<programme start="20261216120000 +0800" stop="20261216121200 +0800" channel="jsp_82">
-  <title>少年赣出彩晚间直通车</title>
+<programme start="20261221063500 +0800" stop="20261221065000 +0800" channel="jsp_83">
+  <title>三农头条</title>
 </programme>
-<programme start="20261216121200 +0800" stop="20261216140000 +0800" channel="jsp_82">
-  <title>猪猪侠系列</title>
+<programme start="20261221065000 +0800" stop="20261221082500 +0800" channel="jsp_83">
+  <title>乡村栏目剧场</title>
 </programme>
-<programme start="20261216140000 +0800" stop="20261216163000 +0800" channel="jsp_82">
-  <title>酷炫动画剧场</title>
+<programme start="20261221082500 +0800" stop="20261221103000 +0800" channel="jsp_83">
+  <title>上午剧场</title>
 </programme>
-<programme start="20261216163000 +0800" stop="20261216180000 +0800" channel="jsp_82">
-  <title>猪猪侠系列</title>
+<programme start="20261221103000 +0800" stop="20261221121000 +0800" channel="jsp_83">
+  <title>乡村栏目剧场</title>
 </programme>
-<programme start="20261216180000 +0800" stop="20261216193000 +0800" channel="jsp_82">
-  <title>喜羊羊系列</title>
+<programme start="20261221121000 +0800" stop="20261221123000 +0800" channel="jsp_83">
+  <title>美丽江西在行动</title>
 </programme>
-<programme start="20261216193000 +0800" stop="20261216200000 +0800" channel="jsp_82">
-  <title>熊出没系列</title>
+<programme start="20261221123000 +0800" stop="20261221131500 +0800" channel="jsp_83">
+  <title>乡村栏目剧场</title>
 </programme>
-<programme start="20261216200000 +0800" stop="20261216200800 +0800" channel="jsp_82">
-  <title>美育在行动晚间直通车</title>
+<programme start="20261221131500 +0800" stop="20261221133500 +0800" channel="jsp_83">
+  <title>美丽江西在行动</title>
 </programme>
-<programme start="20261216200800 +0800" stop="20261216201400 +0800" channel="jsp_82">
-  <title>美育在行动之晚间少儿资讯</title>
+<programme start="20261221133500 +0800" stop="20261221154000 +0800" channel="jsp_83">
+  <title>下午剧场</title>
 </programme>
-<programme start="20261216201400 +0800" stop="20261216221700 +0800" channel="jsp_82">
-  <title>熊出没系列</title>
+<programme start="20261221154000 +0800" stop="20261221155000 +0800" channel="jsp_83">
+  <title>晚高峰</title>
 </programme>
-<programme start="20261216221700 +0800" stop="20261216224000 +0800" channel="jsp_82">
-  <title>健康365</title>
+<programme start="20261221155000 +0800" stop="20261221162000 +0800" channel="jsp_83">
+  <title>乡村大视界</title>
 </programme>
-<programme start="20261216224000 +0800" stop="20261217000000 +0800" channel="jsp_82">
-  <title>经典剧场</title>
+<programme start="20261221162000 +0800" stop="20261221164500 +0800" channel="jsp_83">
+  <title>赣出精彩</title>
+</programme>
+<programme start="20261221164500 +0800" stop="20261221173000 +0800" channel="jsp_83">
+  <title>乡村大视界</title>
+</programme>
+<programme start="20261221173000 +0800" stop="20261221190000 +0800" channel="jsp_83">
+  <title>乡村栏目剧场</title>
+</programme>
+<programme start="20261221190000 +0800" stop="20261221191000 +0800" channel="jsp_83">
+  <title>晚高峰</title>
+</programme>
+<programme start="20261221191000 +0800" stop="20261221193000 +0800" channel="jsp_83">
+  <title>江西有好物</title>
+</programme>
+<programme start="20261221193000 +0800" stop="20261221194000 +0800" channel="jsp_83">
+  <title>三农头条</title>
+</programme>
+<programme start="20261221194000 +0800" stop="20261221203000 +0800" channel="jsp_83">
+  <title>乡村栏目剧场</title>
+</programme>
+<programme start="20261221203000 +0800" stop="20261221215000 +0800" channel="jsp_83">
+  <title>黄金剧场</title>
+</programme>
+<programme start="20261221215000 +0800" stop="20261221232500 +0800" channel="jsp_83">
+  <title>乡村栏目剧场</title>
+</programme>
+<programme start="20261221232500 +0800" stop="20261221235500 +0800" channel="jsp_83">
+  <title>乡村大视界</title>
+</programme>
+<programme start="20261221235500 +0800" stop="20261222000000 +0800" channel="jsp_83">
+  <title>自办栏目</title>
 </programme>
 <programme start="20261217060000 +0800" stop="20261217072000 +0800" channel="jsp_82">
   <title>哈尼卡通屋：猪猪侠系列</title>
@@ -1262,74 +1217,50 @@
 <programme start="20261220224000 +0800" stop="20261221000000 +0800" channel="jsp_82">
   <title>经典剧场</title>
 </programme>
-<programme start="20261216063000 +0800" stop="20261216070000 +0800" channel="jsp_81">
-  <title>开机宣传片</title>
+<programme start="20261221060000 +0800" stop="20261221072000 +0800" channel="jsp_82">
+  <title>哈尼卡通屋：猪猪侠系列</title>
 </programme>
-<programme start="20261216070000 +0800" stop="20261216072500 +0800" channel="jsp_81">
-  <title>江西新闻联播</title>
+<programme start="20261221072000 +0800" stop="20261221100000 +0800" channel="jsp_82">
+  <title>熊出没系列</title>
 </programme>
-<programme start="20261216072500 +0800" stop="20261216073800 +0800" channel="jsp_81">
-  <title>社会传真</title>
+<programme start="20261221100000 +0800" stop="20261221110000 +0800" channel="jsp_82">
+  <title>快乐动画剧场</title>
 </programme>
-<programme start="20261216073800 +0800" stop="20261216100000 +0800" channel="jsp_81">
-  <title>新闻夜航</title>
+<programme start="20261221110000 +0800" stop="20261221120000 +0800" channel="jsp_82">
+  <title>百变校巴系列</title>
 </programme>
-<programme start="20261216100000 +0800" stop="20261216105800 +0800" channel="jsp_81">
-  <title>整点新闻</title>
+<programme start="20261221120000 +0800" stop="20261221120500 +0800" channel="jsp_82">
+  <title>美育在行动晚间直通车</title>
 </programme>
-<programme start="20261216105800 +0800" stop="20261216114500 +0800" channel="jsp_81">
-  <title>跨越时空的回信</title>
+<programme start="20261221120500 +0800" stop="20261221140000 +0800" channel="jsp_82">
+  <title>猪猪侠系列</title>
 </programme>
-<programme start="20261216114500 +0800" stop="20261216120000 +0800" channel="jsp_81">
-  <title>社会传真</title>
+<programme start="20261221140000 +0800" stop="20261221163000 +0800" channel="jsp_82">
+  <title>酷炫动画剧场</title>
 </programme>
-<programme start="20261216120000 +0800" stop="20261216140000 +0800" channel="jsp_81">
-  <title>整点新闻</title>
+<programme start="20261221163000 +0800" stop="20261221180000 +0800" channel="jsp_82">
+  <title>猪猪侠系列</title>
 </programme>
-<programme start="20261216140000 +0800" stop="20261216142500 +0800" channel="jsp_81">
-  <title>整点新闻</title>
+<programme start="20261221180000 +0800" stop="20261221193000 +0800" channel="jsp_82">
+  <title>喜羊羊系列</title>
 </programme>
-<programme start="20261216142500 +0800" stop="20261216151500 +0800" channel="jsp_81">
-  <title>博物馆之夜</title>
+<programme start="20261221193000 +0800" stop="20261221200000 +0800" channel="jsp_82">
+  <title>熊出没系列</title>
 </programme>
-<programme start="20261216151500 +0800" stop="20261216160000 +0800" channel="jsp_81">
-  <title>社会传真</title>
+<programme start="20261221200000 +0800" stop="20261221200800 +0800" channel="jsp_82">
+  <title>美育在行动晚间直通车</title>
 </programme>
-<programme start="20261216160000 +0800" stop="20261216165200 +0800" channel="jsp_81">
-  <title>整点新闻</title>
+<programme start="20261221200800 +0800" stop="20261221201100 +0800" channel="jsp_82">
+  <title>美育在行动之晚间少儿资讯</title>
 </programme>
-<programme start="20261216165200 +0800" stop="20261216183000 +0800" channel="jsp_81">
-  <title>跨越时空的回信</title>
+<programme start="20261221201100 +0800" stop="20261221221700 +0800" channel="jsp_82">
+  <title>熊出没系列</title>
 </programme>
-<programme start="20261216183000 +0800" stop="20261216190400 +0800" channel="jsp_81">
-  <title>江西新闻联播</title>
+<programme start="20261221221700 +0800" stop="20261221224000 +0800" channel="jsp_82">
+  <title>健康365</title>
 </programme>
-<programme start="20261216190400 +0800" stop="20261216193200 +0800" channel="jsp_81">
-  <title>转播中央台新闻联播</title>
-</programme>
-<programme start="20261216193200 +0800" stop="20261216201500 +0800" channel="jsp_81">
-  <title>社会传真</title>
-</programme>
-<programme start="20261216201500 +0800" stop="20261216203000 +0800" channel="jsp_81">
-  <title>闪亮的坐标</title>
-</programme>
-<programme start="20261216203000 +0800" stop="20261216210000 +0800" channel="jsp_81">
-  <title>江西新闻联播</title>
-</programme>
-<programme start="20261216210000 +0800" stop="20261216213500 +0800" channel="jsp_81">
-  <title>新闻夜航</title>
-</programme>
-<programme start="20261216213500 +0800" stop="20261216223000 +0800" channel="jsp_81">
-  <title>博物馆之夜</title>
-</programme>
-<programme start="20261216223000 +0800" stop="20261216225500 +0800" channel="jsp_81">
-  <title>江西新闻联播</title>
-</programme>
-<programme start="20261216225500 +0800" stop="20261216231300 +0800" channel="jsp_81">
-  <title>闪亮的坐标</title>
-</programme>
-<programme start="20261216231300 +0800" stop="20261217000000 +0800" channel="jsp_81">
-  <title>跨越时空的回信</title>
+<programme start="20261221224000 +0800" stop="20261222000000 +0800" channel="jsp_82">
+  <title>经典剧场</title>
 </programme>
 <programme start="20261217063000 +0800" stop="20261217070000 +0800" channel="jsp_81">
   <title>开机宣传片</title>
@@ -1605,6 +1536,75 @@
   <title>闪亮的坐标</title>
 </programme>
 <programme start="20261220231300 +0800" stop="20261221000000 +0800" channel="jsp_81">
+  <title>跨越时空的回信</title>
+</programme>
+<programme start="20261221063000 +0800" stop="20261221070000 +0800" channel="jsp_81">
+  <title>开机宣传片</title>
+</programme>
+<programme start="20261221070000 +0800" stop="20261221072500 +0800" channel="jsp_81">
+  <title>江西新闻联播</title>
+</programme>
+<programme start="20261221072500 +0800" stop="20261221073800 +0800" channel="jsp_81">
+  <title>社会传真</title>
+</programme>
+<programme start="20261221073800 +0800" stop="20261221100000 +0800" channel="jsp_81">
+  <title>新闻夜航</title>
+</programme>
+<programme start="20261221100000 +0800" stop="20261221105800 +0800" channel="jsp_81">
+  <title>整点新闻</title>
+</programme>
+<programme start="20261221105800 +0800" stop="20261221114500 +0800" channel="jsp_81">
+  <title>跨越时空的回信</title>
+</programme>
+<programme start="20261221114500 +0800" stop="20261221120000 +0800" channel="jsp_81">
+  <title>社会传真</title>
+</programme>
+<programme start="20261221120000 +0800" stop="20261221140000 +0800" channel="jsp_81">
+  <title>整点新闻</title>
+</programme>
+<programme start="20261221140000 +0800" stop="20261221142500 +0800" channel="jsp_81">
+  <title>整点新闻</title>
+</programme>
+<programme start="20261221142500 +0800" stop="20261221151500 +0800" channel="jsp_81">
+  <title>博物馆之夜</title>
+</programme>
+<programme start="20261221151500 +0800" stop="20261221160000 +0800" channel="jsp_81">
+  <title>社会传真</title>
+</programme>
+<programme start="20261221160000 +0800" stop="20261221165200 +0800" channel="jsp_81">
+  <title>整点新闻</title>
+</programme>
+<programme start="20261221165200 +0800" stop="20261221183000 +0800" channel="jsp_81">
+  <title>跨越时空的回信</title>
+</programme>
+<programme start="20261221183000 +0800" stop="20261221190400 +0800" channel="jsp_81">
+  <title>江西新闻联播</title>
+</programme>
+<programme start="20261221190400 +0800" stop="20261221193200 +0800" channel="jsp_81">
+  <title>转播中央台新闻联播</title>
+</programme>
+<programme start="20261221193200 +0800" stop="20261221201500 +0800" channel="jsp_81">
+  <title>社会传真</title>
+</programme>
+<programme start="20261221201500 +0800" stop="20261221203000 +0800" channel="jsp_81">
+  <title>闪亮的坐标</title>
+</programme>
+<programme start="20261221203000 +0800" stop="20261221210000 +0800" channel="jsp_81">
+  <title>江西新闻联播</title>
+</programme>
+<programme start="20261221210000 +0800" stop="20261221213500 +0800" channel="jsp_81">
+  <title>新闻夜航</title>
+</programme>
+<programme start="20261221213500 +0800" stop="20261221223000 +0800" channel="jsp_81">
+  <title>博物馆之夜</title>
+</programme>
+<programme start="20261221223000 +0800" stop="20261221225500 +0800" channel="jsp_81">
+  <title>江西新闻联播</title>
+</programme>
+<programme start="20261221225500 +0800" stop="20261221231300 +0800" channel="jsp_81">
+  <title>闪亮的坐标</title>
+</programme>
+<programme start="20261221231300 +0800" stop="20261222000000 +0800" channel="jsp_81">
   <title>跨越时空的回信</title>
 </programme>
 
