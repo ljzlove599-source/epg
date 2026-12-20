@@ -1,8 +1,8 @@
-2026-12-20 12:23:50 [INFO] 
+2026-12-21 04:34:05 [INFO] 
 ===== 开始采集 📺 电视频道 =====
-2026-12-20 12:23:51 [WARN] HTTP 404 (1/2) https://www.hnntv.cn/api/channel?type=1
-2026-12-20 12:23:53 [WARN] HTTP 404 (2/2) https://www.hnntv.cn/api/channel?type=1
-2026-12-20 12:23:54 [WARN] HTTP 404 (3/2) https://www.hnntv.cn/api/channel?type=1
-2026-12-20 12:23:54 [ERROR] 最终请求失败: https://www.hnntv.cn/api/channel?type=1
-2026-12-20 12:23:54 [ERROR] 【type=1】频道列表获取失败
-2026-12-20 12:23:54 [FATAL] 异常：本组没有采集到任何有效频道节目
+2026-12-21 04:34:06 [WARN] HTTP 404 (1/2) https://www.hnntv.cn/api/channel?type=1
+2026-12-21 04:34:07 [WARN] HTTP 404 (2/2) https://www.hnntv.cn/api/channel?type=1
+2026-12-21 04:34:08 [WARN] HTTP 404 (3/2) https://www.hnntv.cn/api/channel?type=1
+2026-12-21 04:34:08 [ERROR] 最终请求失败: https://www.hnntv.cn/api/channel?type=1
+2026-12-21 04:34:08 [ERROR] 【type=1】频道列表获取失败
+2026-12-21 04:34:08 [FATAL] 异常：本组没有采集到任何有效频道节目
