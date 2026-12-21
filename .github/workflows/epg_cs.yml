@@ -109,7 +109,7 @@ jobs:
           mkdir -p ${LOG_DIR} ${EPG_OUTPUT_DIR}
           echo "历史文件清理完成，输出目录：${EPG_OUTPUT_DIR}，日志目录：${LOG_DIR}"
 
-      # ---------- 4. 下载 files.json 外部 EPG（gz 不解压） ----------
+      # ---------- 4. 下载 files.json 外部 EPG（gz 不解压）【已修改容错+超时重试】 ----------
       - name: Download files from root files.json
         run: |
           if [ ! -f "./files.json" ]; then
@@ -127,9 +127,10 @@ jobs:
             fi
             mkdir -p "$(dirname "$dest")"
             echo "下载: $url -> $dest"
-            curl -L -s -o "$dest" "$url"
-            if [ ! -f "$dest" ]; then
-              echo "下载失败: $url"
+            curl_ret=0
+            curl -L -s --connect-timeout 10 --max-time 60 --retry 2 --retry-delay 3 -o "$dest" "$url" || curl_ret=$?
+            if [ $curl_ret -ne 0 ] || [ ! -f "$dest" ]; then
+              echo "⚠️ 下载失败（curl exit $curl_ret）: $url"
               continue
             fi
             case "$type" in
@@ -441,3 +442,4 @@ jobs:
             echo "::error::超过 3 个脚本执行失败，请检查日志"
             exit 1
           fi
+
