@@ -1,14 +1,14 @@
-[2026-12-22 14:14:05] [INFO] 成功获取运行锁
-[2026-12-22 14:14:05] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
-[2026-12-22 14:14:05] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
-[2026-12-22 14:14:05] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
-[2026-12-22 14:14:06] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
-[2026-12-22 14:14:06] [INFO] 匹配频道：重庆卫视4K | 重庆卫视4K
-[2026-12-22 14:14:06] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
-[2026-12-22 14:14:06] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
-[2026-12-22 14:14:06] [INFO] 全部源处理完毕，共 2 个唯一频道，113 条节目
-[2026-12-22 14:14:06] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清) | 重庆卫视4K (ID:重庆卫视4K)
-[2026-12-22 14:14:06] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：18268
-[2026-12-22 14:14:06] [INFO] 任务结束。频道：2，节目：113
-[2026-12-22 14:14:06] [INFO] ====== EPG Filter End ======
+[2026-12-22 21:41:45] [INFO] 成功获取运行锁
+[2026-12-22 21:41:45] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
+[2026-12-22 21:41:45] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
+[2026-12-22 21:41:45] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
+[2026-12-22 21:41:46] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
+[2026-12-22 21:41:46] [INFO] 匹配频道：重庆卫视4K | 重庆卫视4K
+[2026-12-22 21:41:46] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
+[2026-12-22 21:41:46] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
+[2026-12-22 21:41:46] [INFO] 全部源处理完毕，共 2 个唯一频道，110 条节目
+[2026-12-22 21:41:46] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清) | 重庆卫视4K (ID:重庆卫视4K)
+[2026-12-22 21:41:46] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：17766
+[2026-12-22 21:41:46] [INFO] 任务结束。频道：2，节目：110
+[2026-12-22 21:41:46] [INFO] ====== EPG Filter End ======
 
