@@ -381,9 +381,13 @@
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261221164000 +0800" stop="20261221170000 +0800" channel="tv32">
+  <programme start="20261221164000 +0800" stop="20261221165700 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261221165700 +0800" stop="20261221170000 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
   </programme>
   <programme start="20261221170000 +0800" stop="20261221171000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -1127,6 +1131,7 @@
   </programme>
   <programme start="20261222212000 +0800" stop="20261222212500 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
+    <desc lang="zh-Hans">革命伴侣：宋庆龄</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261222212500 +0800" stop="20261222213000 +0800" channel="tv31">
@@ -1194,7 +1199,17 @@
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
-  <programme start="20261222080500 +0800" stop="20261222100000 +0800" channel="tv32">
+  <programme start="20261222080500 +0800" stop="20261222091700 +0800" channel="tv32">
+    <title lang="zh-Hans">千禧年代</title>
+    <desc lang="zh-Hans">千禧年代 12月22日</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/talkabout</url>
+  </programme>
+  <programme start="20261222091700 +0800" stop="20261222092400 +0800" channel="tv32">
+    <title lang="zh-Hans">千禧年代</title>
+    <desc lang="zh-Hans">千禧年代 12月22日</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/talkabout</url>
+  </programme>
+  <programme start="20261222092400 +0800" stop="20261222100000 +0800" channel="tv32">
     <title lang="zh-Hans">千禧年代</title>
     <desc lang="zh-Hans">千禧年代 12月22日</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/talkabout</url>
@@ -3821,7 +3836,7 @@
   </programme>
   <programme start="20261225220000 +0800" stop="20261225222500 +0800" channel="tv31">
     <title lang="zh-Hans">广播道会客室</title>
-    <desc lang="zh-Hans">广播道会客室 12月25日</desc>
+    <desc lang="zh-Hans">广播道会客室｜金泽培 (1)</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/onbroadcastdrive</url>
   </programme>
   <programme start="20261225222500 +0800" stop="20261225223000 +0800" channel="tv31">
@@ -4010,7 +4025,7 @@
   </programme>
   <programme start="20261225193000 +0800" stop="20261225200000 +0800" channel="tv32">
     <title lang="zh-Hans">广播道会客室</title>
-    <desc lang="zh-Hans">广播道会客室 12月25日</desc>
+    <desc lang="zh-Hans">广播道会客室｜金泽培 (1)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/onbroadcastdrive</url>
   </programme>
   <programme start="20261225200000 +0800" stop="20261225201500 +0800" channel="tv32">
@@ -4040,7 +4055,7 @@
   </programme>
   <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="tv32">
     <title lang="zh-Hans">广播道会客室</title>
-    <desc lang="zh-Hans">广播道会客室 12月25日</desc>
+    <desc lang="zh-Hans">广播道会客室｜金泽培 (1)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/onbroadcastdrive</url>
   </programme>
   <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="tv32">
@@ -4517,7 +4532,7 @@
   </programme>
   <programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="tv31">
     <title lang="zh-Hans">广播道会客室</title>
-    <desc lang="zh-Hans">广播道会客室 12月25日</desc>
+    <desc lang="zh-Hans">广播道会客室｜金泽培 (1)</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/onbroadcastdrive</url>
   </programme>
   <programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="tv31">
@@ -4686,13 +4701,19 @@
     <desc lang="zh-Hans">百年好合</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/weekendmovies</url>
   </programme>
-  <programme start="20261226231000 +0800" stop="20261226232000 +0800" channel="tv31">
+  <programme start="20261226231000 +0800" stop="20261226231500 +0800" channel="tv31">
+    <title lang="zh-Hans">宪法游踪</title>
+    <desc lang="zh-Hans">西湖畔的77个日与夜</desc>
+    <url>https://www.rthk.hk/tv/dtt31/programme/onthetrailoftheconstitution</url>
+  </programme>
+  <programme start="20261226231500 +0800" stop="20261226232500 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
     <desc lang="zh-Hans">亚洲第一共和：从就职到让位</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
-  <programme start="20261226232000 +0800" stop="20261226233000 +0800" channel="tv31">
+  <programme start="20261226232500 +0800" stop="20261226233000 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
+    <desc lang="zh-Hans">革命伴侣：宋庆龄</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
   <programme start="20261226233000 +0800" stop="20261227000000 +0800" channel="tv31">
@@ -4710,7 +4731,7 @@
   </programme>
   <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="tv32">
     <title lang="zh-Hans">广播道会客室</title>
-    <desc lang="zh-Hans">广播道会客室 12月25日</desc>
+    <desc lang="zh-Hans">广播道会客室｜金泽培 (1)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/onbroadcastdrive</url>
   </programme>
   <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="tv32">
@@ -5556,12 +5577,17 @@
     <title lang="zh-Hans">政正关你事</title>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
   </programme>
-  <programme start="20261227213000 +0800" stop="20261227232000 +0800" channel="tv31">
+  <programme start="20261227213000 +0800" stop="20261227231000 +0800" channel="tv31">
     <title lang="zh-Hans">周末大电影：圣诞精灵</title>
     <desc lang="zh-Hans">圣诞精灵</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/weekendmovies</url>
   </programme>
-  <programme start="20261227232000 +0800" stop="20261227232500 +0800" channel="tv31">
+  <programme start="20261227231000 +0800" stop="20261227231500 +0800" channel="tv31">
+    <title lang="zh-Hans">科学 ∙ 创未来4</title>
+    <desc lang="zh-Hans">第一集《生命科学奖 – 张宏教授与细胞自噬机制》</desc>
+    <url>https://www.rthk.hk/tv/dtt31/programme/sciencecreatingthefuture4</url>
+  </programme>
+  <programme start="20261227231500 +0800" stop="20261227232500 +0800" channel="tv31">
     <title lang="zh-Hans">天下为公：孙中山</title>
     <url>https://www.rthk.hk/tv/dtt31/programme/theworldisforallpeoplesys</url>
   </programme>
@@ -5758,7 +5784,7 @@
   </programme>
   <programme start="20261227223000 +0800" stop="20261227230000 +0800" channel="tv32">
     <title lang="zh-Hans">广播道会客室</title>
-    <desc lang="zh-Hans">广播道会客室 12月25日</desc>
+    <desc lang="zh-Hans">广播道会客室｜金泽培 (1)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/onbroadcastdrive</url>
   </programme>
   <programme start="20261227230000 +0800" stop="20261227233000 +0800" channel="tv32">
