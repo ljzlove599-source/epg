@@ -77,6 +77,7 @@
   </programme>
   <programme start="20261223065000 +0800" stop="20261223070500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">我的神奇书签（香港）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261223070500 +0800" stop="20261223073000 +0800" channel="tv31">
@@ -160,6 +161,7 @@
   </programme>
   <programme start="20261223164500 +0800" stop="20261223170500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">伊斯云的太空梦（马来西亚）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261223170500 +0800" stop="20261223173000 +0800" channel="tv31">
@@ -257,9 +259,41 @@
     <desc lang="zh-Hans">第一千一百七十七集</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
-  <programme start="20261223020000 +0800" stop="20261223073500 +0800" channel="tv32">
+  <programme start="20261223020000 +0800" stop="20261223023900 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261223023900 +0800" stop="20261223024200 +0800" channel="tv32">
+    <title lang="zh-Hans">第48届十大中文金曲(filler)</title>
+    <desc lang="zh-Hans">第48届十大中文金曲奖项揭晓_冯允谦</desc>
+  </programme>
+  <programme start="20261223024200 +0800" stop="20261223035900 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261223035900 +0800" stop="20261223040400 +0800" channel="tv32">
+    <title lang="zh-Hans">《港式速递》- 讲你知</title>
+    <url>https://www.rthk.hk/tv/dtt32/programme/hkie_hkunited</url>
+  </programme>
+  <programme start="20261223040400 +0800" stop="20261223042900 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261223042900 +0800" stop="20261223043400 +0800" channel="tv32">
+    <title lang="zh-Hans">《港式速递》- 讲你知</title>
+    <url>https://www.rthk.hk/tv/dtt32/programme/hkie_hkunited</url>
+  </programme>
+  <programme start="20261223043400 +0800" stop="20261223073000 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261223073000 +0800" stop="20261223073300 +0800" channel="tv32">
+    <title lang="zh-Hans">十八好时光FILLERS</title>
+    <url>https://www.rthk.hk/tv/dtt32/programme/18heartfeltvibesf</url>
+  </programme>
+  <programme start="20261223073300 +0800" stop="20261223073500 +0800" channel="tv32">
+    <title lang="zh-Hans">第48届十大中文金曲揭晓奖项(filler)</title>
+    <desc lang="zh-Hans">第48届十大中文金曲奖项揭晓_pandora</desc>
   </programme>
   <programme start="20261223073500 +0800" stop="20261223074000 +0800" channel="tv32">
     <title lang="zh-Hans">政正关你事 - 官员讲话摘要</title>
@@ -331,7 +365,15 @@
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261223124000 +0800" stop="20261223130000 +0800" channel="tv32">
+  <programme start="20261223124000 +0800" stop="20261223124900 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261223124900 +0800" stop="20261223125300 +0800" channel="tv32">
+    <title lang="zh-Hans">十八好时光FILLERS</title>
+    <url>https://www.rthk.hk/tv/dtt32/programme/18heartfeltvibesf</url>
+  </programme>
+  <programme start="20261223125300 +0800" stop="20261223130000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
@@ -373,7 +415,15 @@
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261223144000 +0800" stop="20261223150000 +0800" channel="tv32">
+  <programme start="20261223144000 +0800" stop="20261223145000 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261223145000 +0800" stop="20261223145400 +0800" channel="tv32">
+    <title lang="zh-Hans">十八好时光FILLERS</title>
+    <url>https://www.rthk.hk/tv/dtt32/programme/18heartfeltvibesf</url>
+  </programme>
+  <programme start="20261223145400 +0800" stop="20261223150000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
@@ -451,7 +501,15 @@
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261223184000 +0800" stop="20261223190000 +0800" channel="tv32">
+  <programme start="20261223184000 +0800" stop="20261223185200 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261223185200 +0800" stop="20261223185800 +0800" channel="tv32">
+    <title lang="zh-Hans">十八好时光FILLERS</title>
+    <url>https://www.rthk.hk/tv/dtt32/programme/18heartfeltvibesf</url>
+  </programme>
+  <programme start="20261223185800 +0800" stop="20261223190000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
@@ -513,29 +571,23 @@
     <desc lang="zh-Hans">时事脉动 (英语)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
-  <programme start="20261223000000 +0800" stop="20261223000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223000000 +0800" stop="20261223001600 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 18</title>
   </programme>
-  <programme start="20261223000700 +0800" stop="20261223003700 +0800" channel="tv33">
-    <title lang="zh-Hans">中华民族</title>
+  <programme start="20261223001600 +0800" stop="20261223010400 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 19</title>
   </programme>
-  <programme start="20261223003700 +0800" stop="20261223010700 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261223010400 +0800" stop="20261223022800 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261223010700 +0800" stop="20261223012700 +0800" channel="tv33">
-    <title lang="zh-Hans">人口</title>
+  <programme start="20261223022800 +0800" stop="20261223025900 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261223012700 +0800" stop="20261223021300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
-  </programme>
-  <programme start="20261223021300 +0800" stop="20261223030000 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
-  </programme>
-  <programme start="20261223030000 +0800" stop="20261223034600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223025900 +0800" stop="20261223034600 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 17</title>
   </programme>
   <programme start="20261223034600 +0800" stop="20261223043200 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+    <title lang="zh-Hans">梦想城 18</title>
   </programme>
   <programme start="20261223043200 +0800" stop="20261223050000 +0800" channel="tv33">
     <title lang="zh-Hans">今日说法</title>
@@ -544,25 +596,25 @@
     <title lang="zh-Hans">新闻联播</title>
   </programme>
   <programme start="20261223053000 +0800" stop="20261223060000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261223060000 +0800" stop="20261223083200 +0800" channel="tv33">
+  <programme start="20261223060000 +0800" stop="20261223083000 +0800" channel="tv33">
     <title lang="zh-Hans">朝闻天下</title>
   </programme>
-  <programme start="20261223083200 +0800" stop="20261223091500 +0800" channel="tv33">
+  <programme start="20261223083000 +0800" stop="20261223091200 +0800" channel="tv33">
     <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261223091500 +0800" stop="20261223100100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223091200 +0800" stop="20261223095800 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 7</title>
   </programme>
-  <programme start="20261223100100 +0800" stop="20261223104700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223095800 +0800" stop="20261223104400 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 8</title>
   </programme>
-  <programme start="20261223104700 +0800" stop="20261223113300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223104400 +0800" stop="20261223113000 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 9</title>
   </programme>
-  <programme start="20261223113300 +0800" stop="20261223120000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261223113000 +0800" stop="20261223120000 +0800" channel="tv33">
+    <title lang="zh-Hans">寻古中国</title>
   </programme>
   <programme start="20261223120000 +0800" stop="20261223123200 +0800" channel="tv33">
     <title lang="zh-Hans">新闻30分</title>
@@ -570,53 +622,53 @@
   <programme start="20261223123200 +0800" stop="20261223130100 +0800" channel="tv33">
     <title lang="zh-Hans">今日说法</title>
   </programme>
-  <programme start="20261223130100 +0800" stop="20261223133300 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261223130100 +0800" stop="20261223134700 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 9</title>
   </programme>
-  <programme start="20261223133300 +0800" stop="20261223141900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223134700 +0800" stop="20261223143300 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 10</title>
   </programme>
-  <programme start="20261223141900 +0800" stop="20261223150500 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223143300 +0800" stop="20261223151900 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 11</title>
   </programme>
-  <programme start="20261223150500 +0800" stop="20261223155100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223151900 +0800" stop="20261223162200 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 12</title>
   </programme>
-  <programme start="20261223155100 +0800" stop="20261223163900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223162200 +0800" stop="20261223165200 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261223163900 +0800" stop="20261223170800 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261223165200 +0800" stop="20261223173600 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261223170800 +0800" stop="20261223190000 +0800" channel="tv33">
-    <title lang="zh-Hans">第一动画乐园</title>
+  <programme start="20261223173600 +0800" stop="20261223190000 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261223190000 +0800" stop="20261223193200 +0800" channel="tv33">
+  <programme start="20261223190000 +0800" stop="20261223193500 +0800" channel="tv33">
     <title lang="zh-Hans">新闻联播</title>
   </programme>
-  <programme start="20261223193200 +0800" stop="20261223194000 +0800" channel="tv33">
+  <programme start="20261223193500 +0800" stop="20261223194100 +0800" channel="tv33">
     <title lang="zh-Hans">天气预报</title>
   </programme>
-  <programme start="20261223194000 +0800" stop="20261223202600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223194100 +0800" stop="20261223200800 +0800" channel="tv33">
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261223202600 +0800" stop="20261223211400 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223200800 +0800" stop="20261223205800 +0800" channel="tv33">
+    <title lang="zh-Hans">尺牍情深——习近平书信里的故事</title>
   </programme>
-  <programme start="20261223211400 +0800" stop="20261223213100 +0800" channel="tv33">
+  <programme start="20261223205800 +0800" stop="20261223214400 +0800" channel="tv33">
+    <title lang="zh-Hans">家在澳门 9</title>
+  </programme>
+  <programme start="20261223214400 +0800" stop="20261223220000 +0800" channel="tv33">
     <title lang="zh-Hans">焦点访谈</title>
   </programme>
-  <programme start="20261223213100 +0800" stop="20261223220000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
-  </programme>
-  <programme start="20261223220000 +0800" stop="20261223223200 +0800" channel="tv33">
+  <programme start="20261223220000 +0800" stop="20261223224000 +0800" channel="tv33">
     <title lang="zh-Hans">晚间新闻</title>
   </programme>
-  <programme start="20261223223200 +0800" stop="20261223232000 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223224000 +0800" stop="20261223233200 +0800" channel="tv33">
+    <title lang="zh-Hans">左宗棠收复新疆</title>
   </programme>
-  <programme start="20261223232000 +0800" stop="20261224000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261223233200 +0800" stop="20261224001800 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 20</title>
   </programme>
   <programme start="20261223000000 +0800" stop="20261223005600 +0800" channel="tv34">
     <title lang="zh-Hans">传承（智慧篇）3</title>
@@ -1026,6 +1078,7 @@
   </programme>
   <programme start="20261224065000 +0800" stop="20261224070500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">伊斯云的太空梦（马来西亚）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261224070500 +0800" stop="20261224073000 +0800" channel="tv31">
@@ -1110,6 +1163,7 @@
   </programme>
   <programme start="20261224164500 +0800" stop="20261224170500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">时间就是金钱（日本）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261224170500 +0800" stop="20261224173000 +0800" channel="tv31">
@@ -1353,7 +1407,11 @@
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
-  <programme start="20261224150000 +0800" stop="20261224151000 +0800" channel="tv32">
+  <programme start="20261224150000 +0800" stop="20261224150700 +0800" channel="tv32">
+    <title lang="zh-Hans">新闻简报</title>
+    <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
+  </programme>
+  <programme start="20261224150700 +0800" stop="20261224151000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
@@ -1391,7 +1449,15 @@
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261224164000 +0800" stop="20261224170000 +0800" channel="tv32">
+  <programme start="20261224164000 +0800" stop="20261224164500 +0800" channel="tv32">
+    <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261224164500 +0800" stop="20261224165200 +0800" channel="tv32">
+    <title lang="zh-Hans">本地新闻</title>
+    <desc lang="zh-Hans">本地新闻</desc>
+  </programme>
+  <programme start="20261224165200 +0800" stop="20261224170000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
     <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
@@ -1449,10 +1515,12 @@
   </programme>
   <programme start="20261224200000 +0800" stop="20261224201500 +0800" channel="tv32">
     <title lang="zh-Hans">晚间新闻</title>
+    <desc lang="zh-Hans">晚间新闻</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/eveningnews_tv</url>
   </programme>
   <programme start="20261224201500 +0800" stop="20261224210000 +0800" channel="tv32">
     <title lang="zh-Hans">时事脉动</title>
+    <desc lang="zh-Hans">时事脉动 (英语)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
   <programme start="20261224210000 +0800" stop="20261224213000 +0800" channel="tv32">
@@ -1486,28 +1554,26 @@
   </programme>
   <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="tv32">
     <title lang="zh-Hans">时事脉动</title>
+    <desc lang="zh-Hans">时事脉动 (英语)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
-  <programme start="20261224000000 +0800" stop="20261224000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224000000 +0800" stop="20261224001800 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 20</title>
   </programme>
-  <programme start="20261224000700 +0800" stop="20261224003700 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261224001800 +0800" stop="20261224010600 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 21</title>
   </programme>
-  <programme start="20261224003700 +0800" stop="20261224012300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224010600 +0800" stop="20261224023000 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261224012300 +0800" stop="20261224021100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224023000 +0800" stop="20261224025900 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261224021100 +0800" stop="20261224030000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
-  </programme>
-  <programme start="20261224030000 +0800" stop="20261224034600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224025900 +0800" stop="20261224034600 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 19</title>
   </programme>
   <programme start="20261224034600 +0800" stop="20261224043200 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+    <title lang="zh-Hans">梦想城 20</title>
   </programme>
   <programme start="20261224043200 +0800" stop="20261224050000 +0800" channel="tv33">
     <title lang="zh-Hans">今日说法</title>
@@ -1516,25 +1582,25 @@
     <title lang="zh-Hans">新闻联播</title>
   </programme>
   <programme start="20261224053000 +0800" stop="20261224060000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261224060000 +0800" stop="20261224083200 +0800" channel="tv33">
+  <programme start="20261224060000 +0800" stop="20261224083000 +0800" channel="tv33">
     <title lang="zh-Hans">朝闻天下</title>
   </programme>
-  <programme start="20261224083200 +0800" stop="20261224091500 +0800" channel="tv33">
+  <programme start="20261224083000 +0800" stop="20261224091200 +0800" channel="tv33">
     <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261224091500 +0800" stop="20261224100100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224091200 +0800" stop="20261224095800 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 10</title>
   </programme>
-  <programme start="20261224100100 +0800" stop="20261224104700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224095800 +0800" stop="20261224104400 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 11</title>
   </programme>
-  <programme start="20261224104700 +0800" stop="20261224113300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224104400 +0800" stop="20261224113000 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 12</title>
   </programme>
-  <programme start="20261224113300 +0800" stop="20261224120000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="tv33">
+    <title lang="zh-Hans">寻古中国</title>
   </programme>
   <programme start="20261224120000 +0800" stop="20261224123200 +0800" channel="tv33">
     <title lang="zh-Hans">新闻30分</title>
@@ -1542,53 +1608,53 @@
   <programme start="20261224123200 +0800" stop="20261224130100 +0800" channel="tv33">
     <title lang="zh-Hans">今日说法</title>
   </programme>
-  <programme start="20261224130100 +0800" stop="20261224133300 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261224130100 +0800" stop="20261224134700 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 13</title>
   </programme>
-  <programme start="20261224133300 +0800" stop="20261224141900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224134700 +0800" stop="20261224143300 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 14</title>
   </programme>
-  <programme start="20261224141900 +0800" stop="20261224150500 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224143300 +0800" stop="20261224151900 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 15</title>
   </programme>
-  <programme start="20261224150500 +0800" stop="20261224155100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224151900 +0800" stop="20261224162200 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 16</title>
   </programme>
-  <programme start="20261224155100 +0800" stop="20261224163900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224162200 +0800" stop="20261224165200 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261224163900 +0800" stop="20261224170800 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261224165200 +0800" stop="20261224173600 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261224170800 +0800" stop="20261224190000 +0800" channel="tv33">
-    <title lang="zh-Hans">第一动画乐园</title>
+  <programme start="20261224173600 +0800" stop="20261224190000 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261224190000 +0800" stop="20261224193200 +0800" channel="tv33">
+  <programme start="20261224190000 +0800" stop="20261224193500 +0800" channel="tv33">
     <title lang="zh-Hans">新闻联播</title>
   </programme>
-  <programme start="20261224193200 +0800" stop="20261224194000 +0800" channel="tv33">
+  <programme start="20261224193500 +0800" stop="20261224194100 +0800" channel="tv33">
     <title lang="zh-Hans">天气预报</title>
   </programme>
-  <programme start="20261224194000 +0800" stop="20261224202600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224194100 +0800" stop="20261224200800 +0800" channel="tv33">
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261224202600 +0800" stop="20261224211400 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224200800 +0800" stop="20261224205800 +0800" channel="tv33">
+    <title lang="zh-Hans">尺牍情深——习近平书信里的故事</title>
   </programme>
-  <programme start="20261224211400 +0800" stop="20261224213100 +0800" channel="tv33">
+  <programme start="20261224205800 +0800" stop="20261224214400 +0800" channel="tv33">
+    <title lang="zh-Hans">家在澳门 10</title>
+  </programme>
+  <programme start="20261224214400 +0800" stop="20261224220000 +0800" channel="tv33">
     <title lang="zh-Hans">焦点访谈</title>
   </programme>
-  <programme start="20261224213100 +0800" stop="20261224220000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
-  </programme>
-  <programme start="20261224220000 +0800" stop="20261224223200 +0800" channel="tv33">
+  <programme start="20261224220000 +0800" stop="20261224224000 +0800" channel="tv33">
     <title lang="zh-Hans">晚间新闻</title>
   </programme>
-  <programme start="20261224223200 +0800" stop="20261224232000 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224224000 +0800" stop="20261224233200 +0800" channel="tv33">
+    <title lang="zh-Hans">左宗棠收复新疆</title>
   </programme>
-  <programme start="20261224232000 +0800" stop="20261225000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261224233200 +0800" stop="20261225001800 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 22</title>
   </programme>
   <programme start="20261224000000 +0800" stop="20261224005600 +0800" channel="tv34">
     <title lang="zh-Hans">传承（智慧篇）4</title>
@@ -1997,6 +2063,7 @@
   </programme>
   <programme start="20261225065000 +0800" stop="20261225070500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">时间就是金钱（日本）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261225070500 +0800" stop="20261225073000 +0800" channel="tv31">
@@ -2046,6 +2113,7 @@
   </programme>
   <programme start="20261225131000 +0800" stop="20261225140000 +0800" channel="tv31">
     <title lang="zh-Hans">精灵一点</title>
+    <desc lang="zh-Hans">精灵一点 12月25日</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/healthpedia_tv</url>
   </programme>
   <programme start="20261225140000 +0800" stop="20261225140500 +0800" channel="tv31">
@@ -2078,6 +2146,7 @@
   </programme>
   <programme start="20261225164500 +0800" stop="20261225170500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">三个愿望（泰国）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261225170500 +0800" stop="20261225173000 +0800" channel="tv31">
@@ -2151,6 +2220,7 @@
   </programme>
   <programme start="20261225000000 +0800" stop="20261225001000 +0800" channel="tv32">
     <title lang="zh-Hans">时事脉动</title>
+    <desc lang="zh-Hans">时事脉动 (英语)</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
   <programme start="20261225001000 +0800" stop="20261225003500 +0800" channel="tv32">
@@ -2172,8 +2242,13 @@
     <title lang="zh-Hans">凝聚香港</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/hkunited</url>
   </programme>
-  <programme start="20261225020000 +0800" stop="20261225073500 +0800" channel="tv32">
+  <programme start="20261225020000 +0800" stop="20261225024000 +0800" channel="tv32">
+    <title lang="zh-Hans">寰宇直播</title>
+    <desc lang="zh-Hans">寰宇直播</desc>
+  </programme>
+  <programme start="20261225024000 +0800" stop="20261225073500 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225073500 +0800" stop="20261225074000 +0800" channel="tv32">
     <title lang="zh-Hans">政正关你事</title>
@@ -2182,6 +2257,7 @@
   </programme>
   <programme start="20261225074000 +0800" stop="20261225080500 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225080500 +0800" stop="20261225100000 +0800" channel="tv32">
     <title lang="zh-Hans">千禧年代</title>
@@ -2190,6 +2266,7 @@
   </programme>
   <programme start="20261225100000 +0800" stop="20261225100500 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225100500 +0800" stop="20261225103000 +0800" channel="tv32">
     <title lang="zh-Hans">湾区全媒睇</title>
@@ -2198,6 +2275,7 @@
   </programme>
   <programme start="20261225103000 +0800" stop="20261225103500 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225103500 +0800" stop="20261225110000 +0800" channel="tv32">
     <title lang="zh-Hans">凝聚香港</title>
@@ -2207,8 +2285,14 @@
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225111000 +0800" stop="20261225113000 +0800" channel="tv32">
+  <programme start="20261225111000 +0800" stop="20261225112000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225112000 +0800" stop="20261225113000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">镶金兽首玛瑙杯</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225113000 +0800" stop="20261225114000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2216,13 +2300,20 @@
   </programme>
   <programme start="20261225114000 +0800" stop="20261225120000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225120000 +0800" stop="20261225121000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225121000 +0800" stop="20261225123000 +0800" channel="tv32">
+  <programme start="20261225121000 +0800" stop="20261225122000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225122000 +0800" stop="20261225123000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">莲鹤方壶</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225123000 +0800" stop="20261225124000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2230,13 +2321,20 @@
   </programme>
   <programme start="20261225124000 +0800" stop="20261225130000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225130000 +0800" stop="20261225130700 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225130700 +0800" stop="20261225133000 +0800" channel="tv32">
+  <programme start="20261225130700 +0800" stop="20261225132000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225132000 +0800" stop="20261225133000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">七孔骨笛</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225133000 +0800" stop="20261225133700 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2244,13 +2342,20 @@
   </programme>
   <programme start="20261225133700 +0800" stop="20261225140000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225140000 +0800" stop="20261225141000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225141000 +0800" stop="20261225143000 +0800" channel="tv32">
+  <programme start="20261225141000 +0800" stop="20261225142000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225142000 +0800" stop="20261225143000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">翔鹭纹铜鼓</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225143000 +0800" stop="20261225144000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2258,13 +2363,20 @@
   </programme>
   <programme start="20261225144000 +0800" stop="20261225150000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225150000 +0800" stop="20261225151000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225151000 +0800" stop="20261225153000 +0800" channel="tv32">
+  <programme start="20261225151000 +0800" stop="20261225152000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225152000 +0800" stop="20261225153000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">镶嵌绿松石兽面纹铜牌饰</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225153000 +0800" stop="20261225154000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2272,13 +2384,20 @@
   </programme>
   <programme start="20261225154000 +0800" stop="20261225160000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225160000 +0800" stop="20261225161000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225161000 +0800" stop="20261225163000 +0800" channel="tv32">
+  <programme start="20261225161000 +0800" stop="20261225162000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225162000 +0800" stop="20261225163000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">司马金龙墓石雕棺床</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225163000 +0800" stop="20261225164000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2286,13 +2405,20 @@
   </programme>
   <programme start="20261225164000 +0800" stop="20261225170000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225170000 +0800" stop="20261225171000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225171000 +0800" stop="20261225173000 +0800" channel="tv32">
+  <programme start="20261225171000 +0800" stop="20261225172000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225172000 +0800" stop="20261225173000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">青花萧何月下追韩信图梅瓶</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225173000 +0800" stop="20261225174000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2300,13 +2426,20 @@
   </programme>
   <programme start="20261225174000 +0800" stop="20261225180000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225180000 +0800" stop="20261225181000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/newshighlights</url>
   </programme>
-  <programme start="20261225181000 +0800" stop="20261225183000 +0800" channel="tv32">
+  <programme start="20261225181000 +0800" stop="20261225182000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
+  </programme>
+  <programme start="20261225182000 +0800" stop="20261225183000 +0800" channel="tv32">
+    <title lang="zh-Hans">国宝时刻</title>
+    <desc lang="zh-Hans">T形帛画</desc>
+    <url>https://www.rthk.hk/tv/dtt32/programme/shiningtreasuresofchina</url>
   </programme>
   <programme start="20261225183000 +0800" stop="20261225184000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻简报</title>
@@ -2314,6 +2447,7 @@
   </programme>
   <programme start="20261225184000 +0800" stop="20261225190000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
+    <desc lang="zh-Hans">生活．健康．资讯</desc>
   </programme>
   <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="tv32">
     <title lang="zh-Hans">新闻天地</title>
@@ -2335,6 +2469,7 @@
   </programme>
   <programme start="20261225210000 +0800" stop="20261225220000 +0800" channel="tv32">
     <title lang="zh-Hans">非凡香港</title>
+    <desc lang="zh-Hans">冬日好物节 | 园来无限@油街 | 圣约翰座堂 - 圣诞圣乐 | Merry Balloon Hong Kong 2026</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/vibranthongkong</url>
   </programme>
   <programme start="20261225220000 +0800" stop="20261225220500 +0800" channel="tv32">
@@ -2359,26 +2494,23 @@
     <title lang="zh-Hans">时事脉动</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
-  <programme start="20261225000000 +0800" stop="20261225000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225000000 +0800" stop="20261225001800 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 22</title>
   </programme>
-  <programme start="20261225000700 +0800" stop="20261225003700 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261225001800 +0800" stop="20261225010600 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 23</title>
   </programme>
-  <programme start="20261225003700 +0800" stop="20261225012300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225010600 +0800" stop="20261225023000 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261225012300 +0800" stop="20261225021100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225023000 +0800" stop="20261225025900 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261225021100 +0800" stop="20261225030000 +0800" channel="tv33">
-    <title lang="zh-Hans">人口</title>
-  </programme>
-  <programme start="20261225030000 +0800" stop="20261225034600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225025900 +0800" stop="20261225034600 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 21</title>
   </programme>
   <programme start="20261225034600 +0800" stop="20261225043200 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+    <title lang="zh-Hans">梦想城 22</title>
   </programme>
   <programme start="20261225043200 +0800" stop="20261225050000 +0800" channel="tv33">
     <title lang="zh-Hans">今日说法</title>
@@ -2387,25 +2519,25 @@
     <title lang="zh-Hans">新闻联播</title>
   </programme>
   <programme start="20261225053000 +0800" stop="20261225060000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261225060000 +0800" stop="20261225083200 +0800" channel="tv33">
+  <programme start="20261225060000 +0800" stop="20261225083000 +0800" channel="tv33">
     <title lang="zh-Hans">朝闻天下</title>
   </programme>
-  <programme start="20261225083200 +0800" stop="20261225091500 +0800" channel="tv33">
+  <programme start="20261225083000 +0800" stop="20261225091200 +0800" channel="tv33">
     <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261225091500 +0800" stop="20261225100100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225091200 +0800" stop="20261225095800 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 13</title>
   </programme>
-  <programme start="20261225100100 +0800" stop="20261225104700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225095800 +0800" stop="20261225104400 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 14</title>
   </programme>
-  <programme start="20261225104700 +0800" stop="20261225113300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225104400 +0800" stop="20261225113000 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 15</title>
   </programme>
-  <programme start="20261225113300 +0800" stop="20261225120000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261225113000 +0800" stop="20261225120000 +0800" channel="tv33">
+    <title lang="zh-Hans">寻古中国</title>
   </programme>
   <programme start="20261225120000 +0800" stop="20261225123200 +0800" channel="tv33">
     <title lang="zh-Hans">新闻30分</title>
@@ -2413,53 +2545,53 @@
   <programme start="20261225123200 +0800" stop="20261225130100 +0800" channel="tv33">
     <title lang="zh-Hans">今日说法</title>
   </programme>
-  <programme start="20261225130100 +0800" stop="20261225133300 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261225130100 +0800" stop="20261225134700 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 17</title>
   </programme>
-  <programme start="20261225133300 +0800" stop="20261225141900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225134700 +0800" stop="20261225143300 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 18</title>
   </programme>
-  <programme start="20261225141900 +0800" stop="20261225150500 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225143300 +0800" stop="20261225151900 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 19</title>
   </programme>
-  <programme start="20261225150500 +0800" stop="20261225155100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225151900 +0800" stop="20261225162200 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 20</title>
   </programme>
-  <programme start="20261225155100 +0800" stop="20261225163900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225162200 +0800" stop="20261225165200 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261225163900 +0800" stop="20261225170800 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261225165200 +0800" stop="20261225173600 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261225170800 +0800" stop="20261225190000 +0800" channel="tv33">
-    <title lang="zh-Hans">第一动画乐园</title>
+  <programme start="20261225173600 +0800" stop="20261225190000 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261225190000 +0800" stop="20261225193200 +0800" channel="tv33">
+  <programme start="20261225190000 +0800" stop="20261225193500 +0800" channel="tv33">
     <title lang="zh-Hans">新闻联播</title>
   </programme>
-  <programme start="20261225193200 +0800" stop="20261225194000 +0800" channel="tv33">
+  <programme start="20261225193500 +0800" stop="20261225194100 +0800" channel="tv33">
     <title lang="zh-Hans">天气预报</title>
   </programme>
-  <programme start="20261225194000 +0800" stop="20261225202600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225194100 +0800" stop="20261225200800 +0800" channel="tv33">
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261225202600 +0800" stop="20261225211400 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225200800 +0800" stop="20261225205800 +0800" channel="tv33">
+    <title lang="zh-Hans">尺牍情深——习近平书信里的故事</title>
   </programme>
-  <programme start="20261225211400 +0800" stop="20261225213100 +0800" channel="tv33">
+  <programme start="20261225205800 +0800" stop="20261225214400 +0800" channel="tv33">
+    <title lang="zh-Hans">家在澳门 11</title>
+  </programme>
+  <programme start="20261225214400 +0800" stop="20261225220000 +0800" channel="tv33">
     <title lang="zh-Hans">焦点访谈</title>
   </programme>
-  <programme start="20261225213100 +0800" stop="20261225220000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
-  </programme>
-  <programme start="20261225220000 +0800" stop="20261225223200 +0800" channel="tv33">
+  <programme start="20261225220000 +0800" stop="20261225224000 +0800" channel="tv33">
     <title lang="zh-Hans">晚间新闻</title>
   </programme>
-  <programme start="20261225223200 +0800" stop="20261225232000 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225224000 +0800" stop="20261225233300 +0800" channel="tv33">
+    <title lang="zh-Hans">左宗棠收复新疆</title>
   </programme>
-  <programme start="20261225232000 +0800" stop="20261226000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261225233300 +0800" stop="20261226001900 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 24</title>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225005600 +0800" channel="tv34">
     <title lang="zh-Hans">传承（智慧篇）5</title>
@@ -2866,6 +2998,7 @@
   </programme>
   <programme start="20261226065000 +0800" stop="20261226070500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">三个愿望（泰国）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261226070500 +0800" stop="20261226073000 +0800" channel="tv31">
@@ -2892,6 +3025,7 @@
   </programme>
   <programme start="20261226093000 +0800" stop="20261226102500 +0800" channel="tv31">
     <title lang="zh-Hans">非凡香港</title>
+    <desc lang="zh-Hans">冬日好物节 | 园来无限@油街 | 圣约翰座堂 - 圣诞圣乐 | Merry Balloon Hong Kong 2026</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/vibranthongkong</url>
   </programme>
   <programme start="20261226102500 +0800" stop="20261226105500 +0800" channel="tv31">
@@ -2961,6 +3095,7 @@
   </programme>
   <programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="tv31">
     <title lang="zh-Hans">体坛快闪</title>
+    <desc lang="zh-Hans">第41集： 单淳祺｜苏嘉希、文博聪</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/sportsexpress</url>
   </programme>
   <programme start="20261226190000 +0800" stop="20261226191500 +0800" channel="tv31">
@@ -3029,6 +3164,7 @@
   </programme>
   <programme start="20261226001000 +0800" stop="20261226010000 +0800" channel="tv32">
     <title lang="zh-Hans">非凡香港</title>
+    <desc lang="zh-Hans">冬日好物节 | 园来无限@油街 | 圣约翰座堂 - 圣诞圣乐 | Merry Balloon Hong Kong 2026</desc>
     <url>https://www.rthk.hk/tv/dtt32/programme/vibranthongkong</url>
   </programme>
   <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="tv32">
@@ -3238,26 +3374,23 @@
   <programme start="20261226233000 +0800" stop="20261227000000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
-  <programme start="20261226000000 +0800" stop="20261226000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226000000 +0800" stop="20261226001900 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 24</title>
   </programme>
-  <programme start="20261226000700 +0800" stop="20261226003700 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261226001900 +0800" stop="20261226010700 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 25</title>
   </programme>
-  <programme start="20261226003700 +0800" stop="20261226012300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226010700 +0800" stop="20261226023100 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261226012300 +0800" stop="20261226021100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226023100 +0800" stop="20261226025900 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261226021100 +0800" stop="20261226030000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
-  </programme>
-  <programme start="20261226030000 +0800" stop="20261226034600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226025900 +0800" stop="20261226034600 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 23</title>
   </programme>
   <programme start="20261226034600 +0800" stop="20261226043200 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+    <title lang="zh-Hans">梦想城 24</title>
   </programme>
   <programme start="20261226043200 +0800" stop="20261226050000 +0800" channel="tv33">
     <title lang="zh-Hans">今日说法</title>
@@ -3266,79 +3399,76 @@
     <title lang="zh-Hans">新闻联播</title>
   </programme>
   <programme start="20261226053000 +0800" stop="20261226060000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261226060000 +0800" stop="20261226083200 +0800" channel="tv33">
+  <programme start="20261226060000 +0800" stop="20261226083000 +0800" channel="tv33">
     <title lang="zh-Hans">朝闻天下</title>
   </programme>
-  <programme start="20261226083200 +0800" stop="20261226091500 +0800" channel="tv33">
+  <programme start="20261226083000 +0800" stop="20261226091200 +0800" channel="tv33">
     <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261226091500 +0800" stop="20261226100100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226091200 +0800" stop="20261226095800 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 16</title>
   </programme>
-  <programme start="20261226100100 +0800" stop="20261226104700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226095800 +0800" stop="20261226104400 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 17</title>
   </programme>
-  <programme start="20261226104700 +0800" stop="20261226113300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226104400 +0800" stop="20261226113000 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 18</title>
   </programme>
-  <programme start="20261226113300 +0800" stop="20261226120000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="tv33">
+    <title lang="zh-Hans">寻古中国</title>
   </programme>
   <programme start="20261226120000 +0800" stop="20261226123200 +0800" channel="tv33">
     <title lang="zh-Hans">新闻30分</title>
   </programme>
-  <programme start="20261226123200 +0800" stop="20261226130100 +0800" channel="tv33">
-    <title lang="zh-Hans">今日说法</title>
+  <programme start="20261226123200 +0800" stop="20261226130300 +0800" channel="tv33">
+    <title lang="zh-Hans">绿水青山中国答卷</title>
   </programme>
-  <programme start="20261226130100 +0800" stop="20261226133300 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261226130300 +0800" stop="20261226134900 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 21</title>
   </programme>
-  <programme start="20261226133300 +0800" stop="20261226141900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226134900 +0800" stop="20261226143600 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 22</title>
   </programme>
-  <programme start="20261226141900 +0800" stop="20261226150500 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226143600 +0800" stop="20261226152200 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 23</title>
   </programme>
-  <programme start="20261226150500 +0800" stop="20261226155100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226152200 +0800" stop="20261226162200 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 24</title>
   </programme>
-  <programme start="20261226155100 +0800" stop="20261226163900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226162200 +0800" stop="20261226165200 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261226163900 +0800" stop="20261226170800 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261226165200 +0800" stop="20261226173600 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261226170800 +0800" stop="20261226180800 +0800" channel="tv33">
-    <title lang="zh-Hans">第一动画乐园</title>
+  <programme start="20261226173600 +0800" stop="20261226190000 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261226180800 +0800" stop="20261226190000 +0800" channel="tv33">
-    <title lang="zh-Hans">国际艺苑</title>
-  </programme>
-  <programme start="20261226190000 +0800" stop="20261226193200 +0800" channel="tv33">
+  <programme start="20261226190000 +0800" stop="20261226193500 +0800" channel="tv33">
     <title lang="zh-Hans">新闻联播</title>
   </programme>
-  <programme start="20261226193200 +0800" stop="20261226194000 +0800" channel="tv33">
+  <programme start="20261226193500 +0800" stop="20261226194100 +0800" channel="tv33">
     <title lang="zh-Hans">天气预报</title>
   </programme>
-  <programme start="20261226194000 +0800" stop="20261226202800 +0800" channel="tv33">
-    <title lang="zh-Hans">特别节目</title>
+  <programme start="20261226194100 +0800" stop="20261226200800 +0800" channel="tv33">
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261226202800 +0800" stop="20261226211800 +0800" channel="tv33">
-    <title lang="zh-Hans">特别节目</title>
+  <programme start="20261226200800 +0800" stop="20261226214300 +0800" channel="tv33">
+    <title lang="zh-Hans">山水间的家</title>
   </programme>
-  <programme start="20261226211800 +0800" stop="20261226220000 +0800" channel="tv33">
+  <programme start="20261226214300 +0800" stop="20261226220000 +0800" channel="tv33">
     <title lang="zh-Hans">焦点访谈</title>
   </programme>
-  <programme start="20261226220000 +0800" stop="20261226223200 +0800" channel="tv33">
+  <programme start="20261226220000 +0800" stop="20261226224000 +0800" channel="tv33">
     <title lang="zh-Hans">晚间新闻</title>
   </programme>
-  <programme start="20261226223200 +0800" stop="20261226232000 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226224000 +0800" stop="20261226233400 +0800" channel="tv33">
+    <title lang="zh-Hans">左宗棠收复新疆</title>
   </programme>
-  <programme start="20261226232000 +0800" stop="20261227000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261226233400 +0800" stop="20261227002000 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 26</title>
   </programme>
   <programme start="20261226000000 +0800" stop="20261226005600 +0800" channel="tv34">
     <title lang="zh-Hans">传承（智慧篇）6</title>
@@ -3425,7 +3555,7 @@
     <title lang="zh-Hans">频道导视(英)</title>
   </programme>
   <programme start="20261226093000 +0800" stop="20261226095700 +0800" channel="tv34">
-    <title lang="zh-Hans">某原创短片/心有所医4/好奇心杂货铺1</title>
+    <title lang="zh-Hans">邂逅东西：青铜里的文明密码/声声不息</title>
   </programme>
   <programme start="20261226095700 +0800" stop="20261226100000 +0800" channel="tv34">
     <title lang="zh-Hans">频道导视(英)</title>
@@ -3479,7 +3609,7 @@
     <title lang="zh-Hans">频道导视(英)</title>
   </programme>
   <programme start="20261226153000 +0800" stop="20261226155700 +0800" channel="tv34">
-    <title lang="zh-Hans">某原创短片/心有所医4/好奇心杂货铺1</title>
+    <title lang="zh-Hans">邂逅东西：青铜里的文明密码/声声不息</title>
   </programme>
   <programme start="20261226155700 +0800" stop="20261226160000 +0800" channel="tv34">
     <title lang="zh-Hans">频道导视(英)</title>
@@ -3533,7 +3663,7 @@
     <title lang="zh-Hans">频道导视(英)</title>
   </programme>
   <programme start="20261226213000 +0800" stop="20261226215700 +0800" channel="tv34">
-    <title lang="zh-Hans">某原创短片/心有所医4/好奇心杂货铺1</title>
+    <title lang="zh-Hans">邂逅东西：青铜里的文明密码/声声不息</title>
   </programme>
   <programme start="20261226215700 +0800" stop="20261226220000 +0800" channel="tv34">
     <title lang="zh-Hans">频道导视(英)</title>
@@ -3688,6 +3818,7 @@
   </programme>
   <programme start="20261227010000 +0800" stop="20261227013000 +0800" channel="tv31">
     <title lang="zh-Hans">体坛快闪</title>
+    <desc lang="zh-Hans">第41集： 单淳祺｜苏嘉希、文博聪</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/sportsexpress</url>
   </programme>
   <programme start="20261227013000 +0800" stop="20261227020000 +0800" channel="tv31">
@@ -3820,6 +3951,7 @@
   </programme>
   <programme start="20261227150000 +0800" stop="20261227153000 +0800" channel="tv31">
     <title lang="zh-Hans">体坛快闪</title>
+    <desc lang="zh-Hans">第41集： 单淳祺｜苏嘉希、文博聪</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/sportsexpress</url>
   </programme>
   <programme start="20261227153000 +0800" stop="20261227171000 +0800" channel="tv31">
@@ -4102,110 +4234,98 @@
   <programme start="20261227233000 +0800" stop="20261228000000 +0800" channel="tv32">
     <title lang="zh-Hans">生活．健康．资讯</title>
   </programme>
-  <programme start="20261227000000 +0800" stop="20261227000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227000000 +0800" stop="20261227002000 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 26</title>
   </programme>
-  <programme start="20261227000700 +0800" stop="20261227003700 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261227002000 +0800" stop="20261227010800 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 27</title>
   </programme>
-  <programme start="20261227003700 +0800" stop="20261227012300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227010800 +0800" stop="20261227025700 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261227012300 +0800" stop="20261227021100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227025700 +0800" stop="20261227034400 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 25</title>
   </programme>
-  <programme start="20261227021100 +0800" stop="20261227030000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261227034400 +0800" stop="20261227043000 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 26</title>
   </programme>
-  <programme start="20261227030000 +0800" stop="20261227034600 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
-  </programme>
-  <programme start="20261227034600 +0800" stop="20261227043200 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
-  </programme>
-  <programme start="20261227043200 +0800" stop="20261227050000 +0800" channel="tv33">
-    <title lang="zh-Hans">今日说法</title>
+  <programme start="20261227043000 +0800" stop="20261227050000 +0800" channel="tv33">
+    <title lang="zh-Hans">本草流芳</title>
   </programme>
   <programme start="20261227050000 +0800" stop="20261227053000 +0800" channel="tv33">
     <title lang="zh-Hans">新闻联播</title>
   </programme>
   <programme start="20261227053000 +0800" stop="20261227060000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261227060000 +0800" stop="20261227083200 +0800" channel="tv33">
+  <programme start="20261227060000 +0800" stop="20261227083000 +0800" channel="tv33">
     <title lang="zh-Hans">朝闻天下</title>
   </programme>
-  <programme start="20261227083200 +0800" stop="20261227091500 +0800" channel="tv33">
+  <programme start="20261227083000 +0800" stop="20261227091200 +0800" channel="tv33">
     <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261227091500 +0800" stop="20261227100100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227091200 +0800" stop="20261227095800 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 19</title>
   </programme>
-  <programme start="20261227100100 +0800" stop="20261227104700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227095800 +0800" stop="20261227104400 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 20</title>
   </programme>
-  <programme start="20261227104700 +0800" stop="20261227113300 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227104400 +0800" stop="20261227113000 +0800" channel="tv33">
+    <title lang="zh-Hans">米良与麦青 21</title>
   </programme>
-  <programme start="20261227113300 +0800" stop="20261227120000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261227113000 +0800" stop="20261227120000 +0800" channel="tv33">
+    <title lang="zh-Hans">寻古中国</title>
   </programme>
   <programme start="20261227120000 +0800" stop="20261227123200 +0800" channel="tv33">
     <title lang="zh-Hans">新闻30分</title>
   </programme>
-  <programme start="20261227123200 +0800" stop="20261227130100 +0800" channel="tv33">
-    <title lang="zh-Hans">今日说法</title>
+  <programme start="20261227123200 +0800" stop="20261227130300 +0800" channel="tv33">
+    <title lang="zh-Hans">绿水青山中国答卷</title>
   </programme>
-  <programme start="20261227130100 +0800" stop="20261227133300 +0800" channel="tv33">
-    <title lang="zh-Hans">动物世界</title>
+  <programme start="20261227130300 +0800" stop="20261227134900 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 25</title>
   </programme>
-  <programme start="20261227133300 +0800" stop="20261227141900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227134900 +0800" stop="20261227143600 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 26</title>
   </programme>
-  <programme start="20261227141900 +0800" stop="20261227150500 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227143600 +0800" stop="20261227152200 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 27</title>
   </programme>
-  <programme start="20261227150500 +0800" stop="20261227155100 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227152200 +0800" stop="20261227162200 +0800" channel="tv33">
+    <title lang="zh-Hans">重器 28</title>
   </programme>
-  <programme start="20261227155100 +0800" stop="20261227163900 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227162200 +0800" stop="20261227165200 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
   </programme>
-  <programme start="20261227163900 +0800" stop="20261227170800 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
+  <programme start="20261227165200 +0800" stop="20261227173600 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
   </programme>
-  <programme start="20261227170800 +0800" stop="20261227180800 +0800" channel="tv33">
-    <title lang="zh-Hans">第一动画乐园</title>
+  <programme start="20261227173600 +0800" stop="20261227190000 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
   </programme>
-  <programme start="20261227180800 +0800" stop="20261227190000 +0800" channel="tv33">
-    <title lang="zh-Hans">正大综艺·动物来啦</title>
-  </programme>
-  <programme start="20261227190000 +0800" stop="20261227193100 +0800" channel="tv33">
+  <programme start="20261227190000 +0800" stop="20261227193500 +0800" channel="tv33">
     <title lang="zh-Hans">新闻联播</title>
   </programme>
-  <programme start="20261227193100 +0800" stop="20261227193900 +0800" channel="tv33">
+  <programme start="20261227193500 +0800" stop="20261227194100 +0800" channel="tv33">
     <title lang="zh-Hans">天气预报</title>
   </programme>
-  <programme start="20261227193900 +0800" stop="20261227202400 +0800" channel="tv33">
-    <title lang="zh-Hans">特别节目</title>
+  <programme start="20261227194100 +0800" stop="20261227200800 +0800" channel="tv33">
+    <title lang="zh-Hans">国家记忆</title>
   </programme>
-  <programme start="20261227202400 +0800" stop="20261227211600 +0800" channel="tv33">
-    <title lang="zh-Hans">特别节目</title>
+  <programme start="20261227200800 +0800" stop="20261227214300 +0800" channel="tv33">
+    <title lang="zh-Hans">金石探文明</title>
   </programme>
-  <programme start="20261227211600 +0800" stop="20261227213300 +0800" channel="tv33">
+  <programme start="20261227214300 +0800" stop="20261227220000 +0800" channel="tv33">
     <title lang="zh-Hans">焦点访谈</title>
-  </programme>
-  <programme start="20261227213300 +0800" stop="20261227220000 +0800" channel="tv33">
-    <title lang="zh-Hans">人与自然</title>
   </programme>
   <programme start="20261227220000 +0800" stop="20261227223200 +0800" channel="tv33">
     <title lang="zh-Hans">晚间新闻</title>
   </programme>
-  <programme start="20261227223200 +0800" stop="20261227232000 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227223200 +0800" stop="20261227231800 +0800" channel="tv33">
+    <title lang="zh-Hans">开讲啦</title>
   </programme>
-  <programme start="20261227232000 +0800" stop="20261228000700 +0800" channel="tv33">
-    <title lang="zh-Hans">电视剧</title>
+  <programme start="20261227231800 +0800" stop="20261228000400 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 28</title>
   </programme>
   <programme start="20261227000000 +0800" stop="20261227005600 +0800" channel="tv34">
     <title lang="zh-Hans">卓舞少年</title>
@@ -4238,7 +4358,7 @@
     <title lang="zh-Hans">频道导视(英)</title>
   </programme>
   <programme start="20261227033000 +0800" stop="20261227035700 +0800" channel="tv34">
-    <title lang="zh-Hans">某原创短片/心有所医4/好奇心杂货铺1</title>
+    <title lang="zh-Hans">邂逅东西：青铜里的文明密码/声声不息</title>
   </programme>
   <programme start="20261227035700 +0800" stop="20261227040000 +0800" channel="tv34">
     <title lang="zh-Hans">频道导视(英)</title>
@@ -4593,25 +4713,24 @@
     <title lang="zh-Hans">政正关你事</title>
     <url>https://www.rthk.hk/tv/dtt31/programme/governmentandyou</url>
   </programme>
-  <programme start="20261228140500 +0800" stop="20261228145000 +0800" channel="tv31">
+  <programme start="20261228140500 +0800" stop="20261228145500 +0800" channel="tv31">
     <title lang="zh-Hans">滤镜</title>
     <desc lang="zh-Hans">第二集：苏橙橙变身美女苏渺</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/filter</url>
   </programme>
-  <programme start="20261228145000 +0800" stop="20261228153500 +0800" channel="tv31">
+  <programme start="20261228145500 +0800" stop="20261228155000 +0800" channel="tv31">
     <title lang="zh-Hans">滤镜</title>
     <desc lang="zh-Hans">第三集：苏橙橙一人分饰两角</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/filter</url>
   </programme>
-  <programme start="20261228153500 +0800" stop="20261228160500 +0800" channel="tv31">
+  <programme start="20261228155000 +0800" stop="20261228162000 +0800" channel="tv31">
     <title lang="zh-Hans">湾区全媒睇</title>
     <desc lang="zh-Hans">第一千三百二十集</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/gbalifestyle</url>
   </programme>
-  <programme start="20261228160500 +0800" stop="20261228163000 +0800" channel="tv31">
-    <title lang="zh-Hans">港乐 • 讲乐</title>
-    <desc lang="zh-Hans">第170集：不朽梅艳芳</desc>
-    <url>https://www.rthk.hk/tv/dtt31/programme/cantopoppower</url>
+  <programme start="20261228162000 +0800" stop="20261228163000 +0800" channel="tv31">
+    <title lang="zh-Hans">教育建言</title>
+    <url>https://www.rthk.hk/tv/dtt31/programme/educationalinsights</url>
   </programme>
   <programme start="20261228163000 +0800" stop="20261228164500 +0800" channel="tv31">
     <title lang="zh-Hans">BobieLand</title>
@@ -4619,6 +4738,7 @@
   </programme>
   <programme start="20261228164500 +0800" stop="20261228170500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">假面惊魂（日本）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261228170500 +0800" stop="20261228173000 +0800" channel="tv31">
@@ -4875,6 +4995,456 @@
     <title lang="zh-Hans">时事脉动</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228000400 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 28</title>
+  </programme>
+  <programme start="20261228000400 +0800" stop="20261228005200 +0800" channel="tv33">
+    <title lang="zh-Hans">驻站 29</title>
+  </programme>
+  <programme start="20261228005200 +0800" stop="20261228021600 +0800" channel="tv33">
+    <title lang="zh-Hans">中国中医药大会</title>
+  </programme>
+  <programme start="20261228021600 +0800" stop="20261228025700 +0800" channel="tv33">
+    <title lang="zh-Hans">门楣之上</title>
+  </programme>
+  <programme start="20261228025700 +0800" stop="20261228034400 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 27</title>
+  </programme>
+  <programme start="20261228034400 +0800" stop="20261228034600 +0800" channel="tv33">
+    <title lang="zh-Hans">梦想城 28</title>
+  </programme>
+  <programme start="20261228034600 +0800" stop="20261228043200 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228043200 +0800" stop="20261228050000 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261228050000 +0800" stop="20261228053000 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261228053000 +0800" stop="20261228060000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261228060000 +0800" stop="20261228083200 +0800" channel="tv33">
+    <title lang="zh-Hans">朝闻天下</title>
+  </programme>
+  <programme start="20261228083200 +0800" stop="20261228091500 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
+  </programme>
+  <programme start="20261228091500 +0800" stop="20261228100100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228100100 +0800" stop="20261228104700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228104700 +0800" stop="20261228113300 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228113300 +0800" stop="20261228120000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261228120000 +0800" stop="20261228123200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻30分</title>
+  </programme>
+  <programme start="20261228123200 +0800" stop="20261228130100 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261228130100 +0800" stop="20261228133300 +0800" channel="tv33">
+    <title lang="zh-Hans">动物世界</title>
+  </programme>
+  <programme start="20261228133300 +0800" stop="20261228141900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228141900 +0800" stop="20261228150500 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228150500 +0800" stop="20261228155100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228155100 +0800" stop="20261228163900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228163900 +0800" stop="20261228170800 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261228170800 +0800" stop="20261228190000 +0800" channel="tv33">
+    <title lang="zh-Hans">第一动画乐园</title>
+  </programme>
+  <programme start="20261228190000 +0800" stop="20261228193200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261228193200 +0800" stop="20261228194000 +0800" channel="tv33">
+    <title lang="zh-Hans">天气预报</title>
+  </programme>
+  <programme start="20261228194000 +0800" stop="20261228202600 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228202600 +0800" stop="20261228211400 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228211400 +0800" stop="20261228213100 +0800" channel="tv33">
+    <title lang="zh-Hans">焦点访谈</title>
+  </programme>
+  <programme start="20261228213100 +0800" stop="20261228220000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261228220000 +0800" stop="20261228223200 +0800" channel="tv33">
+    <title lang="zh-Hans">晚间新闻</title>
+  </programme>
+  <programme start="20261228223200 +0800" stop="20261228231800 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228231800 +0800" stop="20261229000500 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228005600 +0800" channel="tv34">
+    <title lang="zh-Hans">有个学校叫南开3</title>
+  </programme>
+  <programme start="20261228005600 +0800" stop="20261228010000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228010000 +0800" stop="20261228015600 +0800" channel="tv34">
+    <title lang="zh-Hans">有个学校叫南开4</title>
+  </programme>
+  <programme start="20261228015600 +0800" stop="20261228020000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228020000 +0800" stop="20261228025600 +0800" channel="tv34">
+    <title lang="zh-Hans">有个学校叫南开5</title>
+  </programme>
+  <programme start="20261228025600 +0800" stop="20261228030000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228030000 +0800" stop="20261228035600 +0800" channel="tv34">
+    <title lang="zh-Hans">有个学校叫南开6</title>
+  </programme>
+  <programme start="20261228035600 +0800" stop="20261228040000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228040000 +0800" stop="20261228045600 +0800" channel="tv34">
+    <title lang="zh-Hans">城市二十四小时 ·武汉</title>
+  </programme>
+  <programme start="20261228045600 +0800" stop="20261228050000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228050000 +0800" stop="20261228052700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季4</title>
+  </programme>
+  <programme start="20261228052700 +0800" stop="20261228053000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228053000 +0800" stop="20261228055700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡1</title>
+  </programme>
+  <programme start="20261228055700 +0800" stop="20261228060000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228060000 +0800" stop="20261228065600 +0800" channel="tv34">
+    <title lang="zh-Hans">塔里木河1</title>
+  </programme>
+  <programme start="20261228065600 +0800" stop="20261228070000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228070000 +0800" stop="20261228072700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季3</title>
+  </programme>
+  <programme start="20261228072700 +0800" stop="20261228073000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228073000 +0800" stop="20261228075700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青1/2</title>
+  </programme>
+  <programme start="20261228075700 +0800" stop="20261228080000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228080000 +0800" stop="20261228085600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季5</title>
+  </programme>
+  <programme start="20261228085600 +0800" stop="20261228090000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228090000 +0800" stop="20261228092700 +0800" channel="tv34">
+    <title lang="zh-Hans">新青年第十二季6</title>
+  </programme>
+  <programme start="20261228092700 +0800" stop="20261228093000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228093000 +0800" stop="20261228095700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝1</title>
+  </programme>
+  <programme start="20261228095700 +0800" stop="20261228100000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228100000 +0800" stop="20261228105600 +0800" channel="tv34">
+    <title lang="zh-Hans">城市二十四小时 ·武汉</title>
+  </programme>
+  <programme start="20261228105600 +0800" stop="20261228110000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228110000 +0800" stop="20261228112700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季4</title>
+  </programme>
+  <programme start="20261228112700 +0800" stop="20261228113000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228113000 +0800" stop="20261228115700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡1</title>
+  </programme>
+  <programme start="20261228115700 +0800" stop="20261228120000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228120000 +0800" stop="20261228125600 +0800" channel="tv34">
+    <title lang="zh-Hans">塔里木河1</title>
+  </programme>
+  <programme start="20261228125600 +0800" stop="20261228130000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228130000 +0800" stop="20261228132700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季3</title>
+  </programme>
+  <programme start="20261228132700 +0800" stop="20261228133000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228133000 +0800" stop="20261228135700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青1/2</title>
+  </programme>
+  <programme start="20261228135700 +0800" stop="20261228140000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228140000 +0800" stop="20261228145600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季5</title>
+  </programme>
+  <programme start="20261228145600 +0800" stop="20261228150000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228150000 +0800" stop="20261228152700 +0800" channel="tv34">
+    <title lang="zh-Hans">新青年第十二季6</title>
+  </programme>
+  <programme start="20261228152700 +0800" stop="20261228153000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228153000 +0800" stop="20261228155700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝1</title>
+  </programme>
+  <programme start="20261228155700 +0800" stop="20261228160000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228160000 +0800" stop="20261228165600 +0800" channel="tv34">
+    <title lang="zh-Hans">城市二十四小时 ·武汉</title>
+  </programme>
+  <programme start="20261228165600 +0800" stop="20261228170000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228170000 +0800" stop="20261228172700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季4</title>
+  </programme>
+  <programme start="20261228172700 +0800" stop="20261228173000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228173000 +0800" stop="20261228175700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡1</title>
+  </programme>
+  <programme start="20261228175700 +0800" stop="20261228180000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228180000 +0800" stop="20261228185600 +0800" channel="tv34">
+    <title lang="zh-Hans">塔里木河1</title>
+  </programme>
+  <programme start="20261228185600 +0800" stop="20261228190000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228190000 +0800" stop="20261228192700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季3</title>
+  </programme>
+  <programme start="20261228192700 +0800" stop="20261228193000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228193000 +0800" stop="20261228195700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青1/2</title>
+  </programme>
+  <programme start="20261228195700 +0800" stop="20261228200000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228200000 +0800" stop="20261228205600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季5</title>
+  </programme>
+  <programme start="20261228205600 +0800" stop="20261228210000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228210000 +0800" stop="20261228212700 +0800" channel="tv34">
+    <title lang="zh-Hans">新青年第十二季6</title>
+  </programme>
+  <programme start="20261228212700 +0800" stop="20261228213000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228213000 +0800" stop="20261228215700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝1</title>
+  </programme>
+  <programme start="20261228215700 +0800" stop="20261228220000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228220000 +0800" stop="20261228225600 +0800" channel="tv34">
+    <title lang="zh-Hans">城市二十四小时 ·武汉</title>
+  </programme>
+  <programme start="20261228225600 +0800" stop="20261228230000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228230000 +0800" stop="20261228232700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季4</title>
+  </programme>
+  <programme start="20261228232700 +0800" stop="20261228233000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228233000 +0800" stop="20261228235700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡1</title>
+  </programme>
+  <programme start="20261228235700 +0800" stop="20261229000000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228003000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228003000 +0800" stop="20261228010000 +0800" channel="tv35">
+    <title lang="zh-Hans">Razor</title>
+  </programme>
+  <programme start="20261228010000 +0800" stop="20261228013000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261228013000 +0800" stop="20261228020000 +0800" channel="tv35">
+    <title lang="zh-Hans">Faces of Africa</title>
+  </programme>
+  <programme start="20261228020000 +0800" stop="20261228023000 +0800" channel="tv35">
+    <title lang="zh-Hans">Razor</title>
+  </programme>
+  <programme start="20261228023000 +0800" stop="20261228030000 +0800" channel="tv35">
+    <title lang="zh-Hans">Talk Africa</title>
+  </programme>
+  <programme start="20261228030000 +0800" stop="20261228033000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228033000 +0800" stop="20261228040000 +0800" channel="tv35">
+    <title lang="zh-Hans">Inheritors</title>
+  </programme>
+  <programme start="20261228040000 +0800" stop="20261228043000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228043000 +0800" stop="20261228050000 +0800" channel="tv35">
+    <title lang="zh-Hans">Travelogue</title>
+  </programme>
+  <programme start="20261228050000 +0800" stop="20261228053000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228053000 +0800" stop="20261228060000 +0800" channel="tv35">
+    <title lang="zh-Hans">Assignment Asia</title>
+  </programme>
+  <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="tv35">
+    <title lang="zh-Hans">Americas Now</title>
+  </programme>
+  <programme start="20261228070000 +0800" stop="20261228073000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228073000 +0800" stop="20261228080000 +0800" channel="tv35">
+    <title lang="zh-Hans">Faces of Africa</title>
+  </programme>
+  <programme start="20261228080000 +0800" stop="20261228083000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228083000 +0800" stop="20261228090000 +0800" channel="tv35">
+    <title lang="zh-Hans">Inheritors</title>
+  </programme>
+  <programme start="20261228090000 +0800" stop="20261228093000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228093000 +0800" stop="20261228100000 +0800" channel="tv35">
+    <title lang="zh-Hans">Razor</title>
+  </programme>
+  <programme start="20261228100000 +0800" stop="20261228103000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228103000 +0800" stop="20261228110000 +0800" channel="tv35">
+    <title lang="zh-Hans">Travelogue</title>
+  </programme>
+  <programme start="20261228110000 +0800" stop="20261228111500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228111500 +0800" stop="20261228113000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261228113000 +0800" stop="20261228120000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Point with Liu Xin</title>
+  </programme>
+  <programme start="20261228120000 +0800" stop="20261228130000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Watch</title>
+  </programme>
+  <programme start="20261228130000 +0800" stop="20261228131500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228131500 +0800" stop="20261228133000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261228133000 +0800" stop="20261228140000 +0800" channel="tv35">
+    <title lang="zh-Hans">Rediscovering China</title>
+  </programme>
+  <programme start="20261228140000 +0800" stop="20261228143000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228143000 +0800" stop="20261228150000 +0800" channel="tv35">
+    <title lang="zh-Hans">Razor</title>
+  </programme>
+  <programme start="20261228150000 +0800" stop="20261228153000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228153000 +0800" stop="20261228160000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261228160000 +0800" stop="20261228161500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228161500 +0800" stop="20261228170000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261228170000 +0800" stop="20261228173000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228173000 +0800" stop="20261228180000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
+  </programme>
+  <programme start="20261228180000 +0800" stop="20261228181500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228181500 +0800" stop="20261228190000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261228190000 +0800" stop="20261228193000 +0800" channel="tv35">
+    <title lang="zh-Hans">Asia Today</title>
+  </programme>
+  <programme start="20261228193000 +0800" stop="20261228200000 +0800" channel="tv35">
+    <title lang="zh-Hans">Dialogue</title>
+  </programme>
+  <programme start="20261228200000 +0800" stop="20261228201500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228201500 +0800" stop="20261228210000 +0800" channel="tv35">
+    <title lang="zh-Hans">China 24</title>
+  </programme>
+  <programme start="20261228210000 +0800" stop="20261228213000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261228213000 +0800" stop="20261228220000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Point with Liu Xin</title>
+  </programme>
+  <programme start="20261228220000 +0800" stop="20261228223000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228223000 +0800" stop="20261228230000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261228230000 +0800" stop="20261228233000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261228233000 +0800" stop="20261229000000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
+  </programme>
   <programme start="20261229000000 +0800" stop="20261229003000 +0800" channel="tv31">
     <title lang="zh-Hans">湾区全媒睇</title>
     <desc lang="zh-Hans">第一千三百二十一集</desc>
@@ -4933,6 +5503,7 @@
   </programme>
   <programme start="20261229065000 +0800" stop="20261229070500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">假面惊魂（日本）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261229070500 +0800" stop="20261229073000 +0800" channel="tv31">
@@ -5014,6 +5585,7 @@
   </programme>
   <programme start="20261229164500 +0800" stop="20261229170500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">升级大作战（缅甸）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261229170500 +0800" stop="20261229173000 +0800" channel="tv31">
@@ -5287,6 +5859,459 @@
     <title lang="zh-Hans">时事脉动</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
+  <programme start="20261229000000 +0800" stop="20261229000500 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229000500 +0800" stop="20261229003700 +0800" channel="tv33">
+    <title lang="zh-Hans">动物世界</title>
+  </programme>
+  <programme start="20261229003700 +0800" stop="20261229012300 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229012300 +0800" stop="20261229021100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229021100 +0800" stop="20261229030000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261229030000 +0800" stop="20261229034600 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229034600 +0800" stop="20261229043200 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229043200 +0800" stop="20261229050000 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261229050000 +0800" stop="20261229053000 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261229053000 +0800" stop="20261229060000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261229060000 +0800" stop="20261229083200 +0800" channel="tv33">
+    <title lang="zh-Hans">朝闻天下</title>
+  </programme>
+  <programme start="20261229083200 +0800" stop="20261229091500 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
+  </programme>
+  <programme start="20261229091500 +0800" stop="20261229100100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229100100 +0800" stop="20261229104700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229104700 +0800" stop="20261229113300 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229113300 +0800" stop="20261229120000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261229120000 +0800" stop="20261229123200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻30分</title>
+  </programme>
+  <programme start="20261229123200 +0800" stop="20261229130100 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261229130100 +0800" stop="20261229133300 +0800" channel="tv33">
+    <title lang="zh-Hans">动物世界</title>
+  </programme>
+  <programme start="20261229133300 +0800" stop="20261229141900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229141900 +0800" stop="20261229150500 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229150500 +0800" stop="20261229155100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229155100 +0800" stop="20261229163900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229163900 +0800" stop="20261229170800 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261229170800 +0800" stop="20261229190000 +0800" channel="tv33">
+    <title lang="zh-Hans">第一动画乐园</title>
+  </programme>
+  <programme start="20261229190000 +0800" stop="20261229193200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261229193200 +0800" stop="20261229194000 +0800" channel="tv33">
+    <title lang="zh-Hans">天气预报</title>
+  </programme>
+  <programme start="20261229194000 +0800" stop="20261229202600 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229202600 +0800" stop="20261229211400 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229211400 +0800" stop="20261229213100 +0800" channel="tv33">
+    <title lang="zh-Hans">焦点访谈</title>
+  </programme>
+  <programme start="20261229213100 +0800" stop="20261229220000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261229220000 +0800" stop="20261229223200 +0800" channel="tv33">
+    <title lang="zh-Hans">晚间新闻</title>
+  </programme>
+  <programme start="20261229223200 +0800" stop="20261229231900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229231900 +0800" stop="20261230000700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261229000000 +0800" stop="20261229005600 +0800" channel="tv34">
+    <title lang="zh-Hans">塔里木河1</title>
+  </programme>
+  <programme start="20261229005600 +0800" stop="20261229010000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229010000 +0800" stop="20261229012700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季3</title>
+  </programme>
+  <programme start="20261229012700 +0800" stop="20261229013000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229013000 +0800" stop="20261229015700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青1/2</title>
+  </programme>
+  <programme start="20261229015700 +0800" stop="20261229020000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229020000 +0800" stop="20261229025600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季5</title>
+  </programme>
+  <programme start="20261229025600 +0800" stop="20261229030000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229030000 +0800" stop="20261229032700 +0800" channel="tv34">
+    <title lang="zh-Hans">新青年第十二季6</title>
+  </programme>
+  <programme start="20261229032700 +0800" stop="20261229033000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229033000 +0800" stop="20261229035700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝1</title>
+  </programme>
+  <programme start="20261229035700 +0800" stop="20261229040000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229040000 +0800" stop="20261229045600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名1/秋天的故事1</title>
+  </programme>
+  <programme start="20261229045600 +0800" stop="20261229050000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229050000 +0800" stop="20261229052700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季5</title>
+  </programme>
+  <programme start="20261229052700 +0800" stop="20261229053000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229053000 +0800" stop="20261229055700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡2</title>
+  </programme>
+  <programme start="20261229055700 +0800" stop="20261229060000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229060000 +0800" stop="20261229065600 +0800" channel="tv34">
+    <title lang="zh-Hans">不再遥远的求医之路/和合寻源1</title>
+  </programme>
+  <programme start="20261229065600 +0800" stop="20261229070000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229070000 +0800" stop="20261229072700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季4</title>
+  </programme>
+  <programme start="20261229072700 +0800" stop="20261229073000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229073000 +0800" stop="20261229075700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青3/4</title>
+  </programme>
+  <programme start="20261229075700 +0800" stop="20261229080000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229080000 +0800" stop="20261229085600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季6</title>
+  </programme>
+  <programme start="20261229085600 +0800" stop="20261229090000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229090000 +0800" stop="20261229092700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你1/2</title>
+  </programme>
+  <programme start="20261229092700 +0800" stop="20261229093000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229093000 +0800" stop="20261229095700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝2</title>
+  </programme>
+  <programme start="20261229095700 +0800" stop="20261229100000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229100000 +0800" stop="20261229105600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名1/秋天的故事1</title>
+  </programme>
+  <programme start="20261229105600 +0800" stop="20261229110000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229110000 +0800" stop="20261229112700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季5</title>
+  </programme>
+  <programme start="20261229112700 +0800" stop="20261229113000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229113000 +0800" stop="20261229115700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡2</title>
+  </programme>
+  <programme start="20261229115700 +0800" stop="20261229120000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229120000 +0800" stop="20261229125600 +0800" channel="tv34">
+    <title lang="zh-Hans">不再遥远的求医之路/和合寻源1</title>
+  </programme>
+  <programme start="20261229125600 +0800" stop="20261229130000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229130000 +0800" stop="20261229132700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季4</title>
+  </programme>
+  <programme start="20261229132700 +0800" stop="20261229133000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229133000 +0800" stop="20261229135700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青3/4</title>
+  </programme>
+  <programme start="20261229135700 +0800" stop="20261229140000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229140000 +0800" stop="20261229145600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季6</title>
+  </programme>
+  <programme start="20261229145600 +0800" stop="20261229150000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229150000 +0800" stop="20261229152700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你1/2</title>
+  </programme>
+  <programme start="20261229152700 +0800" stop="20261229153000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229153000 +0800" stop="20261229155700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝2</title>
+  </programme>
+  <programme start="20261229155700 +0800" stop="20261229160000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229160000 +0800" stop="20261229165600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名1/秋天的故事1</title>
+  </programme>
+  <programme start="20261229165600 +0800" stop="20261229170000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229170000 +0800" stop="20261229172700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季5</title>
+  </programme>
+  <programme start="20261229172700 +0800" stop="20261229173000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229173000 +0800" stop="20261229175700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡2</title>
+  </programme>
+  <programme start="20261229175700 +0800" stop="20261229180000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229180000 +0800" stop="20261229185600 +0800" channel="tv34">
+    <title lang="zh-Hans">不再遥远的求医之路/和合寻源1</title>
+  </programme>
+  <programme start="20261229185600 +0800" stop="20261229190000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229190000 +0800" stop="20261229192700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季4</title>
+  </programme>
+  <programme start="20261229192700 +0800" stop="20261229193000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229193000 +0800" stop="20261229195700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青3/4</title>
+  </programme>
+  <programme start="20261229195700 +0800" stop="20261229200000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229200000 +0800" stop="20261229205600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季6</title>
+  </programme>
+  <programme start="20261229205600 +0800" stop="20261229210000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229210000 +0800" stop="20261229212700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你1/2</title>
+  </programme>
+  <programme start="20261229212700 +0800" stop="20261229213000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229213000 +0800" stop="20261229215700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝2</title>
+  </programme>
+  <programme start="20261229215700 +0800" stop="20261229220000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229220000 +0800" stop="20261229225600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名1/秋天的故事1</title>
+  </programme>
+  <programme start="20261229225600 +0800" stop="20261229230000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229230000 +0800" stop="20261229232700 +0800" channel="tv34">
+    <title lang="zh-Hans">自然守望者第5季5</title>
+  </programme>
+  <programme start="20261229232700 +0800" stop="20261229233000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229233000 +0800" stop="20261229235700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡2</title>
+  </programme>
+  <programme start="20261229235700 +0800" stop="20261230000000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261229000000 +0800" stop="20261229010000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261229010000 +0800" stop="20261229020000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261229020000 +0800" stop="20261229030000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261229030000 +0800" stop="20261229033000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229033000 +0800" stop="20261229040000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261229040000 +0800" stop="20261229043000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229043000 +0800" stop="20261229050000 +0800" channel="tv35">
+    <title lang="zh-Hans">Dialogue</title>
+  </programme>
+  <programme start="20261229050000 +0800" stop="20261229053000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261229053000 +0800" stop="20261229060000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Point with Liu Xin</title>
+  </programme>
+  <programme start="20261229060000 +0800" stop="20261229063000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229063000 +0800" stop="20261229070000 +0800" channel="tv35">
+    <title lang="zh-Hans">Rediscovering China</title>
+  </programme>
+  <programme start="20261229070000 +0800" stop="20261229073000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Heat</title>
+  </programme>
+  <programme start="20261229073000 +0800" stop="20261229080000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229080000 +0800" stop="20261229090000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261229090000 +0800" stop="20261229093000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229093000 +0800" stop="20261229100000 +0800" channel="tv35">
+    <title lang="zh-Hans">China 24</title>
+  </programme>
+  <programme start="20261229100000 +0800" stop="20261229103000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229103000 +0800" stop="20261229110000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261229110000 +0800" stop="20261229111500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229111500 +0800" stop="20261229113000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261229113000 +0800" stop="20261229120000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261229120000 +0800" stop="20261229130000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Watch</title>
+  </programme>
+  <programme start="20261229130000 +0800" stop="20261229131500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229131500 +0800" stop="20261229133000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261229133000 +0800" stop="20261229140000 +0800" channel="tv35">
+    <title lang="zh-Hans">Rediscovering China</title>
+  </programme>
+  <programme start="20261229140000 +0800" stop="20261229143000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229143000 +0800" stop="20261229150000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Heat</title>
+  </programme>
+  <programme start="20261229150000 +0800" stop="20261229153000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229153000 +0800" stop="20261229160000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261229160000 +0800" stop="20261229161500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229161500 +0800" stop="20261229170000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261229170000 +0800" stop="20261229173000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229173000 +0800" stop="20261229180000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
+  </programme>
+  <programme start="20261229180000 +0800" stop="20261229181500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229181500 +0800" stop="20261229190000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261229190000 +0800" stop="20261229193000 +0800" channel="tv35">
+    <title lang="zh-Hans">Asia Today</title>
+  </programme>
+  <programme start="20261229193000 +0800" stop="20261229200000 +0800" channel="tv35">
+    <title lang="zh-Hans">Dialogue</title>
+  </programme>
+  <programme start="20261229200000 +0800" stop="20261229201500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229201500 +0800" stop="20261229210000 +0800" channel="tv35">
+    <title lang="zh-Hans">China 24</title>
+  </programme>
+  <programme start="20261229210000 +0800" stop="20261229213000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261229220000 +0800" stop="20261229223000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229223000 +0800" stop="20261229230000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261229230000 +0800" stop="20261229233000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261229233000 +0800" stop="20261230000000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
+  </programme>
   <programme start="20261230000000 +0800" stop="20261230003000 +0800" channel="tv31">
     <title lang="zh-Hans">湾区全媒睇</title>
     <desc lang="zh-Hans">第一千三百二十二集</desc>
@@ -5340,6 +6365,7 @@
   </programme>
   <programme start="20261230065000 +0800" stop="20261230070500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">升级大作战（缅甸）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261230070500 +0800" stop="20261230073000 +0800" channel="tv31">
@@ -5419,6 +6445,7 @@
   </programme>
   <programme start="20261230164500 +0800" stop="20261230170500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">树荫下的秘密（印尼）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261230170500 +0800" stop="20261230173000 +0800" channel="tv31">
@@ -5690,6 +6717,462 @@
     <title lang="zh-Hans">时事脉动</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
   </programme>
+  <programme start="20261230000000 +0800" stop="20261230000700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230000700 +0800" stop="20261230003700 +0800" channel="tv33">
+    <title lang="zh-Hans">中华民族</title>
+  </programme>
+  <programme start="20261230003700 +0800" stop="20261230010700 +0800" channel="tv33">
+    <title lang="zh-Hans">动物世界</title>
+  </programme>
+  <programme start="20261230010700 +0800" stop="20261230012700 +0800" channel="tv33">
+    <title lang="zh-Hans">人口</title>
+  </programme>
+  <programme start="20261230012700 +0800" stop="20261230021300 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230021300 +0800" stop="20261230030000 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230030000 +0800" stop="20261230034600 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230034600 +0800" stop="20261230043200 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230043200 +0800" stop="20261230050000 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261230050000 +0800" stop="20261230053000 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261230053000 +0800" stop="20261230060000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261230060000 +0800" stop="20261230083200 +0800" channel="tv33">
+    <title lang="zh-Hans">朝闻天下</title>
+  </programme>
+  <programme start="20261230083200 +0800" stop="20261230091500 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
+  </programme>
+  <programme start="20261230091500 +0800" stop="20261230100100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230100100 +0800" stop="20261230104700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230104700 +0800" stop="20261230113300 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230113300 +0800" stop="20261230120000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261230120000 +0800" stop="20261230123200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻30分</title>
+  </programme>
+  <programme start="20261230123200 +0800" stop="20261230130100 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261230130100 +0800" stop="20261230133300 +0800" channel="tv33">
+    <title lang="zh-Hans">动物世界</title>
+  </programme>
+  <programme start="20261230133300 +0800" stop="20261230141900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230141900 +0800" stop="20261230150500 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230150500 +0800" stop="20261230155100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230155100 +0800" stop="20261230163900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230163900 +0800" stop="20261230170800 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261230170800 +0800" stop="20261230190000 +0800" channel="tv33">
+    <title lang="zh-Hans">第一动画乐园</title>
+  </programme>
+  <programme start="20261230190000 +0800" stop="20261230193200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261230193200 +0800" stop="20261230194000 +0800" channel="tv33">
+    <title lang="zh-Hans">天气预报</title>
+  </programme>
+  <programme start="20261230194000 +0800" stop="20261230202600 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230202600 +0800" stop="20261230211400 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230211400 +0800" stop="20261230213100 +0800" channel="tv33">
+    <title lang="zh-Hans">焦点访谈</title>
+  </programme>
+  <programme start="20261230213100 +0800" stop="20261230220000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261230220000 +0800" stop="20261230223200 +0800" channel="tv33">
+    <title lang="zh-Hans">晚间新闻</title>
+  </programme>
+  <programme start="20261230223200 +0800" stop="20261230232000 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230232000 +0800" stop="20261231000700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261230000000 +0800" stop="20261230005600 +0800" channel="tv34">
+    <title lang="zh-Hans">不再遥远的求医之路/和合寻源1</title>
+  </programme>
+  <programme start="20261230005600 +0800" stop="20261230010000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230010000 +0800" stop="20261230012700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季4</title>
+  </programme>
+  <programme start="20261230012700 +0800" stop="20261230013000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230013000 +0800" stop="20261230015700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青3/4</title>
+  </programme>
+  <programme start="20261230015700 +0800" stop="20261230020000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230020000 +0800" stop="20261230025600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季6</title>
+  </programme>
+  <programme start="20261230025600 +0800" stop="20261230030000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230030000 +0800" stop="20261230032700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你1/2</title>
+  </programme>
+  <programme start="20261230032700 +0800" stop="20261230033000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230033000 +0800" stop="20261230035700 +0800" channel="tv34">
+    <title lang="zh-Hans">美丽的高岭塞罕坝2</title>
+  </programme>
+  <programme start="20261230035700 +0800" stop="20261230040000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230040000 +0800" stop="20261230045600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名2/秋天的故事2</title>
+  </programme>
+  <programme start="20261230045600 +0800" stop="20261230050000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230050000 +0800" stop="20261230052700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 1</title>
+  </programme>
+  <programme start="20261230052700 +0800" stop="20261230053000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230053000 +0800" stop="20261230055700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡3</title>
+  </programme>
+  <programme start="20261230055700 +0800" stop="20261230060000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230060000 +0800" stop="20261230065600 +0800" channel="tv34">
+    <title lang="zh-Hans">你好，我的中国医生/和合寻源2</title>
+  </programme>
+  <programme start="20261230065600 +0800" stop="20261230070000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230070000 +0800" stop="20261230072700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季5</title>
+  </programme>
+  <programme start="20261230072700 +0800" stop="20261230073000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230073000 +0800" stop="20261230075700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青5/6</title>
+  </programme>
+  <programme start="20261230075700 +0800" stop="20261230080000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230080000 +0800" stop="20261230085600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季7</title>
+  </programme>
+  <programme start="20261230085600 +0800" stop="20261230090000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230090000 +0800" stop="20261230092700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你3/4</title>
+  </programme>
+  <programme start="20261230092700 +0800" stop="20261230093000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230093000 +0800" stop="20261230095700 +0800" channel="tv34">
+    <title lang="zh-Hans">征程｜中国入世二十五载</title>
+  </programme>
+  <programme start="20261230095700 +0800" stop="20261230100000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230100000 +0800" stop="20261230105600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名2/秋天的故事2</title>
+  </programme>
+  <programme start="20261230105600 +0800" stop="20261230110000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230110000 +0800" stop="20261230112700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 1</title>
+  </programme>
+  <programme start="20261230112700 +0800" stop="20261230113000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230113000 +0800" stop="20261230115700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡3</title>
+  </programme>
+  <programme start="20261230115700 +0800" stop="20261230120000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230120000 +0800" stop="20261230125600 +0800" channel="tv34">
+    <title lang="zh-Hans">你好，我的中国医生/和合寻源2</title>
+  </programme>
+  <programme start="20261230125600 +0800" stop="20261230130000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230130000 +0800" stop="20261230132700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季5</title>
+  </programme>
+  <programme start="20261230132700 +0800" stop="20261230133000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230133000 +0800" stop="20261230135700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青5/6</title>
+  </programme>
+  <programme start="20261230135700 +0800" stop="20261230140000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230140000 +0800" stop="20261230145600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季7</title>
+  </programme>
+  <programme start="20261230145600 +0800" stop="20261230150000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230150000 +0800" stop="20261230152700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你3/4</title>
+  </programme>
+  <programme start="20261230152700 +0800" stop="20261230153000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230153000 +0800" stop="20261230155700 +0800" channel="tv34">
+    <title lang="zh-Hans">征程｜中国入世二十五载</title>
+  </programme>
+  <programme start="20261230155700 +0800" stop="20261230160000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230160000 +0800" stop="20261230165600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名2/秋天的故事2</title>
+  </programme>
+  <programme start="20261230165600 +0800" stop="20261230170000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230170000 +0800" stop="20261230172700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 1</title>
+  </programme>
+  <programme start="20261230172700 +0800" stop="20261230173000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230173000 +0800" stop="20261230175700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡3</title>
+  </programme>
+  <programme start="20261230175700 +0800" stop="20261230180000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230180000 +0800" stop="20261230185600 +0800" channel="tv34">
+    <title lang="zh-Hans">你好，我的中国医生/和合寻源2</title>
+  </programme>
+  <programme start="20261230185600 +0800" stop="20261230190000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230190000 +0800" stop="20261230192700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季5</title>
+  </programme>
+  <programme start="20261230192700 +0800" stop="20261230193000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230193000 +0800" stop="20261230195700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青5/6</title>
+  </programme>
+  <programme start="20261230195700 +0800" stop="20261230200000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230200000 +0800" stop="20261230205600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季7</title>
+  </programme>
+  <programme start="20261230205600 +0800" stop="20261230210000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230210000 +0800" stop="20261230212700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你3/4</title>
+  </programme>
+  <programme start="20261230212700 +0800" stop="20261230213000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230213000 +0800" stop="20261230215700 +0800" channel="tv34">
+    <title lang="zh-Hans">征程｜中国入世二十五载</title>
+  </programme>
+  <programme start="20261230215700 +0800" stop="20261230220000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230220000 +0800" stop="20261230225600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名2/秋天的故事2</title>
+  </programme>
+  <programme start="20261230225600 +0800" stop="20261230230000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230230000 +0800" stop="20261230232700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 1</title>
+  </programme>
+  <programme start="20261230232700 +0800" stop="20261230233000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230233000 +0800" stop="20261230235700 +0800" channel="tv34">
+    <title lang="zh-Hans">N帕斯卡3</title>
+  </programme>
+  <programme start="20261230235700 +0800" stop="20261231000000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261230000000 +0800" stop="20261230010000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261230010000 +0800" stop="20261230020000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261230020000 +0800" stop="20261230030000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261230030000 +0800" stop="20261230033000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230033000 +0800" stop="20261230040000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261230040000 +0800" stop="20261230043000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230043000 +0800" stop="20261230050000 +0800" channel="tv35">
+    <title lang="zh-Hans">Dialogue</title>
+  </programme>
+  <programme start="20261230050000 +0800" stop="20261230053000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261230053000 +0800" stop="20261230060000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261230060000 +0800" stop="20261230063000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230063000 +0800" stop="20261230070000 +0800" channel="tv35">
+    <title lang="zh-Hans">Rediscovering China</title>
+  </programme>
+  <programme start="20261230070000 +0800" stop="20261230073000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Heat</title>
+  </programme>
+  <programme start="20261230073000 +0800" stop="20261230080000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230080000 +0800" stop="20261230090000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261230090000 +0800" stop="20261230093000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230093000 +0800" stop="20261230100000 +0800" channel="tv35">
+    <title lang="zh-Hans">China 24</title>
+  </programme>
+  <programme start="20261230100000 +0800" stop="20261230103000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230103000 +0800" stop="20261230110000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261230110000 +0800" stop="20261230111500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230111500 +0800" stop="20261230113000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261230113000 +0800" stop="20261230120000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Point with Liu Xin</title>
+  </programme>
+  <programme start="20261230120000 +0800" stop="20261230130000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Watch</title>
+  </programme>
+  <programme start="20261230130000 +0800" stop="20261230131500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230131500 +0800" stop="20261230133000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261230133000 +0800" stop="20261230140000 +0800" channel="tv35">
+    <title lang="zh-Hans">Rediscovering China</title>
+  </programme>
+  <programme start="20261230140000 +0800" stop="20261230143000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230143000 +0800" stop="20261230150000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Heat</title>
+  </programme>
+  <programme start="20261230150000 +0800" stop="20261230153000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230153000 +0800" stop="20261230160000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261230160000 +0800" stop="20261230161500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230161500 +0800" stop="20261230170000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261230170000 +0800" stop="20261230173000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230173000 +0800" stop="20261230180000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
+  </programme>
+  <programme start="20261230180000 +0800" stop="20261230181500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230181500 +0800" stop="20261230190000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261230190000 +0800" stop="20261230193000 +0800" channel="tv35">
+    <title lang="zh-Hans">Asia Today</title>
+  </programme>
+  <programme start="20261230193000 +0800" stop="20261230200000 +0800" channel="tv35">
+    <title lang="zh-Hans">Dialogue</title>
+  </programme>
+  <programme start="20261230200000 +0800" stop="20261230201500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230201500 +0800" stop="20261230210000 +0800" channel="tv35">
+    <title lang="zh-Hans">China 24</title>
+  </programme>
+  <programme start="20261230210000 +0800" stop="20261230213000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261230213000 +0800" stop="20261230220000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Point with Liu Xin</title>
+  </programme>
+  <programme start="20261230220000 +0800" stop="20261230223000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230223000 +0800" stop="20261230230000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261230230000 +0800" stop="20261230233000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261230233000 +0800" stop="20261231000000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
+  </programme>
   <programme start="20261231000000 +0800" stop="20261231003000 +0800" channel="tv31">
     <title lang="zh-Hans">湾区全媒睇</title>
     <desc lang="zh-Hans">第一千三百二十三集</desc>
@@ -5741,6 +7224,7 @@
   </programme>
   <programme start="20261231065000 +0800" stop="20261231070500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">树荫下的秘密（印尼）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261231070500 +0800" stop="20261231073000 +0800" channel="tv31">
@@ -5819,6 +7303,7 @@
   </programme>
   <programme start="20261231164500 +0800" stop="20261231170500 +0800" channel="tv31">
     <title lang="zh-Hans">童真无国界</title>
+    <desc lang="zh-Hans">由心而发的回声（汶莱）</desc>
     <url>https://www.rthk.hk/tv/dtt31/programme/21stabuchildrendrama</url>
   </programme>
   <programme start="20261231170500 +0800" stop="20261231173000 +0800" channel="tv31">
@@ -6096,5 +7581,458 @@
   <programme start="20261231233000 +0800" stop="20270101000000 +0800" channel="tv32">
     <title lang="zh-Hans">时事脉动</title>
     <url>https://www.rthk.hk/tv/dtt32/programme/thecurrent</url>
+  </programme>
+  <programme start="20261231000000 +0800" stop="20261231000700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231000700 +0800" stop="20261231003700 +0800" channel="tv33">
+    <title lang="zh-Hans">动物世界</title>
+  </programme>
+  <programme start="20261231003700 +0800" stop="20261231012300 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231012300 +0800" stop="20261231021100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231021100 +0800" stop="20261231030000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261231030000 +0800" stop="20261231034600 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231034600 +0800" stop="20261231043200 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231043200 +0800" stop="20261231050000 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261231050000 +0800" stop="20261231053000 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261231053000 +0800" stop="20261231060000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261231060000 +0800" stop="20261231083200 +0800" channel="tv33">
+    <title lang="zh-Hans">朝闻天下</title>
+  </programme>
+  <programme start="20261231083200 +0800" stop="20261231091500 +0800" channel="tv33">
+    <title lang="zh-Hans">生活圈</title>
+  </programme>
+  <programme start="20261231091500 +0800" stop="20261231100100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231100100 +0800" stop="20261231104700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231104700 +0800" stop="20261231113300 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231113300 +0800" stop="20261231120000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261231120000 +0800" stop="20261231123200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻30分</title>
+  </programme>
+  <programme start="20261231123200 +0800" stop="20261231130100 +0800" channel="tv33">
+    <title lang="zh-Hans">今日说法</title>
+  </programme>
+  <programme start="20261231130100 +0800" stop="20261231133300 +0800" channel="tv33">
+    <title lang="zh-Hans">动物世界</title>
+  </programme>
+  <programme start="20261231133300 +0800" stop="20261231141900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231141900 +0800" stop="20261231150500 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231150500 +0800" stop="20261231155100 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231155100 +0800" stop="20261231163900 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231163900 +0800" stop="20261231170800 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261231170800 +0800" stop="20261231190000 +0800" channel="tv33">
+    <title lang="zh-Hans">第一动画乐园</title>
+  </programme>
+  <programme start="20261231190000 +0800" stop="20261231193200 +0800" channel="tv33">
+    <title lang="zh-Hans">新闻联播</title>
+  </programme>
+  <programme start="20261231193200 +0800" stop="20261231194000 +0800" channel="tv33">
+    <title lang="zh-Hans">天气预报</title>
+  </programme>
+  <programme start="20261231194000 +0800" stop="20261231202600 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231202600 +0800" stop="20261231211400 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231211400 +0800" stop="20261231213100 +0800" channel="tv33">
+    <title lang="zh-Hans">焦点访谈</title>
+  </programme>
+  <programme start="20261231213100 +0800" stop="20261231220000 +0800" channel="tv33">
+    <title lang="zh-Hans">人与自然</title>
+  </programme>
+  <programme start="20261231220000 +0800" stop="20261231223200 +0800" channel="tv33">
+    <title lang="zh-Hans">晚间新闻</title>
+  </programme>
+  <programme start="20261231223200 +0800" stop="20261231232000 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231232000 +0800" stop="20270101000700 +0800" channel="tv33">
+    <title lang="zh-Hans">电视剧</title>
+  </programme>
+  <programme start="20261231000000 +0800" stop="20261231005600 +0800" channel="tv34">
+    <title lang="zh-Hans">你好，我的中国医生/和合寻源2</title>
+  </programme>
+  <programme start="20261231005600 +0800" stop="20261231010000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231010000 +0800" stop="20261231012700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季5</title>
+  </programme>
+  <programme start="20261231012700 +0800" stop="20261231013000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231013000 +0800" stop="20261231015700 +0800" channel="tv34">
+    <title lang="zh-Hans">古中国的颜色·青5/6</title>
+  </programme>
+  <programme start="20261231015700 +0800" stop="20261231020000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231020000 +0800" stop="20261231025600 +0800" channel="tv34">
+    <title lang="zh-Hans">舌尖上的中国第四季7</title>
+  </programme>
+  <programme start="20261231025600 +0800" stop="20261231030000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231030000 +0800" stop="20261231032700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你3/4</title>
+  </programme>
+  <programme start="20261231032700 +0800" stop="20261231033000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231033000 +0800" stop="20261231035700 +0800" channel="tv34">
+    <title lang="zh-Hans">征程｜中国入世二十五载</title>
+  </programme>
+  <programme start="20261231035700 +0800" stop="20261231040000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231040000 +0800" stop="20261231045600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名3/秋天的故事3</title>
+  </programme>
+  <programme start="20261231045600 +0800" stop="20261231050000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231050000 +0800" stop="20261231052700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 2</title>
+  </programme>
+  <programme start="20261231052700 +0800" stop="20261231053000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231053000 +0800" stop="20261231055700 +0800" channel="tv34">
+    <title lang="zh-Hans">讲给世界听的中国故事——贝聿铭与苏州博物馆</title>
+  </programme>
+  <programme start="20261231055700 +0800" stop="20261231060000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231060000 +0800" stop="20261231065600 +0800" channel="tv34">
+    <title lang="zh-Hans">我在联合国学中文</title>
+  </programme>
+  <programme start="20261231065600 +0800" stop="20261231070000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231070000 +0800" stop="20261231072700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季6</title>
+  </programme>
+  <programme start="20261231072700 +0800" stop="20261231073000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231073000 +0800" stop="20261231075700 +0800" channel="tv34">
+    <title lang="zh-Hans">明中都1</title>
+  </programme>
+  <programme start="20261231075700 +0800" stop="20261231080000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231080000 +0800" stop="20261231085600 +0800" channel="tv34">
+    <title lang="zh-Hans">中国智造</title>
+  </programme>
+  <programme start="20261231085600 +0800" stop="20261231090000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231090000 +0800" stop="20261231092700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你5/6</title>
+  </programme>
+  <programme start="20261231092700 +0800" stop="20261231093000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231093000 +0800" stop="20261231095700 +0800" channel="tv34">
+    <title lang="zh-Hans">瓷路万里</title>
+  </programme>
+  <programme start="20261231095700 +0800" stop="20261231100000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231100000 +0800" stop="20261231105600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名3/秋天的故事3</title>
+  </programme>
+  <programme start="20261231105600 +0800" stop="20261231110000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231110000 +0800" stop="20261231112700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 2</title>
+  </programme>
+  <programme start="20261231112700 +0800" stop="20261231113000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231113000 +0800" stop="20261231115700 +0800" channel="tv34">
+    <title lang="zh-Hans">讲给世界听的中国故事——贝聿铭与苏州博物馆</title>
+  </programme>
+  <programme start="20261231115700 +0800" stop="20261231120000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231120000 +0800" stop="20261231125600 +0800" channel="tv34">
+    <title lang="zh-Hans">我在联合国学中文</title>
+  </programme>
+  <programme start="20261231125600 +0800" stop="20261231130000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231130000 +0800" stop="20261231132700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季6</title>
+  </programme>
+  <programme start="20261231132700 +0800" stop="20261231133000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231133000 +0800" stop="20261231135700 +0800" channel="tv34">
+    <title lang="zh-Hans">明中都1</title>
+  </programme>
+  <programme start="20261231135700 +0800" stop="20261231140000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231140000 +0800" stop="20261231145600 +0800" channel="tv34">
+    <title lang="zh-Hans">中国智造</title>
+  </programme>
+  <programme start="20261231145600 +0800" stop="20261231150000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231150000 +0800" stop="20261231152700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你5/6</title>
+  </programme>
+  <programme start="20261231152700 +0800" stop="20261231153000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231153000 +0800" stop="20261231155700 +0800" channel="tv34">
+    <title lang="zh-Hans">瓷路万里</title>
+  </programme>
+  <programme start="20261231155700 +0800" stop="20261231160000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231160000 +0800" stop="20261231165600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名3/秋天的故事3</title>
+  </programme>
+  <programme start="20261231165600 +0800" stop="20261231170000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231170000 +0800" stop="20261231172700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 2</title>
+  </programme>
+  <programme start="20261231172700 +0800" stop="20261231173000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231173000 +0800" stop="20261231175700 +0800" channel="tv34">
+    <title lang="zh-Hans">讲给世界听的中国故事——贝聿铭与苏州博物馆</title>
+  </programme>
+  <programme start="20261231175700 +0800" stop="20261231180000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231180000 +0800" stop="20261231185600 +0800" channel="tv34">
+    <title lang="zh-Hans">我在联合国学中文</title>
+  </programme>
+  <programme start="20261231185600 +0800" stop="20261231190000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231190000 +0800" stop="20261231192700 +0800" channel="tv34">
+    <title lang="zh-Hans">城市花季6</title>
+  </programme>
+  <programme start="20261231192700 +0800" stop="20261231193000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231193000 +0800" stop="20261231195700 +0800" channel="tv34">
+    <title lang="zh-Hans">明中都1</title>
+  </programme>
+  <programme start="20261231195700 +0800" stop="20261231200000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231200000 +0800" stop="20261231205600 +0800" channel="tv34">
+    <title lang="zh-Hans">中国智造</title>
+  </programme>
+  <programme start="20261231205600 +0800" stop="20261231210000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231210000 +0800" stop="20261231212700 +0800" channel="tv34">
+    <title lang="zh-Hans">自从有了你5/6</title>
+  </programme>
+  <programme start="20261231212700 +0800" stop="20261231213000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231213000 +0800" stop="20261231215700 +0800" channel="tv34">
+    <title lang="zh-Hans">瓷路万里</title>
+  </programme>
+  <programme start="20261231215700 +0800" stop="20261231220000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231220000 +0800" stop="20261231225600 +0800" channel="tv34">
+    <title lang="zh-Hans">埃德加·斯诺：跨越世界的署名3/秋天的故事3</title>
+  </programme>
+  <programme start="20261231225600 +0800" stop="20261231230000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231230000 +0800" stop="20261231232700 +0800" channel="tv34">
+    <title lang="zh-Hans">跨越时光的高原 2</title>
+  </programme>
+  <programme start="20261231232700 +0800" stop="20261231233000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231233000 +0800" stop="20261231235700 +0800" channel="tv34">
+    <title lang="zh-Hans">讲给世界听的中国故事——贝聿铭与苏州博物馆</title>
+  </programme>
+  <programme start="20261231235700 +0800" stop="20270101000000 +0800" channel="tv34">
+    <title lang="zh-Hans">频道导视(英)</title>
+  </programme>
+  <programme start="20261231000000 +0800" stop="20261231010000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261231010000 +0800" stop="20261231020000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261231020000 +0800" stop="20261231030000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261231030000 +0800" stop="20261231033000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231033000 +0800" stop="20261231040000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261231040000 +0800" stop="20261231043000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231043000 +0800" stop="20261231050000 +0800" channel="tv35">
+    <title lang="zh-Hans">Dialogue</title>
+  </programme>
+  <programme start="20261231050000 +0800" stop="20261231053000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261231053000 +0800" stop="20261231060000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Point with Liu Xin</title>
+  </programme>
+  <programme start="20261231060000 +0800" stop="20261231063000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231063000 +0800" stop="20261231070000 +0800" channel="tv35">
+    <title lang="zh-Hans">Rediscovering China</title>
+  </programme>
+  <programme start="20261231070000 +0800" stop="20261231073000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Heat</title>
+  </programme>
+  <programme start="20261231073000 +0800" stop="20261231080000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231080000 +0800" stop="20261231090000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261231090000 +0800" stop="20261231093000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231093000 +0800" stop="20261231100000 +0800" channel="tv35">
+    <title lang="zh-Hans">China 24</title>
+  </programme>
+  <programme start="20261231100000 +0800" stop="20261231103000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231103000 +0800" stop="20261231110000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261231110000 +0800" stop="20261231111500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231111500 +0800" stop="20261231113000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261231113000 +0800" stop="20261231120000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261231120000 +0800" stop="20261231130000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Watch</title>
+  </programme>
+  <programme start="20261231130000 +0800" stop="20261231131500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231131500 +0800" stop="20261231133000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261231133000 +0800" stop="20261231140000 +0800" channel="tv35">
+    <title lang="zh-Hans">Rediscovering China</title>
+  </programme>
+  <programme start="20261231140000 +0800" stop="20261231143000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231143000 +0800" stop="20261231150000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Heat</title>
+  </programme>
+  <programme start="20261231150000 +0800" stop="20261231153000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231153000 +0800" stop="20261231160000 +0800" channel="tv35">
+    <title lang="zh-Hans">Sports Scene</title>
+  </programme>
+  <programme start="20261231160000 +0800" stop="20261231161500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231161500 +0800" stop="20261231170000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261231170000 +0800" stop="20261231173000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231173000 +0800" stop="20261231180000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
+  </programme>
+  <programme start="20261231180000 +0800" stop="20261231181500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231181500 +0800" stop="20261231190000 +0800" channel="tv35">
+    <title lang="zh-Hans">Africa Live</title>
+  </programme>
+  <programme start="20261231190000 +0800" stop="20261231193000 +0800" channel="tv35">
+    <title lang="zh-Hans">Asia Today</title>
+  </programme>
+  <programme start="20261231193000 +0800" stop="20261231200000 +0800" channel="tv35">
+    <title lang="zh-Hans">Dialogue</title>
+  </programme>
+  <programme start="20261231200000 +0800" stop="20261231201500 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231201500 +0800" stop="20261231210000 +0800" channel="tv35">
+    <title lang="zh-Hans">China 24</title>
+  </programme>
+  <programme start="20261231210000 +0800" stop="20261231213000 +0800" channel="tv35">
+    <title lang="zh-Hans">Global Business</title>
+  </programme>
+  <programme start="20261231213000 +0800" stop="20261231220000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261231220000 +0800" stop="20261231223000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231223000 +0800" stop="20261231230000 +0800" channel="tv35">
+    <title lang="zh-Hans">World Insight with Tian Wei</title>
+  </programme>
+  <programme start="20261231230000 +0800" stop="20261231233000 +0800" channel="tv35">
+    <title lang="zh-Hans">The World Today</title>
+  </programme>
+  <programme start="20261231233000 +0800" stop="20270101000000 +0800" channel="tv35">
+    <title lang="zh-Hans">The Vibe</title>
   </programme>
 </tv>
