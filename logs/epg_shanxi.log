@@ -4,7 +4,7 @@
 请求地址：https://apphhplushttps.sxrtv.com/epg/SXTV1.json
 HTTP状态码: 200 
 接口原始节目总数：496
-筛选后保留节目：154 条
+筛选后保留节目：152 条
 
 =====================================
 正在采集：黄河电视台 [SXTV2]
@@ -65,5 +65,5 @@ JSON解析失败！
 =====================================
 准备生成文件：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
 文件输出完成：/home/runner/work/epg/epg/php/epg_sources/epg_shanxi.xml
-最终有效写入节目：154 条
+最终有效写入节目：152 条
 任务执行完毕！
