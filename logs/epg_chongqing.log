@@ -1,15 +1,15 @@
-[2026-12-28 13:38:11] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/cache/
-[2026-12-28 13:38:11] [INFO] 成功获取运行锁
-[2026-12-28 13:38:11] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
-[2026-12-28 13:38:11] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
-[2026-12-28 13:38:11] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
-[2026-12-28 13:38:12] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
-[2026-12-28 13:38:12] [INFO] 匹配频道：重庆卫视4K | 重庆卫视4K
-[2026-12-28 13:38:12] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
-[2026-12-28 13:38:12] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
-[2026-12-28 13:38:13] [INFO] 全部源处理完毕，共 2 个唯一频道，103 条节目
-[2026-12-28 13:38:13] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清) | 重庆卫视4K (ID:重庆卫视4K)
-[2026-12-28 13:38:13] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：16671
-[2026-12-28 13:38:13] [INFO] 任务结束。频道：2，节目：103
-[2026-12-28 13:38:13] [INFO] ====== EPG Filter End ======
+[2026-12-28 23:43:40] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/cache/
+[2026-12-28 23:43:40] [INFO] 成功获取运行锁
+[2026-12-28 23:43:40] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
+[2026-12-28 23:43:40] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
+[2026-12-28 23:43:40] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
+[2026-12-28 23:43:40] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
+[2026-12-28 23:43:40] [INFO] 匹配频道：重庆卫视4K | 重庆卫视4K
+[2026-12-28 23:43:40] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
+[2026-12-28 23:43:40] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
+[2026-12-28 23:43:42] [INFO] 全部源处理完毕，共 2 个唯一频道，89 条节目
+[2026-12-28 23:43:42] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清) | 重庆卫视4K (ID:重庆卫视4K)
+[2026-12-28 23:43:42] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：14402
+[2026-12-28 23:43:42] [INFO] 任务结束。频道：2，节目：89
+[2026-12-28 23:43:42] [INFO] ====== EPG Filter End ======
 
