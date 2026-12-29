@@ -1,4 +1,6 @@
-PHP Warning:  SimpleXMLElement::addAttribute(): Attribute already exists in /home/runner/work/epg/epg/php/epg_sichuan.php on line 333
+PHP Warning:  fopen(https://liliu.serv00.net/epg/download.php/cn.xml.gz): Failed to open stream: Connection timed out in /home/runner/work/epg/epg/php/epg_sichuan.php on line 172
+PHP Warning:  fopen(https://liliu.serv00.net/epg/download.php/cn.xml.gz): Failed to open stream: Connection timed out in /home/runner/work/epg/epg/php/epg_sichuan.php on line 172
+PHP Warning:  fopen(https://liliu.serv00.net/epg/download.php/cn.xml.gz): Failed to open stream: Connection timed out in /home/runner/work/epg/epg/php/epg_sichuan.php on line 172
 PHP Warning:  SimpleXMLElement::addAttribute(): Attribute already exists in /home/runner/work/epg/epg/php/epg_sichuan.php on line 333
 PHP Warning:  SimpleXMLElement::addAttribute(): Attribute already exists in /home/runner/work/epg/epg/php/epg_sichuan.php on line 333
 PHP Warning:  SimpleXMLElement::addAttribute(): Attribute already exists in /home/runner/work/epg/epg/php/epg_sichuan.php on line 333
