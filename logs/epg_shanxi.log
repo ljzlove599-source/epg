@@ -44,8 +44,8 @@ JSON解析失败！
 =====================================
 正在采集：太原-1 [taiyuan]
 请求地址：https://apphhplushttps.sxrtv.com/epg/taiyuan.json
-HTTP状态码: 403 
-JSON解析失败！
+HTTP状态码: 0 
+CURL错误: Connection timed out after 8001 milliseconds
 【失败】太原-1 获取数据异常
 
 =====================================
