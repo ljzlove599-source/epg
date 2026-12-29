@@ -17,7 +17,7 @@
 [gitv] CCTV16 命中码: G_CCTV-16-4K
 [gitv] CCTV17 命中码: G_CCTV-17-HD
 [gitv] CCTV4K 命中码: G_CCTV-4K-HD
-[gitv] 电视指南 命中码: G_DIANSHIZN-CQ
+[gitv] 电视指南 无数据
 [gitv] 风云剧场 命中码: G_FENGYUNJC-CQ
 [gitv] 第一剧场 命中码: G_DIYIJC-CQ
 [gitv] 怀旧剧场 命中码: G_HUAIJIUJC-CQ
@@ -39,9 +39,9 @@
 [gitv] CETV3 命中码: G_CETV-3
 [gitv] CETV4 命中码: G_CETV-4
 [gitv] 书画 命中码: G_SHUHUA
-[gitv] 环球奇观 命中码: G_HUANGQIUQIGUAN
+[gitv] 环球奇观 无数据
 [gitv] 汽摩 命中码: G_QIMO
-[gitv] 国学 命中码: G_GUOXUE
+[gitv] 国学 无数据
 [gitv] 天元围棋 命中码: G_TIANYUANWQ
 [gitv] 安徽卫视 命中码: G_ANHUI-MD
 [gitv] 北京卫视 命中码: G_BEIJING-4K
@@ -96,5 +96,5 @@
 [gitv] 南京教科 无数据
 [gitv] 徐州新闻综合 无数据
 [gitv] 连续 5 个频道无数据，判定接口不可用，提前结束
-[gitv] 无数据频道 6 个：三沙卫视, 南京新闻综合, 南京十八生活, 南京文旅纪录, 南京教科, 徐州新闻综合
+[gitv] 无数据频道 9 个：电视指南, 环球奇观, 国学, 三沙卫视, 南京新闻综合, 南京十八生活, 南京文旅纪录, 南京教科, 徐州新闻综合
 完成，输出：/home/runner/work/epg/epg/php/epg_sources/epg_gitv.xml.gz
