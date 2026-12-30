@@ -400,3 +400,268 @@ function fetch_myradio_id_list(): array
     // DOM+XPath 提取电台ID，兼容单双引号
     $ids = [];
     $dom = new DOMDocument();
+    libxml_use_internal_errors(true);
+    $dom->loadHTML($result);
+    libxml_clear_errors();
+    $xp = new DOMXPath($dom);
+    $links = $xp->query('//a[starts-with(@href, "/radios/A")]/@href');
+    foreach ($links as $link) {
+        $href = $link->nodeValue;
+        if (preg_match('#^/radios/(A\d+)$#', $href, $m)) {
+            $ids[] = $m[1];
+        }
+    }
+    $ids = array_unique($ids);
+    sort($ids);
+    mr_log('info', "myradio parse total %d radio ids from other-radio list", count($ids));
+    return $ids;
+}
+// ===================== 缓存相关 =====================
+function mr_load_cache(): array
+{
+    if (!MYRADIO_CACHE_ENABLE || !is_file(MYRADIO_CACHE_FILE)) {
+        return [];
+    }
+    $content = @file_get_contents(MYRADIO_CACHE_FILE);
+    if (!$content) return [];
+    $data = json_decode($content, true);
+    return is_array($data) ? $data : [];
+}
+function mr_save_cache(array $data): bool
+{
+    if (!MYRADIO_CACHE_ENABLE) return false;
+    $content = json_encode($data, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+    return myradio_safe_write_file(MYRADIO_CACHE_FILE, $content);
+}
+/**
+ * 采集全部电台（并发+缓存断点续采）
+ * @return array
+ */
+function fetch_myradio_all(): array
+{
+    global $probe_mode, $streamProbeTimeout, $proxy;
+    $ids = fetch_myradio_id_list();
+    if (empty($ids)) return [];
+    // 加载缓存，过滤已成功项
+    $cache = mr_load_cache();
+    $allResult = [];
+    foreach ($cache as $item) {
+        $allResult[$item['id']] = $item;
+    }
+    $processedIds = array_keys($allResult);
+    $pendingIds = array_values(array_diff($ids, $processedIds));
+    mr_log('info', "缓存命中 %d 个，待采集 %d 个", count($processedIds), count($pendingIds));
+    if (empty($pendingIds)) {
+        mr_log('info', "所有电台已在缓存中，无需重新采集");
+        ksort($allResult);
+        return array_values($allResult);
+    }
+    $doProbe = false;
+    if (function_exists('isAllowProbe')) {
+        $doProbe = isAllowProbe($probe_mode);
+    }
+    // 分批并发采集
+    $chunks = array_chunk($pendingIds, MYRADIO_MAX_CONCURRENCY);
+    $failIds = [];
+    foreach ($chunks as $chunkIndex => $chunk) {
+        mr_log('info', "处理第 %d/%d 批，数量 %d", $chunkIndex + 1, count($chunks), count($chunk));
+        $batchResults = mr_multi_fetch_radios($chunk);
+        foreach ($chunk as $sid) {
+            $result = $batchResults[$sid] ?? null;
+            if (!$result) {
+                $failIds[] = $sid;
+                continue;
+            }
+            if (!empty($result['error']) || $result['code'] < 200 || $result['code'] >= 300) {
+                // 5xx和网络错误加入失败列表，后续重试
+                if ($result['code'] >= 500 || !empty($result['error'])) {
+                    $failIds[] = $sid;
+                }
+                mr_log('warn', "sid=%s 请求失败 code=%d error=%s", $sid, $result['code'], $result['error']);
+                continue;
+            }
+            $item = parse_radio_html($sid, $result['body']);
+            if ($item !== null) {
+                if ($doProbe && function_exists('probeStreamUrl')) {
+                    $item['probe_ok'] = probeStreamUrl($item['url'], $streamProbeTimeout, $proxy);
+                }
+                $allResult[$item['id']] = $item;
+            } else {
+                $failIds[] = $sid;
+            }
+        }
+        // 每批保存缓存
+        mr_save_cache($allResult);
+        // 批次间延迟
+        if ($chunkIndex < count($chunks) - 1) {
+            usleep(MYRADIO_BATCH_DELAY * 1000);
+        }
+    }
+    // 失败项逐个带重试补采
+    if (!empty($failIds)) {
+        mr_log('info', "开始补采 %d 个失败项", count($failIds));
+        foreach ($failIds as $sid) {
+            $item = _fetch_myradio_one($sid);
+            if ($item !== null) {
+                if ($doProbe && function_exists('probeStreamUrl')) {
+                    $item['probe_ok'] = probeStreamUrl($item['url'], $streamProbeTimeout, $proxy);
+                }
+                $allResult[$item['id']] = $item;
+            }
+        }
+        mr_save_cache($allResult);
+    }
+    ksort($allResult);
+    return array_values($allResult);
+}
+// ===================== 输出生成 =====================
+/**
+ * 生成M3U播放列表（修复逗号解析bug）
+ * @param array $stations
+ * @param bool $onlyProbeOk
+ * @return string
+ */
+function buildMyradioM3U(array $stations, bool $onlyProbeOk = false): string
+{
+    $lines = ['#EXTM3U'];
+    $groupTitle = "中国台湾-电台";
+    foreach ($stations as $st) {
+        if ($onlyProbeOk && $st['probe_ok'] === false) {
+            continue;
+        }
+        // 修复逗号bug：英文逗号转中文逗号，避免EXTINF格式损坏
+        $name = str_replace(["\n", "\r", ','], ['', '', '，'], $st['name']);
+        $url = $st['url'];
+        $logo = $st['logo'] ?? '';
+        if (!empty($logo)) {
+            $lines[] = sprintf('#EXTINF:-1 group-title="%s",tvg-logo="%s",%s', $groupTitle, $logo, $name);
+        } else {
+            $lines[] = sprintf('#EXTINF:-1 group-title="%s",%s', $groupTitle, $name);
+        }
+        $lines[] = $url;
+    }
+    return implode("\n", $lines);
+}
+/**
+ * 生成XMLTV频道片段
+ * @param array $stations
+ * @return string
+ */
+function buildMyradioXmltv(array $stations): string
+{
+    $out = '';
+    foreach ($stations as $s) {
+        $id = htmlspecialchars($s['id'], ENT_XML1);
+        $name = htmlspecialchars($s['name'], ENT_XML1);
+        $logo = htmlspecialchars($s['logo'] ?? '', ENT_XML1);
+        $out .= "  <channel id=\"{$id}\">\n";
+        $out .= "    <display-name>{$name}</display-name>\n";
+        if (!empty($logo)) {
+            $out .= "    <icon src=\"{$logo}\"/>\n";
+        }
+        $out .= "  </channel>\n";
+    }
+    return $out;
+}
+// ===================== 工具函数 =====================
+/**
+ * 日志输出
+ */
+function mr_log(string $level, string $fmt)
+{
+    $args = array_slice(func_get_args(), 2);
+    $msg = vsprintf($fmt, $args);
+    $now = date('Y-m-d H:i:s');
+    $line = "[{$now}][MYRADIO-{$level}] {$msg}";
+    if (php_sapi_name() === 'cli') {
+        echo $line . "\n";
+    } else {
+        echo htmlspecialchars($line) . "<br />\n";
+    }
+}
+/**
+ * 原子安全写入文件
+ */
+function myradio_safe_write_file(string $filePath, string $content): bool
+{
+    $dir = dirname($filePath);
+    if (!is_dir($dir)) {
+        if (!@mkdir($dir, 0755, true)) {
+            return false;
+        }
+    }
+    $tmpFile = $filePath . '.tmp.' . uniqid();
+    if (@file_put_contents($tmpFile, $content) === false) {
+        @unlink($tmpFile);
+        return false;
+    }
+    if (is_file($filePath)) {
+        @unlink($filePath);
+    }
+    $ok = @rename($tmpFile, $filePath);
+    if (!$ok) {
+        @unlink($tmpFile);
+    }
+    return $ok;
+}
+// ==========================================
+// 统一入口：CLI + Web
+// ==========================================
+$isCli = php_sapi_name() === 'cli';
+$argv = $isCli ? $_SERVER['argv'] : [];
+
+if ($isCli) {
+    @set_time_limit(0);
+    @ini_set('memory_limit', '512M');
+
+    // 清空缓存命令
+    if (isset($argv[1]) && $argv[1] === 'clear-cache') {
+        @unlink(MYRADIO_CACHE_FILE);
+        echo "✅ 缓存文件已清空\n";
+        exit(0);
+    }
+
+    // 强制不缓存
+    if (isset($argv[1]) && $argv[1] === '--no-cache') {
+        $GLOBALS['MYRADIO_CACHE_ENABLE'] = false;
+        @unlink(MYRADIO_CACHE_FILE);
+        mr_log('info', "已禁用缓存，全量重新采集");
+    }
+
+    // 直接运行 php myradio.php 就执行采集
+    $list = fetch_myradio_all();
+    $m3uText = buildMyradioM3U($list, $CFG_ONLY_PROBE_OK);
+    $ok = myradio_safe_write_file($CFG_OUT_M3U_PATH, $m3uText);
+
+    if (!$ok) {
+        mr_log('warn', "文件写入失败 {$CFG_OUT_M3U_PATH}，直接输出M3U内容：");
+        echo "\n" . $m3uText . "\n";
+    } else {
+        mr_log('info', "✅ 采集完成，有效电台总数:" . count($list) . "，输出:{$CFG_OUT_M3U_PATH}");
+    }
+    exit(0);
+}
+
+// Web 模式（安全加固）
+if (!$isCli) {
+    $token = $_GET['token'] ?? '';
+    if (empty(MYRADIO_WEB_TOKEN) || $token !== MYRADIO_WEB_TOKEN) {
+        echo "Web访问已禁用，请在CLI命令行下运行脚本，或配置正确的访问密钥。";
+        exit;
+    }
+    // 文件锁防止并发执行
+    $lockFp = @fopen(MYRADIO_LOCK_FILE, 'w');
+    if (!$lockFp || !@flock($lockFp, LOCK_EX | LOCK_NB)) {
+        echo "已有采集任务正在运行，请稍后再试。";
+        exit;
+    }
+    @set_time_limit(0);
+    $proxy = $CFG_PROXY;
+    $list = fetch_myradio_all();
+    $m3uTextRaw = buildMyradioM3U($list, $CFG_ONLY_PROBE_OK);
+    echo "<h3>采集完成，有效电台总数：" . count($list) . "</h3>";
+    echo "<hr><pre>" . htmlspecialchars($m3uTextRaw) . "</pre>";
+    @flock($lockFp, LOCK_UN);
+    @fclose($lockFp);
+    exit;
+}
