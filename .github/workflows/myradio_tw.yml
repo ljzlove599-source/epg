@@ -1,0 +1,48 @@
+name: myradio-tw 台湾电台采集
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 0 * * *'   # 北京时间 08:30，按需改成你统一调度时间
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '7.4'
+          extensions: curl, dom, libxml, json
+          coverage: none
+
+      - name: Prepare dir
+        run: |
+          mkdir -p m3u logs cache tmp
+          chmod -R 755 .
+
+      - name: Run myradio-tw collector
+        run: |
+          php myradio-tw.php
+        continue-on-error: true
+
+      - name: Git config
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "actions@github.com"
+
+      - name: Commit & Push
+        run: |
+          git add m3u/ twradio_cache.json || true
+          git status
+          if git diff --quiet --cached; then
+            echo "No changes to commit"
+          else
+            git commit -m "auto: update tw_radio.m3u by actions"
+            git push
+          fi
