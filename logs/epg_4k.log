@@ -1,63 +1,64 @@
-[2027-01-01 05:28:13] [INFO] ====== EPG筛选脚本启动【多数据源，同ID节目合并-不重叠叠加版】 ======
-[2027-01-01 05:28:13] [INFO] ===== 开始处理数据源【mxdyeah】 URL: https://tv.evorit.dpdns.org/epgphp/t.xml.gz =====
-[2027-01-01 05:28:13] [INFO] 第1次尝试下载源文件: https://tv.evorit.dpdns.org/epgphp/t.xml.gz
-[2027-01-01 05:28:13] [INFO] 源gz文件下载完成，大小：8355380字节
-[2027-01-01 05:28:14] [INFO] 数据源【mxdyeah】加载成功，开始频道筛选
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K健身 | ChannelID: 4K健身
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K宝贝 | ChannelID: 4K宝贝
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K时尚 | ChannelID: 4K时尚
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K演唱会 | ChannelID: 4K演唱会
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K电影 | ChannelID: 4K电影
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K电视剧 | ChannelID: 4K电视剧
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K纪实 | ChannelID: 4K纪实
-[2027-01-01 05:28:14] [INFO] 匹配频道【mxdyeah】：4K美食 | ChannelID: 4K美食
-[2027-01-01 05:28:14] [INFO] 数据源【mxdyeah】节目：新增 2444 条，重叠跳过 0 条
-[2027-01-01 05:28:14] [INFO] ===== 开始处理数据源【山东有线】 URL: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz =====
-[2027-01-01 05:28:14] [INFO] 第1次尝试下载源文件: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz
+[2027-01-01 14:42:53] [INFO] ====== EPG筛选脚本启动【多数据源，同ID节目合并-不重叠叠加版】 ======
+[2027-01-01 14:42:53] [INFO] ===== 开始处理数据源【mxdyeah】 URL: https://tv.evorit.dpdns.org/epgphp/t.xml.gz =====
+[2027-01-01 14:42:53] [INFO] 第1次尝试下载源文件: https://tv.evorit.dpdns.org/epgphp/t.xml.gz
+[2027-01-01 14:42:54] [INFO] 源gz文件下载完成，大小：8355380字节
+[2027-01-01 14:42:54] [INFO] 数据源【mxdyeah】加载成功，开始频道筛选
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K健身 | ChannelID: 4K健身
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K宝贝 | ChannelID: 4K宝贝
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K时尚 | ChannelID: 4K时尚
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K演唱会 | ChannelID: 4K演唱会
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K电影 | ChannelID: 4K电影
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K电视剧 | ChannelID: 4K电视剧
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K纪实 | ChannelID: 4K纪实
+[2027-01-01 14:42:54] [INFO] 匹配频道【mxdyeah】：4K美食 | ChannelID: 4K美食
+[2027-01-01 14:42:55] [INFO] 数据源【mxdyeah】节目：新增 2444 条，重叠跳过 0 条
+[2027-01-01 14:42:55] [INFO] ===== 开始处理数据源【山东有线】 URL: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz =====
+[2027-01-01 14:42:55] [INFO] 第1次尝试下载源文件: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz
 PHP Warning:  fopen(https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz): Failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
  in /home/runner/work/epg/epg/php/epg_4k.php on line 144
-[2027-01-01 05:28:15] [WARN] 第1次下载失败: 远程连接失败
-[2027-01-01 05:28:17] [INFO] 第2次尝试下载源文件: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz
+[2027-01-01 14:42:55] [WARN] 第1次下载失败: 远程连接失败
+[2027-01-01 14:42:57] [INFO] 第2次尝试下载源文件: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz
 PHP Warning:  fopen(https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz): Failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
  in /home/runner/work/epg/epg/php/epg_4k.php on line 144
-[2027-01-01 05:28:17] [WARN] 第2次下载失败: 远程连接失败
-[2027-01-01 05:28:19] [INFO] 第3次尝试下载源文件: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz
+[2027-01-01 14:42:57] [WARN] 第2次下载失败: 远程连接失败
+[2027-01-01 14:42:59] [INFO] 第3次尝试下载源文件: https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz
 PHP Warning:  fopen(https://raw.githubusercontent.com/z2392693938/sd-epg/main/sdyx.xml.gz): Failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
  in /home/runner/work/epg/epg/php/epg_4k.php on line 144
-[2027-01-01 05:28:19] [WARN] 第3次下载失败: 远程连接失败
-[2027-01-01 05:28:21] [ERROR] 所有下载重试耗尽，拉取远程源失败
-[2027-01-01 05:28:21] [ERROR] 数据源【山东有线】下载失败，继续下一个源
-[2027-01-01 05:28:21] [INFO] ===== 开始处理数据源【erw.cc】 URL: https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz =====
-[2027-01-01 05:28:21] [INFO] 第1次尝试下载源文件: https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz
-[2027-01-01 05:28:21] [INFO] 源gz文件下载完成，大小：1381834字节
-[2027-01-01 05:28:21] [INFO] 数据源【erw.cc】加载成功，开始频道筛选
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K健身 | ChannelID: 434
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K宝贝 | ChannelID: 435
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K时尚 | ChannelID: 436
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K演唱会 | ChannelID: 437
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K电影 | ChannelID: 438
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K电视剧 | ChannelID: 439
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K纪实 | ChannelID: 440
-[2027-01-01 05:28:21] [INFO] 匹配频道【erw.cc】：4K美食 | ChannelID: 441
-[2027-01-01 05:28:22] [INFO] 数据源【erw.cc】节目：新增 3365 条，重叠跳过 0 条
-[2027-01-01 05:28:22] [INFO] ===== 开始处理数据源【catvod】 URL: https://epg.catvod.com/epg.xml.gz =====
-[2027-01-01 05:28:22] [INFO] 第1次尝试下载源文件: https://epg.catvod.com/epg.xml.gz
-[2027-01-01 05:28:22] [INFO] 源gz文件下载完成，大小：253031字节
-[2027-01-01 05:28:22] [INFO] 数据源【catvod】加载成功，开始频道筛选
-[2027-01-01 05:28:22] [INFO] 数据源【catvod】节目：新增 0 条，重叠跳过 529 条
-[2027-01-01 05:28:22] [INFO] ===== 开始处理数据源【liliu】 URL: https://liliu.serv00.net/epg/download.php/cn.xml.gz =====
-[2027-01-01 05:28:22] [INFO] 第1次尝试下载源文件: https://liliu.serv00.net/epg/download.php/cn.xml.gz
-[2027-01-01 05:28:24] [INFO] 源gz文件下载完成，大小：339112字节
-[2027-01-01 05:28:24] [INFO] 数据源【liliu】加载成功，开始频道筛选
-[2027-01-01 05:28:24] [INFO] 匹配频道【liliu】：淘4K | ChannelID: 淘4K
-[2027-01-01 05:28:24] [INFO] 匹配频道【liliu】：苏州4K | ChannelID: 苏州4K
-[2027-01-01 05:28:24] [INFO] 匹配频道【liliu】：家庭理财 | ChannelID: 家庭理财
-[2027-01-01 05:28:24] [INFO] 数据源【liliu】节目：新增 145 条，重叠跳过 392 条
-[2027-01-01 05:28:24] [INFO] 全部数据源处理完成，共匹配到 19 个唯一频道
-[2027-01-01 05:28:24] [INFO] 节目统计：合计新增 5954 条，因时间重叠丢弃 921 条
-[2027-01-01 05:28:24] [INFO] 匹配频道列表：4K健身 (ID:4K健身) [来源:mxdyeah] | 4K宝贝 (ID:4K宝贝) [来源:mxdyeah] | 4K时尚 (ID:4K时尚) [来源:mxdyeah] | 4K演唱会 (ID:4K演唱会) [来源:mxdyeah] | 4K电影 (ID:4K电影) [来源:mxdyeah] | 4K电视剧 (ID:4K电视剧) [来源:mxdyeah] | 4K纪实 (ID:4K纪实) [来源:mxdyeah] | 4K美食 (ID:4K美食) [来源:mxdyeah] | 4K健身 (ID:434) [来源:erw.cc] | 4K宝贝 (ID:435) [来源:erw.cc] | 4K时尚 (ID:436) [来源:erw.cc] | 4K演唱会 (ID:437) [来源:erw.cc] | 4K电影 (ID:438) [来源:erw.cc] | 4K电视剧 (ID:439) [来源:erw.cc] | 4K纪实 (ID:440) [来源:erw.cc] | 4K美食 (ID:441) [来源:erw.cc] | 淘4K (ID:淘4K) [来源:liliu] | 苏州4K (ID:苏州4K) [来源:liliu] | 家庭理财 (ID:家庭理财) [来源:liliu]
-[2027-01-01 05:28:24] [INFO] 任务执行成功！EPG文件：/home/runner/work/epg/epg/php/epg_sources/epg_4k.xml
-[2027-01-01 05:28:24] [INFO] 统计：匹配频道=19 | 节目条数=5954 | 重叠丢弃=921
-[2027-01-01 05:28:24] [INFO] 输出文件大小：950149 字节 | 执行耗时：11.884 秒 | 内存峰值：111.97 MB
-[2027-01-01 05:28:24] [INFO] ====== 脚本正常结束 ======
+[2027-01-01 14:42:59] [WARN] 第3次下载失败: 远程连接失败
+[2027-01-01 14:43:01] [ERROR] 所有下载重试耗尽，拉取远程源失败
+[2027-01-01 14:43:01] [ERROR] 数据源【山东有线】下载失败，继续下一个源
+[2027-01-01 14:43:01] [INFO] ===== 开始处理数据源【erw.cc】 URL: https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz =====
+[2027-01-01 14:43:01] [INFO] 第1次尝试下载源文件: https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz
+[2027-01-01 14:43:02] [INFO] 源gz文件下载完成，大小：1381834字节
+[2027-01-01 14:43:02] [INFO] 数据源【erw.cc】加载成功，开始频道筛选
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K健身 | ChannelID: 434
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K宝贝 | ChannelID: 435
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K时尚 | ChannelID: 436
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K演唱会 | ChannelID: 437
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K电影 | ChannelID: 438
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K电视剧 | ChannelID: 439
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K纪实 | ChannelID: 440
+[2027-01-01 14:43:02] [INFO] 匹配频道【erw.cc】：4K美食 | ChannelID: 441
+[2027-01-01 14:43:02] [INFO] 数据源【erw.cc】节目：新增 3365 条，重叠跳过 0 条
+[2027-01-01 14:43:02] [INFO] ===== 开始处理数据源【catvod】 URL: https://epg.catvod.com/epg.xml.gz =====
+[2027-01-01 14:43:02] [INFO] 第1次尝试下载源文件: https://epg.catvod.com/epg.xml.gz
+[2027-01-01 14:43:03] [INFO] 源gz文件下载完成，大小：255183字节
+[2027-01-01 14:43:03] [INFO] 数据源【catvod】加载成功，开始频道筛选
+[2027-01-01 14:43:03] [INFO] 数据源【catvod】节目：新增 0 条，重叠跳过 529 条
+[2027-01-01 14:43:03] [INFO] ===== 开始处理数据源【liliu】 URL: https://liliu.serv00.net/epg/download.php/cn.xml.gz =====
+[2027-01-01 14:43:03] [INFO] 第1次尝试下载源文件: https://liliu.serv00.net/epg/download.php/cn.xml.gz
+[2027-01-01 14:43:05] [INFO] 源gz文件下载完成，大小：394227字节
+[2027-01-01 14:43:05] [INFO] 数据源【liliu】加载成功，开始频道筛选
+[2027-01-01 14:43:05] [INFO] 匹配频道【liliu】：淘4K | ChannelID: 淘4K
+[2027-01-01 14:43:05] [INFO] 匹配频道【liliu】：苏州4K | ChannelID: 苏州4K
+[2027-01-01 14:43:05] [INFO] 匹配频道【liliu】：家庭理财 | ChannelID: 家庭理财
+[2027-01-01 14:43:05] [INFO] 匹配频道【liliu】：凤凰电影 | ChannelID: 凤凰电影
+[2027-01-01 14:43:05] [INFO] 数据源【liliu】节目：新增 232 条，重叠跳过 392 条
+[2027-01-01 14:43:05] [INFO] 全部数据源处理完成，共匹配到 20 个唯一频道
+[2027-01-01 14:43:05] [INFO] 节目统计：合计新增 6041 条，因时间重叠丢弃 921 条
+[2027-01-01 14:43:05] [INFO] 匹配频道列表：4K健身 (ID:4K健身) [来源:mxdyeah] | 4K宝贝 (ID:4K宝贝) [来源:mxdyeah] | 4K时尚 (ID:4K时尚) [来源:mxdyeah] | 4K演唱会 (ID:4K演唱会) [来源:mxdyeah] | 4K电影 (ID:4K电影) [来源:mxdyeah] | 4K电视剧 (ID:4K电视剧) [来源:mxdyeah] | 4K纪实 (ID:4K纪实) [来源:mxdyeah] | 4K美食 (ID:4K美食) [来源:mxdyeah] | 4K健身 (ID:434) [来源:erw.cc] | 4K宝贝 (ID:435) [来源:erw.cc] | 4K时尚 (ID:436) [来源:erw.cc] | 4K演唱会 (ID:437) [来源:erw.cc] | 4K电影 (ID:438) [来源:erw.cc] | 4K电视剧 (ID:439) [来源:erw.cc] | 4K纪实 (ID:440) [来源:erw.cc] | 4K美食 (ID:441) [来源:erw.cc] | 淘4K (ID:淘4K) [来源:liliu] | 苏州4K (ID:苏州4K) [来源:liliu] | 家庭理财 (ID:家庭理财) [来源:liliu] | 凤凰电影 (ID:凤凰电影) [来源:liliu]
+[2027-01-01 14:43:05] [INFO] 任务执行成功！EPG文件：/home/runner/work/epg/epg/php/epg_sources/epg_4k.xml
+[2027-01-01 14:43:05] [INFO] 统计：匹配频道=20 | 节目条数=6041 | 重叠丢弃=921
+[2027-01-01 14:43:05] [INFO] 输出文件大小：963674 字节 | 执行耗时：11.337 秒 | 内存峰值：111.97 MB
+[2027-01-01 14:43:05] [INFO] ====== 脚本正常结束 ======
 

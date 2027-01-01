@@ -1,15 +1,16 @@
-[2027-01-01 13:28:12] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/cache/
-[2027-01-01 13:28:12] [INFO] 成功获取运行锁
-[2027-01-01 13:28:12] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
-[2027-01-01 13:28:12] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
-[2027-01-01 13:28:12] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
-[2027-01-01 13:28:13] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
-[2027-01-01 13:28:13] [INFO] 匹配频道：重庆卫视4K | 重庆卫视4K
-[2027-01-01 13:28:13] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
-[2027-01-01 13:28:13] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
-[2027-01-01 13:28:13] [INFO] 全部源处理完毕，共 2 个唯一频道，121 条节目
-[2027-01-01 13:28:13] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清) | 重庆卫视4K (ID:重庆卫视4K)
-[2027-01-01 13:28:13] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：19354
-[2027-01-01 13:28:13] [INFO] 任务结束。频道：2，节目：121
-[2027-01-01 13:28:13] [INFO] ====== EPG Filter End ======
+[2027-01-01 22:42:53] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/logs/
+[2027-01-01 22:42:53] [INFO] 自动创建目录：/home/runner/work/epg/epg/php/cache/
+[2027-01-01 22:42:53] [INFO] 成功获取运行锁
+[2027-01-01 22:42:53] [INFO] ====== EPG Filter Start (Multi-Source + Gz Support) ======
+[2027-01-01 22:42:53] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml --------
+[2027-01-01 22:42:53] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/mytv-android/SCTV_EPG/main/epg.xml
+[2027-01-01 22:42:54] [INFO] 匹配频道：重庆卫视高清 | 重庆卫视高清
+[2027-01-01 22:42:54] [INFO] 匹配频道：重庆卫视4K | 重庆卫视4K
+[2027-01-01 22:42:54] [INFO] -------- 开始处理源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz --------
+[2027-01-01 22:42:54] [INFO] 第 1 次下载源：https://raw.githubusercontent.com/tanst/IPTV/main/epg.xml.gz
+[2027-01-01 22:42:54] [INFO] 全部源处理完毕，共 2 个唯一频道，118 条节目
+[2027-01-01 22:42:54] [INFO] 匹配频道列表：重庆卫视高清 (ID:重庆卫视高清) | 重庆卫视4K (ID:重庆卫视4K)
+[2027-01-01 22:42:54] [INFO] 输出压缩文件：/home/runner/work/epg/epg/php/epg_sources/epg_chongqing.xml.gz，压缩后大小：18852
+[2027-01-01 22:42:54] [INFO] 任务结束。频道：2，节目：118
+[2027-01-01 22:42:54] [INFO] ====== EPG Filter End ======
 
