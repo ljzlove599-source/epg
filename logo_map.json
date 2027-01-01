@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-25 13:09:04 CST",
-  "total": 9436,
+  "update_time": "2027-01-01 13:37:50 CST",
+  "total": 9468,
   "channels": [
     {
       "name": "115新天地民俗台",
@@ -67,6 +67,12 @@
       "path": "logo/3D试验.png",
       "size": 32702,
       "md5": "02b63f17858b277e3427af5d4d367110"
+    },
+    {
+      "name": "4K",
+      "path": "logo/4K.png",
+      "size": 19134,
+      "md5": "b66cb9e9af2cdb0863e4504d1a8cef46"
     },
     {
       "name": "4KCGQ",
@@ -1137,6 +1143,12 @@
       "md5": "f4f75a8bff4d91a10eefab06d50df7bd"
     },
     {
+      "name": "CCTV-8K-",
+      "path": "logo/CCTV-8K-.png",
+      "size": 51393,
+      "md5": "9bd626647918e2d1f76462773b41e2d8"
+    },
+    {
       "name": "CCTV-8K",
       "path": "logo/CCTV-8K.png",
       "size": 21417,
@@ -1729,6 +1741,12 @@
       "path": "logo/CGTNDOCUMENTARY.png",
       "size": 4272,
       "md5": "f75307374c51a75168f640a38a3fc023"
+    },
+    {
+      "name": "CGTNRadio-",
+      "path": "logo/CGTNRadio-.png",
+      "size": 10474,
+      "md5": "c627488aa67bff132e4b7f2b9b3a94f6"
     },
     {
       "name": "CGTNRadioEnglish",
@@ -7449,16 +7467,16 @@
       "md5": "2135819b606fce6f3b7b30c71d2fbf49"
     },
     {
+      "name": "Kiss Radio_001-(N)",
+      "path": "logo/Kiss Radio_001-(N).png",
+      "size": 125652,
+      "md5": "cc3d04b9e28aa1e8d21596dba719f307"
+    },
+    {
       "name": "KissRadio-(N)",
       "path": "logo/KissRadio-(N).png",
       "size": 93955,
       "md5": "c055bd45af5d2a077ebc44aac157d2f0"
-    },
-    {
-      "name": "KissRadio-001-(N)",
-      "path": "logo/KissRadio-001-(N).png",
-      "size": 125652,
-      "md5": "cc3d04b9e28aa1e8d21596dba719f307"
     },
     {
       "name": "K频道-(N)",
@@ -10509,6 +10527,12 @@
       "md5": "5cfa3b29d6ec990e741a195cde6f0157"
     },
     {
+      "name": "SITV金色学堂-",
+      "path": "logo/SITV金色学堂-.png",
+      "size": 15179,
+      "md5": "990ffa8c4398afe3c6fd5087656d1f93"
+    },
+    {
       "name": "SITV金色学堂",
       "path": "logo/SITV金色学堂.png",
       "size": 23628,
@@ -10925,8 +10949,8 @@
     {
       "name": "SiTV上海文广",
       "path": "logo/SiTV上海文广.png",
-      "size": 63021,
-      "md5": "98478b1b49bfa4f5cf926291c428c67c"
+      "size": 20512,
+      "md5": "99a195bbe0c2f7945da432575bd8d86a"
     },
     {
       "name": "SiTV东方财经",
@@ -10939,6 +10963,12 @@
       "path": "logo/SiTV东方财经浦东.png",
       "size": 37794,
       "md5": "a33f0bc68f3a6ac51265dbe08488e681"
+    },
+    {
+      "name": "SiTV乐游-",
+      "path": "logo/SiTV乐游-.png",
+      "size": 5193,
+      "md5": "a7819ba4596363ff7a6ab6756404a801"
     },
     {
       "name": "SiTV乐游",
@@ -10973,8 +11003,8 @@
     {
       "name": "SiTV劲爆体育",
       "path": "logo/SiTV劲爆体育.png",
-      "size": 50602,
-      "md5": "b48d9868215b4ae47470031f37364de9"
+      "size": 13732,
+      "md5": "3baa1851a60f685e58e21a6d3e58ca73"
     },
     {
       "name": "SiTV四海钓鱼-",
@@ -11001,6 +11031,12 @@
       "md5": "a46953774c1615d71ddd723d58d06cac"
     },
     {
+      "name": "SiTV多彩文体4K-",
+      "path": "logo/SiTV多彩文体4K-.png",
+      "size": 78187,
+      "md5": "b758649bdf3dda6ddf58b846db100c3c"
+    },
+    {
       "name": "SiTV多彩文体4K",
       "path": "logo/SiTV多彩文体4K.png",
       "size": 25363,
@@ -11015,8 +11051,20 @@
     {
       "name": "SiTV新视觉ᴴᴰ",
       "path": "logo/SiTV新视觉ᴴᴰ.png",
-      "size": 67766,
-      "md5": "11619bafce33b73a76202e5f813f10c9"
+      "size": 19355,
+      "md5": "8de4228db3df7af7cfde32f77b27645e"
+    },
+    {
+      "name": "SiTV智力体育频道-",
+      "path": "logo/SiTV智力体育频道-.png",
+      "size": 25025,
+      "md5": "38ffb8085a55f5015d92f97e27c6289f"
+    },
+    {
+      "name": "SiTV智力体育频道",
+      "path": "logo/SiTV智力体育频道.png",
+      "size": 48427,
+      "md5": "84ae8d7cbfe0dba7a96d592bd920e6ba"
     },
     {
       "name": "SiTV极速汽车",
@@ -11031,10 +11079,16 @@
       "md5": "9bf4ecc9563b08ac5e9c3cd0c1a78d23"
     },
     {
-      "name": "SiTV法治天地",
-      "path": "logo/SiTV法治天地.png",
+      "name": "SiTV法治天地-",
+      "path": "logo/SiTV法治天地-.png",
       "size": 8708,
       "md5": "cceee415997123fc6df7f3ea7a992ba2"
+    },
+    {
+      "name": "SiTV法治天地",
+      "path": "logo/SiTV法治天地.png",
+      "size": 11004,
+      "md5": "82d2dddead0cefecb4ac01fe5c1cf440"
     },
     {
       "name": "SiTV游戏风云(已撤销备案)",
@@ -11105,8 +11159,8 @@
     {
       "name": "SiTV都市剧场",
       "path": "logo/SiTV都市剧场.png",
-      "size": 6620,
-      "md5": "7723790bbfcc739c51745953f049d2a0"
+      "size": 8659,
+      "md5": "f59bcca246f4a9561c80f21f216dde7a"
     },
     {
       "name": "SiTV魅力足球",
@@ -14365,6 +14419,12 @@
       "path": "logo/上海东方卫视2.png",
       "size": 86216,
       "md5": "c7e8088dc9d656d437fe8171d1fdf288"
+    },
+    {
+      "name": "上海东方卫视4K-",
+      "path": "logo/上海东方卫视4K-.png",
+      "size": 100168,
+      "md5": "e61a7d98aa3fc94f631db68dcbbcfaa1"
     },
     {
       "name": "上海东方卫视4K",
@@ -19227,6 +19287,12 @@
       "md5": "2d1c1d59da601311edfe1de4fe616fc8"
     },
     {
+      "name": "北京体育休闲频道4K-",
+      "path": "logo/北京体育休闲频道4K-.png",
+      "size": 54866,
+      "md5": "110c755525b3cbddd4713abaf211dd40"
+    },
+    {
       "name": "北京体育休闲频道4K",
       "path": "logo/北京体育休闲频道4K.png",
       "size": 57695,
@@ -19333,6 +19399,12 @@
       "path": "logo/北京卫视4K(3).png",
       "size": 69609,
       "md5": "8b7cb071059634afb1905279fb38c41c"
+    },
+    {
+      "name": "北京卫视4K-",
+      "path": "logo/北京卫视4K-.png",
+      "size": 66314,
+      "md5": "385264dc1c5a47c6b09c8f1cc36674ba"
     },
     {
       "name": "北京卫视4K",
@@ -19537,6 +19609,12 @@
       "path": "logo/北京纪实科教(2).png",
       "size": 22767,
       "md5": "289e7b65683d4bc1ca9d7415ecc897ab"
+    },
+    {
+      "name": "北京纪实科教-8K(2)-",
+      "path": "logo/北京纪实科教-8K(2)-.png",
+      "size": 62013,
+      "md5": "c885065f4f287b586716b4cb41da3456"
     },
     {
       "name": "北京纪实科教-8K(2)",
@@ -25899,6 +25977,12 @@
       "md5": "4be7e72246904fcd3d519465886ff31d"
     },
     {
+      "name": "天津卫视4K",
+      "path": "logo/天津卫视4K.png",
+      "size": 161881,
+      "md5": "2877022bbc69dc8c67b046314afdd6aa"
+    },
+    {
       "name": "天津国际频道",
       "path": "logo/天津国际频道.png",
       "size": 58558,
@@ -29873,8 +29957,8 @@
     {
       "name": "广东深圳卫视4K",
       "path": "logo/广东深圳卫视4K.png",
-      "size": 85907,
-      "md5": "01911b49c1d220d25e145a30329ccdd6"
+      "size": 99827,
+      "md5": "711f8f6a6e709eaad3d6c1d7b09fb4b6"
     },
     {
       "name": "广东深圳卫视4K超高清",
@@ -30153,6 +30237,12 @@
       "md5": "38e28d304416a19cf81af7b5edcdaf71"
     },
     {
+      "name": "广州新闻资讯广播FM96.2",
+      "path": "logo/广州新闻资讯广播FM96.2.png",
+      "size": 14677,
+      "md5": "249ff4f6ebbad5bd59344da02c492de2"
+    },
+    {
       "name": "广州新闻频道",
       "path": "logo/广州新闻频道.png",
       "size": 21634,
@@ -30207,6 +30297,12 @@
       "md5": "f8e52a586916891c99b8ee3c6d672443"
     },
     {
+      "name": "广州经济交通广播(应急广播)FM106.1MW1098",
+      "path": "logo/广州经济交通广播(应急广播)FM106.1MW1098.png",
+      "size": 26860,
+      "md5": "3f1442c83f40de70b3fd007970b12550"
+    },
+    {
       "name": "广州经济交通广播FM106.1MW1098应急广播-",
       "path": "logo/广州经济交通广播FM106.1MW1098应急广播-.png",
       "size": 157941,
@@ -30237,6 +30333,12 @@
       "md5": "1a78d78bad6e5c2d854db3ba65e95308"
     },
     {
+      "name": "广州都市生活广播MY FM88",
+      "path": "logo/广州都市生活广播MY FM88.png",
+      "size": 12390,
+      "md5": "a11187b850f5bc8cdd4430a016b93a28"
+    },
+    {
       "name": "广州都市生活广播MYFM88",
       "path": "logo/广州都市生活广播MYFM88.png",
       "size": 16205,
@@ -30247,6 +30349,12 @@
       "path": "logo/广州金曲音乐广播FM102.7-.png",
       "size": 8953,
       "md5": "35d8020e2a5bbc6d23aa3f5f745e2b27"
+    },
+    {
+      "name": "广州金曲音乐广播FM102.7",
+      "path": "logo/广州金曲音乐广播FM102.7.png",
+      "size": 27359,
+      "md5": "c4cedf516f1e49690080a1907f94171e"
     },
     {
       "name": "广电热播剧场",
@@ -36069,6 +36177,12 @@
       "md5": "40357b07bebd67ec461d6f065b0571f8"
     },
     {
+      "name": "求索动物-",
+      "path": "logo/求索动物-.png",
+      "size": 59403,
+      "md5": "5ce275af81f146c3c49e3ee5dc8dfc9a"
+    },
+    {
       "name": "求索动物",
       "path": "logo/求索动物.png",
       "size": 26044,
@@ -36079,6 +36193,12 @@
       "path": "logo/求索动物ᴴᴰ.png",
       "size": 47410,
       "md5": "4d4a0f92dd8f00ffe2c719713c1626d5"
+    },
+    {
+      "name": "求索生活-",
+      "path": "logo/求索生活-.png",
+      "size": 58546,
+      "md5": "39f9087fc805820412db1c3a6bc444d4"
     },
     {
       "name": "求索生活",
@@ -36117,10 +36237,22 @@
       "md5": "c2ff43c6719fe659ad84656caca26d49"
     },
     {
+      "name": "求索纪录-",
+      "path": "logo/求索纪录-.png",
+      "size": 60246,
+      "md5": "fbc4f2b72c2093ddc48d901f816c2935"
+    },
+    {
       "name": "求索纪录",
       "path": "logo/求索纪录.png",
       "size": 25666,
       "md5": "3b169874b7f1205d7e61901dee561fb1"
+    },
+    {
+      "name": "求索纪录4K-",
+      "path": "logo/求索纪录4K-.png",
+      "size": 60179,
+      "md5": "11f5b10859cfdf66d8d3e39090f52432"
     },
     {
       "name": "求索纪录4K",
@@ -36503,8 +36635,14 @@
     {
       "name": "江苏卫视4K-",
       "path": "logo/江苏卫视4K-.png",
-      "size": 21493,
-      "md5": "325f304799944bea606e34dc00592d4f"
+      "size": 18258,
+      "md5": "07e4664b9883f22e53d5cfa51bd1f6a8"
+    },
+    {
+      "name": "江苏卫视4K-1",
+      "path": "logo/江苏卫视4K-1.png",
+      "size": 88811,
+      "md5": "b43d11f71f6bac9f92175c90e90f063e"
     },
     {
       "name": "江苏卫视4K",
@@ -36883,6 +37021,12 @@
       "path": "logo/江西卫视.png",
       "size": 16699,
       "md5": "b6a3bae512d736820b576566a6c24db4"
+    },
+    {
+      "name": "江西卫视4K",
+      "path": "logo/江西卫视4K.png",
+      "size": 66309,
+      "md5": "2ff862df993c6d599dd3f17d7294c04f"
     },
     {
       "name": "江西少儿",
@@ -46197,10 +46341,22 @@
       "md5": "31e4af5d7fc0a4b5aa4d363bedd126c8"
     },
     {
+      "name": "石家庄交通广播(石家庄应急广播)FM94.6-",
+      "path": "logo/石家庄交通广播(石家庄应急广播)FM94.6-.png",
+      "size": 12728,
+      "md5": "2fbfb80eaba91b8585079cb277623e80"
+    },
+    {
       "name": "石家庄交通广播FM94.6",
       "path": "logo/石家庄交通广播FM94.6.png",
       "size": 66413,
       "md5": "5dad2db3cb5f756a5269708843aa201f"
+    },
+    {
+      "name": "石家庄健康之声FM91.5AM1251(原农村广播绿色之声)-",
+      "path": "logo/石家庄健康之声FM91.5AM1251(原农村广播绿色之声)-.png",
+      "size": 24620,
+      "md5": "37dc96543366f37337b0fc052babf1da"
     },
     {
       "name": "石家庄健康之声FM91.5AM1251(原农村广播绿色之声)",
@@ -46239,6 +46395,12 @@
       "md5": "69f2f7228498505fd3bab50604b74744"
     },
     {
+      "name": "石家庄新闻综合广播FM88.2AM882-",
+      "path": "logo/石家庄新闻综合广播FM88.2AM882-.png",
+      "size": 21416,
+      "md5": "ee38f2fd83cc6ca1aaa86f8c0a229b15"
+    },
+    {
       "name": "石家庄晋州综合频道",
       "path": "logo/石家庄晋州综合频道.png",
       "size": 39253,
@@ -46257,6 +46419,12 @@
       "md5": "b67bd5b58a77f3ea5b49fd0f7f822889"
     },
     {
+      "name": "石家庄移动电视频道",
+      "path": "logo/石家庄移动电视频道.png",
+      "size": 13803,
+      "md5": "f891da47248abb0b1156db355e6bfd46"
+    },
+    {
       "name": "石家庄都市",
       "path": "logo/石家庄都市.png",
       "size": 14881,
@@ -46273,6 +46441,12 @@
       "path": "logo/石家庄音乐.png",
       "size": 14905,
       "md5": "313460496a6929925332a88f3598f4ff"
+    },
+    {
+      "name": "石家庄音乐广播FM106.7-",
+      "path": "logo/石家庄音乐广播FM106.7-.png",
+      "size": 12832,
+      "md5": "6c1b6f6fbe4eeaa386ec601e60f409be"
     },
     {
       "name": "石家庄高邑融媒中心",
@@ -50085,6 +50259,12 @@
       "md5": "2b4f9a33e19a9dd46dc6eb45e3574d1c"
     },
     {
+      "name": "贵州卫视4K",
+      "path": "logo/贵州卫视4K.png",
+      "size": 92541,
+      "md5": "4641df3f729805d171cdc972fd3aa84a"
+    },
+    {
       "name": "贵州大众生活",
       "path": "logo/贵州大众生活.png",
       "size": 38557,
@@ -51001,6 +51181,12 @@
       "path": "logo/辽宁卫视.png",
       "size": 17172,
       "md5": "309e60463a19daad8f30fc07ac691d64"
+    },
+    {
+      "name": "辽宁卫视4K",
+      "path": "logo/辽宁卫视4K.png",
+      "size": 60902,
+      "md5": "40993a989e89c89bc3529efbcde03a47"
     },
     {
       "name": "辽宁大众影视",
@@ -52249,6 +52435,12 @@
       "path": "logo/重庆卫视.png",
       "size": 35644,
       "md5": "253dc1f093a6c00bfca43a8bad60db0a"
+    },
+    {
+      "name": "重庆卫视4K",
+      "path": "logo/重庆卫视4K.png",
+      "size": 63561,
+      "md5": "0d4d8b4c5343e7f2c934bd664ce9a292"
     },
     {
       "name": "重庆国际频道(已停播)",
