@@ -1618,9 +1618,14 @@
     <desc lang="zh">福建综合频道 - 凌晨剧场：光阴里的故事；烽火抗大</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102060800 +0800" stop="20270102070400 +0800" channel="fjtv-zhpd">
+  <programme start="20270102060800 +0800" stop="20270102063500 +0800" channel="fjtv-zhpd">
     <title lang="zh">重播：新闻启示录</title>
     <desc lang="zh">福建综合频道 - 重播：新闻启示录</desc>
+    <category lang="zh">综合</category>
+  </programme>
+  <programme start="20270102063500 +0800" stop="20270102070400 +0800" channel="fjtv-zhpd">
+    <title lang="zh">重播：福建新闻联播</title>
+    <desc lang="zh">福建综合频道 - 重播：福建新闻联播</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102070400 +0800" stop="20270102120000 +0800" channel="fjtv-zhpd">
@@ -1633,14 +1638,9 @@
     <desc lang="zh">福建综合频道 - 午间新时空</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102123000 +0800" stop="20270102124100 +0800" channel="fjtv-zhpd">
+  <programme start="20270102123000 +0800" stop="20270102141100 +0800" channel="fjtv-zhpd">
     <title lang="zh">午间全省天气预报</title>
     <desc lang="zh">福建综合频道 - 午间全省天气预报</desc>
-    <category lang="zh">综合</category>
-  </programme>
-  <programme start="20270102124100 +0800" stop="20270102141100 +0800" channel="fjtv-zhpd">
-    <title lang="zh">重播：帮帮团</title>
-    <desc lang="zh">福建综合频道 - 重播：帮帮团</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102141100 +0800" stop="20270102174800 +0800" channel="fjtv-zhpd">
@@ -1778,9 +1778,14 @@
     <desc lang="zh">福建新闻频道 - 《风物福建-短视频》</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102054000 +0800" stop="20270102070000 +0800" channel="fjtv-xwpd">
+  <programme start="20270102054000 +0800" stop="20270102060500 +0800" channel="fjtv-xwpd">
     <title lang="zh">《福建卫视新闻》</title>
     <desc lang="zh">福建新闻频道 - 《福建卫视新闻》</desc>
+    <category lang="zh">综合</category>
+  </programme>
+  <programme start="20270102060500 +0800" stop="20270102070000 +0800" channel="fjtv-xwpd">
+    <title lang="zh">《现场》（精华版）</title>
+    <desc lang="zh">福建新闻频道 - 《现场》（精华版）</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102070000 +0800" stop="20270102072500 +0800" channel="fjtv-xwpd">
@@ -1868,14 +1873,9 @@
     <desc lang="zh">福建新闻频道 - 午间新时空</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102123000 +0800" stop="20270102123300 +0800" channel="fjtv-xwpd">
+  <programme start="20270102123000 +0800" stop="20270102132800 +0800" channel="fjtv-xwpd">
     <title lang="zh">《午间天气快报》</title>
     <desc lang="zh">福建新闻频道 - 《午间天气快报》</desc>
-    <category lang="zh">综合</category>
-  </programme>
-  <programme start="20270102123300 +0800" stop="20270102132800 +0800" channel="fjtv-xwpd">
-    <title lang="zh">《军休之光》全省历届优秀人物（集体）宣讲活动（元旦版）</title>
-    <desc lang="zh">福建新闻频道 - 《军休之光》全省历届优秀人物（集体）宣讲活动（元旦版）</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102132800 +0800" stop="20270102142500 +0800" channel="fjtv-xwpd">
@@ -2118,9 +2118,14 @@
     <desc lang="zh">福建文旅·体育频道 - 映像福建之德化非遗与美食</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102063700 +0800" stop="20270102071600 +0800" channel="fjtv-wlty">
+  <programme start="20270102063700 +0800" stop="20270102064400 +0800" channel="fjtv-wlty">
     <title lang="zh">《2026福建非遗档案》</title>
     <desc lang="zh">福建文旅·体育频道 - 《2026福建非遗档案》</desc>
+    <category lang="zh">综合</category>
+  </programme>
+  <programme start="20270102064400 +0800" stop="20270102071600 +0800" channel="fjtv-wlty">
+    <title lang="zh">《世界多美丽》</title>
+    <desc lang="zh">福建文旅·体育频道 - 《世界多美丽》</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102071600 +0800" stop="20270102073300 +0800" channel="fjtv-wlty">
@@ -2228,14 +2233,9 @@
     <desc lang="zh">福建文旅·体育频道 - 2027山海福建</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102125300 +0800" stop="20270102125700 +0800" channel="fjtv-wlty">
+  <programme start="20270102125300 +0800" stop="20270102130500 +0800" channel="fjtv-wlty">
     <title lang="zh">午间旅游气象站</title>
     <desc lang="zh">福建文旅·体育频道 - 午间旅游气象站</desc>
-    <category lang="zh">综合</category>
-  </programme>
-  <programme start="20270102125700 +0800" stop="20270102130500 +0800" channel="fjtv-wlty">
-    <title lang="zh">2026《清新福建》</title>
-    <desc lang="zh">福建文旅·体育频道 - 2026《清新福建》</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102130500 +0800" stop="20270102131000 +0800" channel="fjtv-wlty">
@@ -2528,14 +2528,9 @@
     <desc lang="zh">福建少儿频道 - 小师爷中华游学记一（13）</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102121542 +0800" stop="20270102122300 +0800" channel="fjtv-sepd">
+  <programme start="20270102121542 +0800" stop="20270102131300 +0800" channel="fjtv-sepd">
     <title lang="zh">大玩家（2385）重播</title>
     <desc lang="zh">福建少儿频道 - 大玩家（2385）重播</desc>
-    <category lang="zh">综合</category>
-  </programme>
-  <programme start="20270102122333 +0800" stop="20270102131300 +0800" channel="fjtv-sepd">
-    <title lang="zh">文化闽江（2）</title>
-    <desc lang="zh">福建少儿频道 - 文化闽江（2）</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102131351 +0800" stop="20270102132500 +0800" channel="fjtv-sepd">
@@ -2823,7 +2818,12 @@
     <desc lang="zh">东南卫视 - 重播早餐中国（第五季）</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102053800 +0800" stop="20270102084000 +0800" channel="fjtv-setv">
+  <programme start="20270102053800 +0800" stop="20270102061100 +0800" channel="fjtv-setv">
+    <title lang="zh">剧场:武松</title>
+    <desc lang="zh">东南卫视 - 剧场:武松</desc>
+    <category lang="zh">综合</category>
+  </programme>
+  <programme start="20270102061100 +0800" stop="20270102084000 +0800" channel="fjtv-setv">
     <title lang="zh">剧场:武松</title>
     <desc lang="zh">东南卫视 - 剧场:武松</desc>
     <category lang="zh">综合</category>
@@ -2833,14 +2833,9 @@
     <desc lang="zh">东南卫视 - 剧场:西游记</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102120000 +0800" stop="20270102123500 +0800" channel="fjtv-setv">
+  <programme start="20270102120000 +0800" stop="20270102180500 +0800" channel="fjtv-setv">
     <title lang="zh">海峡午报</title>
     <desc lang="zh">东南卫视 - 海峡午报</desc>
-    <category lang="zh">综合</category>
-  </programme>
-  <programme start="20270102123500 +0800" stop="20270102180500 +0800" channel="fjtv-setv">
-    <title lang="zh">剧场:宰相刘罗锅</title>
-    <desc lang="zh">东南卫视 - 剧场:宰相刘罗锅</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102180500 +0800" stop="20270102182400 +0800" channel="fjtv-setv">
@@ -2963,9 +2958,14 @@
     <desc lang="zh">海峡卫视 - 重播海峡拼经济</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102060300 +0800" stop="20270102064600 +0800" channel="fjtv-hxws">
+  <programme start="20270102060300 +0800" stop="20270102062100 +0800" channel="fjtv-hxws">
     <title lang="zh">重播向往的大海</title>
     <desc lang="zh">海峡卫视 - 重播向往的大海</desc>
+    <category lang="zh">综合</category>
+  </programme>
+  <programme start="20270102062100 +0800" stop="20270102064600 +0800" channel="fjtv-hxws">
+    <title lang="zh">重播精品纪录片</title>
+    <desc lang="zh">海峡卫视 - 重播精品纪录片</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102064600 +0800" stop="20270102071100 +0800" channel="fjtv-hxws">
@@ -3028,14 +3028,9 @@
     <desc lang="zh">海峡卫视 - 海峡午报</desc>
     <category lang="zh">综合</category>
   </programme>
-  <programme start="20270102123000 +0800" stop="20270102125400 +0800" channel="fjtv-hxws">
+  <programme start="20270102123000 +0800" stop="20270102131100 +0800" channel="fjtv-hxws">
     <title lang="zh">重播海峡拼经济</title>
     <desc lang="zh">海峡卫视 - 重播海峡拼经济</desc>
-    <category lang="zh">综合</category>
-  </programme>
-  <programme start="20270102125400 +0800" stop="20270102131100 +0800" channel="fjtv-hxws">
-    <title lang="zh">福建一百吃</title>
-    <desc lang="zh">海峡卫视 - 福建一百吃</desc>
     <category lang="zh">综合</category>
   </programme>
   <programme start="20270102131100 +0800" stop="20270102140200 +0800" channel="fjtv-hxws">
